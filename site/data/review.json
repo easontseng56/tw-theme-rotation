@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:53:49+08:00",
+ "generated": "2026-12-04T02:57:27+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -324,30 +324,30 @@
  },
  "us": {
   "date": "2026-12-03",
-  "spy_5d": 2.99,
+  "spy_5d": 3.06,
   "signals_5d": [
    {
     "theme": "量子運算",
     "cat": "科技",
-    "median_5d": 49.58,
+    "median_5d": 50.77,
     "up_valid": "4/4",
-    "heat": 2.83,
-    "vs_spy_pt": 46.59,
-    "updown_ratio_20d": 1.15,
+    "heat": 2.96,
+    "vs_spy_pt": 47.71,
+    "updown_ratio_20d": 1.16,
     "leaders": [
-     "Rigetti",
      "D-Wave",
+     "Rigetti",
      "IonQ"
     ]
    },
    {
     "theme": "資安",
     "cat": "科技",
-    "median_5d": 31.05,
+    "median_5d": 31.6,
     "up_valid": "6/6",
-    "heat": 1.7,
-    "vs_spy_pt": 28.06,
-    "updown_ratio_20d": 1.44,
+    "heat": 1.74,
+    "vs_spy_pt": 28.54,
+    "updown_ratio_20d": 1.45,
     "leaders": [
      "Cloudflare",
      "Zscaler",
@@ -359,25 +359,25 @@
    {
     "theme": "量子運算",
     "cat": "科技",
-    "median_5d": 49.58,
+    "median_5d": 50.77,
     "up_valid": "4/4",
-    "heat": 2.83,
-    "vs_spy_pt": 46.59,
-    "updown_ratio_20d": 1.15,
+    "heat": 2.96,
+    "vs_spy_pt": 47.71,
+    "updown_ratio_20d": 1.16,
     "leaders": [
-     "Rigetti",
      "D-Wave",
+     "Rigetti",
      "IonQ"
     ]
    },
    {
     "theme": "資安",
     "cat": "科技",
-    "median_5d": 31.05,
+    "median_5d": 31.6,
     "up_valid": "6/6",
-    "heat": 1.7,
-    "vs_spy_pt": 28.06,
-    "updown_ratio_20d": 1.44,
+    "heat": 1.74,
+    "vs_spy_pt": 28.54,
+    "updown_ratio_20d": 1.45,
     "leaders": [
      "Cloudflare",
      "Zscaler",
@@ -387,10 +387,10 @@
    {
     "theme": "Oracle｜新雲端",
     "cat": "Oracle",
-    "median_5d": 29.42,
+    "median_5d": 30.44,
     "up_valid": "3/3",
-    "heat": 0.55,
-    "vs_spy_pt": 26.43,
+    "heat": 0.56,
+    "vs_spy_pt": 27.38,
     "updown_ratio_20d": 0.73,
     "leaders": [
      "Nebius",
@@ -401,24 +401,24 @@
    {
     "theme": "LITE｜化合物半導體（磷化銦）",
     "cat": "LITE",
-    "median_5d": 29.36,
+    "median_5d": 30.26,
     "up_valid": "5/5",
-    "heat": 0.51,
-    "vs_spy_pt": 26.37,
+    "heat": 0.52,
+    "vs_spy_pt": 27.2,
     "updown_ratio_20d": 1.11,
     "leaders": [
      "Coherent",
-     "Lumentum",
-     "AXT"
+     "AXT",
+     "Lumentum"
     ]
    },
    {
     "theme": "LITE｜光收發模組",
     "cat": "LITE",
-    "median_5d": 25.4,
+    "median_5d": 26.27,
     "up_valid": "3/3",
     "heat": 0.46,
-    "vs_spy_pt": 22.41,
+    "vs_spy_pt": 23.2,
     "updown_ratio_20d": 1.27,
     "leaders": [
      "Coherent",
