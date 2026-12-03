@@ -54,6 +54,9 @@ jobs:
         run: python scripts/fetch_us.py
       - name: 產生前端資料包
         run: python scripts/build_bundle.py
+      - name: 產生今日族群摘要（給每日報告讀）
+        continue-on-error: true
+        run: python scripts/build_review.py
       - name: 存回資料
         run: |
           git config user.name "theme-bot"

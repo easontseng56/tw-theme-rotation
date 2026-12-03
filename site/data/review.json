@@ -1,0 +1,431 @@
+{
+ "generated": "2026-12-04T02:53:49+08:00",
+ "site": "https://easontseng56.github.io/tw-theme-rotation/",
+ "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
+ "tw": {
+  "date": "2026-12-03",
+  "inst_through": "2026-12-02",
+  "sources_today": {
+   "twse_q": "ok",
+   "twse_i": "empty",
+   "tpex_q": "ok",
+   "tpex_i": "ok"
+  },
+  "themes": 187,
+  "flow_in_top3": [
+   {
+    "sector": "印刷電路板",
+    "share_pct": 25.8,
+    "delta_pt": 4.85,
+    "median_5d": 14.23,
+    "net_5d_e8": -4.97
+   },
+   {
+    "sector": "電機機械",
+    "share_pct": 2.7,
+    "delta_pt": 1.49,
+    "median_5d": 3.22,
+    "net_5d_e8": -19.59
+   },
+   {
+    "sector": "通信網路",
+    "share_pct": 4.0,
+    "delta_pt": 0.9,
+    "median_5d": 5.8,
+    "net_5d_e8": 28.65
+   }
+  ],
+  "flow_out_top3": [
+   {
+    "sector": "半導體",
+    "share_pct": 37.9,
+    "delta_pt": -5.7,
+    "median_5d": 7.66,
+    "net_5d_e8": 110.2
+   },
+   {
+    "sector": "交通運輸及航運",
+    "share_pct": 1.2,
+    "delta_pt": -0.48,
+    "median_5d": 1.82,
+    "net_5d_e8": 1.35
+   },
+   {
+    "sector": "太陽能產業",
+    "share_pct": 0.8,
+    "delta_pt": -0.4,
+    "median_5d": 6.48,
+    "net_5d_e8": -25.94
+   }
+  ],
+  "signals_5d": [
+   {
+    "theme": "HDI高密度板",
+    "cat": "PCB",
+    "median_5d": 19.86,
+    "up_valid": "5/5",
+    "heat": 1.85,
+    "net_5d_e8": 129.03,
+    "share_pct": 9.0,
+    "leaders": [
+     "華通",
+     "燿華",
+     "定穎投控"
+    ],
+    "sector": "印刷電路板",
+    "sector_delta_pt": 4.85,
+    "status": "候選"
+   },
+   {
+    "theme": "低軌衛星",
+    "cat": "太空與自動化",
+    "median_5d": 14.25,
+    "up_valid": "16/18",
+    "heat": 1.67,
+    "net_5d_e8": 151.42,
+    "share_pct": 4.6,
+    "leaders": [
+     "兆赫",
+     "華通",
+     "穩懋"
+    ],
+    "sector": "半導體",
+    "sector_delta_pt": -5.7,
+    "status": "觀察（大產業資金流出，跟大方向）"
+   }
+  ],
+  "signal_rule": "中位漲幅前 28 名且>0、上漲比例≥60%、成交放大≥1.5×、近5日法人淨買；所屬大產業占比變化<-1pt 時只列觀察",
+  "diverge_price_up_inst_sell": [
+   {
+    "theme": "矽光子與光電元件",
+    "cat": "AI基礎設施",
+    "median_5d": 22.94,
+    "up_valid": "4/4",
+    "heat": 1.48,
+    "net_5d_e8": -9.2,
+    "share_pct": -3.1,
+    "leaders": [
+     "訊芯-KY",
+     "光環",
+     "華星光"
+    ]
+   },
+   {
+    "theme": "光收發模組",
+    "cat": "AI基礎設施",
+    "median_5d": 19.48,
+    "up_valid": "7/7",
+    "heat": 1.36,
+    "net_5d_e8": -9.59,
+    "share_pct": -1.5,
+    "leaders": [
+     "光聖",
+     "華星光",
+     "波若威"
+    ]
+   },
+   {
+    "theme": "矽光子CPO",
+    "cat": "AI基礎設施",
+    "median_5d": 18.45,
+    "up_valid": "5/5",
+    "heat": 1.15,
+    "net_5d_e8": -8.24,
+    "share_pct": -2.3,
+    "leaders": [
+     "訊芯-KY",
+     "上詮",
+     "聯亞"
+    ]
+   },
+   {
+    "theme": "CoWoS設備",
+    "cat": "晶片",
+    "median_5d": 17.22,
+    "up_valid": "5/5",
+    "heat": 0.82,
+    "net_5d_e8": -6.33,
+    "share_pct": -3.2,
+    "leaders": [
+     "萬潤",
+     "均華",
+     "辛耘"
+    ]
+   },
+   {
+    "theme": "再生晶圓",
+    "cat": "晶片",
+    "median_5d": 17.22,
+    "up_valid": "3/3",
+    "heat": 0.88,
+    "net_5d_e8": -16.09,
+    "share_pct": -9.3,
+    "leaders": [
+     "中砂",
+     "辛耘",
+     "昇陽半導體"
+    ]
+   }
+  ],
+  "top5_median_5d": [
+   {
+    "theme": "矽光子與光電元件",
+    "cat": "AI基礎設施",
+    "median_5d": 22.94,
+    "up_valid": "4/4",
+    "heat": 1.48,
+    "net_5d_e8": -9.2,
+    "share_pct": -3.1,
+    "leaders": [
+     "訊芯-KY",
+     "光環",
+     "華星光"
+    ]
+   },
+   {
+    "theme": "探針卡",
+    "cat": "晶片",
+    "median_5d": 20.81,
+    "up_valid": "3/3",
+    "heat": 0.96,
+    "net_5d_e8": 22.46,
+    "share_pct": 5.5,
+    "leaders": [
+     "旺矽",
+     "穎崴",
+     "精測"
+    ]
+   },
+   {
+    "theme": "IC測試介面",
+    "cat": "晶片",
+    "median_5d": 19.93,
+    "up_valid": "4/4",
+    "heat": 0.96,
+    "net_5d_e8": 22.3,
+    "share_pct": 5.2,
+    "leaders": [
+     "旺矽",
+     "穎崴",
+     "雍智科技"
+    ]
+   },
+   {
+    "theme": "HDI高密度板",
+    "cat": "PCB",
+    "median_5d": 19.86,
+    "up_valid": "5/5",
+    "heat": 1.85,
+    "net_5d_e8": 129.03,
+    "share_pct": 9.0,
+    "leaders": [
+     "華通",
+     "燿華",
+     "定穎投控"
+    ]
+   },
+   {
+    "theme": "光收發模組",
+    "cat": "AI基礎設施",
+    "median_5d": 19.48,
+    "up_valid": "7/7",
+    "heat": 1.36,
+    "net_5d_e8": -9.59,
+    "share_pct": -1.5,
+    "leaders": [
+     "光聖",
+     "華星光",
+     "波若威"
+    ]
+   }
+  ],
+  "gaps_repeating": [
+   {
+    "code": "5274",
+    "name": "信驊",
+    "sector": "半導體",
+    "days_in_5": 4,
+    "today": true,
+    "pct_5d": 22.87
+   },
+   {
+    "code": "6199",
+    "name": "天品",
+    "sector": "其他",
+    "days_in_5": 4,
+    "today": true,
+    "pct_5d": 1.45
+   },
+   {
+    "code": "6538",
+    "name": "倉和",
+    "sector": "其他",
+    "days_in_5": 4,
+    "today": true,
+    "pct_5d": 28.87
+   },
+   {
+    "code": "6426",
+    "name": "統新",
+    "sector": "通信網路",
+    "days_in_5": 4,
+    "today": true,
+    "pct_5d": 21.02
+   },
+   {
+    "code": "5243",
+    "name": "乙盛-KY",
+    "sector": "平面顯示器",
+    "days_in_5": 4,
+    "today": true,
+    "pct_5d": 13.74
+   },
+   {
+    "code": "3691",
+    "name": "碩禾",
+    "sector": "太陽能產業",
+    "days_in_5": 4,
+    "today": true,
+    "pct_5d": 30.29
+   },
+   {
+    "code": "6588",
+    "name": "東典光電",
+    "sector": "通信網路",
+    "days_in_5": 4,
+    "today": true,
+    "pct_5d": 33.99
+   },
+   {
+    "code": "4991",
+    "name": "環宇-KY",
+    "sector": "半導體",
+    "days_in_5": 3,
+    "today": true,
+    "pct_5d": 18.08
+   },
+   {
+    "code": "7610",
+    "name": "聯友金屬-創",
+    "sector": "其他",
+    "days_in_5": 3,
+    "today": true,
+    "pct_5d": 4.88
+   },
+   {
+    "code": "3016",
+    "name": "嘉晶",
+    "sector": "半導體",
+    "days_in_5": 3,
+    "today": true,
+    "pct_5d": 11.67
+   }
+  ]
+ },
+ "us": {
+  "date": "2026-12-03",
+  "spy_5d": 2.99,
+  "signals_5d": [
+   {
+    "theme": "量子運算",
+    "cat": "科技",
+    "median_5d": 49.58,
+    "up_valid": "4/4",
+    "heat": 2.83,
+    "vs_spy_pt": 46.59,
+    "updown_ratio_20d": 1.15,
+    "leaders": [
+     "Rigetti",
+     "D-Wave",
+     "IonQ"
+    ]
+   },
+   {
+    "theme": "資安",
+    "cat": "科技",
+    "median_5d": 31.05,
+    "up_valid": "6/6",
+    "heat": 1.7,
+    "vs_spy_pt": 28.06,
+    "updown_ratio_20d": 1.44,
+    "leaders": [
+     "Cloudflare",
+     "Zscaler",
+     "Palo Alto"
+    ]
+   }
+  ],
+  "top5_median_5d": [
+   {
+    "theme": "量子運算",
+    "cat": "科技",
+    "median_5d": 49.58,
+    "up_valid": "4/4",
+    "heat": 2.83,
+    "vs_spy_pt": 46.59,
+    "updown_ratio_20d": 1.15,
+    "leaders": [
+     "Rigetti",
+     "D-Wave",
+     "IonQ"
+    ]
+   },
+   {
+    "theme": "資安",
+    "cat": "科技",
+    "median_5d": 31.05,
+    "up_valid": "6/6",
+    "heat": 1.7,
+    "vs_spy_pt": 28.06,
+    "updown_ratio_20d": 1.44,
+    "leaders": [
+     "Cloudflare",
+     "Zscaler",
+     "Palo Alto"
+    ]
+   },
+   {
+    "theme": "Oracle｜新雲端",
+    "cat": "Oracle",
+    "median_5d": 29.42,
+    "up_valid": "3/3",
+    "heat": 0.55,
+    "vs_spy_pt": 26.43,
+    "updown_ratio_20d": 0.73,
+    "leaders": [
+     "Nebius",
+     "CoreWeave",
+     "甲骨文"
+    ]
+   },
+   {
+    "theme": "LITE｜化合物半導體（磷化銦）",
+    "cat": "LITE",
+    "median_5d": 29.36,
+    "up_valid": "5/5",
+    "heat": 0.51,
+    "vs_spy_pt": 26.37,
+    "updown_ratio_20d": 1.11,
+    "leaders": [
+     "Coherent",
+     "Lumentum",
+     "AXT"
+    ]
+   },
+   {
+    "theme": "LITE｜光收發模組",
+    "cat": "LITE",
+    "median_5d": 25.4,
+    "up_valid": "3/3",
+    "heat": 0.46,
+    "vs_spy_pt": 22.41,
+    "updown_ratio_20d": 1.27,
+    "leaders": [
+     "Coherent",
+     "Fabrinet",
+     "AAOI"
+    ]
+   }
+  ]
+ }
+}
