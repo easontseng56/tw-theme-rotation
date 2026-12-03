@@ -1,0 +1,876 @@
+{
+ "version": "2026-12-03",
+ "market": "US",
+ "benchmarks": [
+  "SPY",
+  "QQQ",
+  "SMH"
+ ],
+ "note": "美股成分股：src=MM 取自 AI 五層蛋糕主檔的 MacroMicro AI 供應鏈清單（2026/11/17），src=整理 為本次補上的常見同業，皆待核對。",
+ "themes": [
+  {
+   "cat": "DELL",
+   "name": "DELL｜系統組裝",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "DELL",
+     "name": "戴爾",
+     "role": "系統組裝",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SMCI",
+     "name": "美超微",
+     "role": "系統組裝",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "HPE",
+     "name": "慧與",
+     "role": "系統組裝",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "CLS",
+     "name": "天弘",
+     "role": "系統組裝",
+     "tier": "待核對",
+     "src": "MM"
+    }
+   ]
+  },
+  {
+   "cat": "DELL",
+   "name": "DELL｜散熱解決方案",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "VRT",
+     "name": "Vertiv",
+     "role": "散熱解決方案",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "MOD",
+     "name": "Modine",
+     "role": "散熱解決方案",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "NVT",
+     "name": "nVent",
+     "role": "散熱解決方案",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "DELL",
+   "name": "DELL｜電源供應",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "ETN",
+     "name": "伊頓",
+     "role": "電源供應",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "VRT",
+     "name": "Vertiv",
+     "role": "電源供應",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "GEV",
+     "name": "GE Vernova",
+     "role": "電源供應",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "POWL",
+     "name": "Powell",
+     "role": "電源供應",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "Oracle",
+   "name": "Oracle｜新雲端",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "ORCL",
+     "name": "甲骨文",
+     "role": "新雲端",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "CRWV",
+     "name": "CoreWeave",
+     "role": "新雲端",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "NBIS",
+     "name": "Nebius",
+     "role": "新雲端",
+     "tier": "待核對",
+     "src": "MM"
+    }
+   ]
+  },
+  {
+   "cat": "Oracle",
+   "name": "Oracle｜超大雲端",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "MSFT",
+     "name": "微軟",
+     "role": "超大雲端",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "GOOGL",
+     "name": "Google",
+     "role": "超大雲端",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "AMZN",
+     "name": "亞馬遜",
+     "role": "超大雲端",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "META",
+     "name": "Meta",
+     "role": "超大雲端",
+     "tier": "待核對",
+     "src": "MM"
+    }
+   ]
+  },
+  {
+   "cat": "Oracle",
+   "name": "Oracle｜資料中心 REIT",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "EQIX",
+     "name": "Equinix",
+     "role": "資料中心 REIT",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "DLR",
+     "name": "Digital Realty",
+     "role": "資料中心 REIT",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "Oracle",
+   "name": "Oracle｜電力供應",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "CEG",
+     "name": "Constellation",
+     "role": "電力供應",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "VST",
+     "name": "Vistra",
+     "role": "電力供應",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "TLN",
+     "name": "Talen",
+     "role": "電力供應",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "MU",
+   "name": "MU｜前段設備",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "AMAT",
+     "name": "應材",
+     "role": "前段設備",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "LRCX",
+     "name": "科林研發",
+     "role": "前段設備",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "KLAC",
+     "name": "科磊",
+     "role": "前段設備",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "MU",
+   "name": "MU｜記憶體製造",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "MU",
+     "name": "美光",
+     "role": "記憶體製造",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "WDC",
+     "name": "威騰",
+     "role": "記憶體製造",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "SNDK",
+     "name": "閃迪",
+     "role": "記憶體製造",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "STX",
+     "name": "希捷",
+     "role": "記憶體製造",
+     "tier": "待核對",
+     "src": "MM"
+    }
+   ]
+  },
+  {
+   "cat": "MU",
+   "name": "MU｜SSD 控制器",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "SIMO",
+     "name": "慧榮",
+     "role": "SSD 控制器",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MRVL",
+     "name": "邁威爾",
+     "role": "SSD 控制器",
+     "tier": "待核對",
+     "src": "MM"
+    }
+   ]
+  },
+  {
+   "cat": "MU",
+   "name": "MU｜記憶體封測",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "AMKR",
+     "name": "Amkor",
+     "role": "記憶體封測",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "ASX",
+     "name": "日月光 ADR",
+     "role": "記憶體封測",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "MU",
+   "name": "MU｜探針卡測試",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "FORM",
+     "name": "FormFactor",
+     "role": "探針卡測試",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "TER",
+     "name": "泰瑞達",
+     "role": "探針卡測試",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "COHU",
+     "name": "Cohu",
+     "role": "探針卡測試",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "ARM",
+   "name": "ARM｜矽智財與 EDA",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "ARM",
+     "name": "安謀",
+     "role": "矽智財與 EDA",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SNPS",
+     "name": "新思",
+     "role": "矽智財與 EDA",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "CDNS",
+     "name": "益華",
+     "role": "矽智財與 EDA",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "RMBS",
+     "name": "Rambus",
+     "role": "矽智財與 EDA",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "ARM",
+   "name": "ARM｜行動與邊緣晶片",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "QCOM",
+     "name": "高通",
+     "role": "行動與邊緣晶片",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "AAPL",
+     "name": "蘋果",
+     "role": "行動與邊緣晶片",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SWKS",
+     "name": "思佳訊",
+     "role": "行動與邊緣晶片",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "QRVO",
+     "name": "Qorvo",
+     "role": "行動與邊緣晶片",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "ARM",
+   "name": "ARM｜晶圓代工",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "TSM",
+     "name": "台積電 ADR",
+     "role": "晶圓代工",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "INTC",
+     "name": "英特爾",
+     "role": "晶圓代工",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "GFS",
+     "name": "格芯",
+     "role": "晶圓代工",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "AMD",
+   "name": "AMD｜GPU 與 CPU",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "AMD",
+     "name": "超微",
+     "role": "GPU 與 CPU",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "NVDA",
+     "name": "輝達",
+     "role": "GPU 與 CPU",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "INTC",
+     "name": "英特爾",
+     "role": "GPU 與 CPU",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "AMD",
+   "name": "AMD｜客製 ASIC",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "AVGO",
+     "name": "博通",
+     "role": "客製 ASIC",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "MRVL",
+     "name": "邁威爾",
+     "role": "客製 ASIC",
+     "tier": "待核對",
+     "src": "MM"
+    }
+   ]
+  },
+  {
+   "cat": "AMD",
+   "name": "AMD｜高速互連",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "ALAB",
+     "name": "Astera Labs",
+     "role": "高速互連",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "CRDO",
+     "name": "Credo",
+     "role": "高速互連",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "MTSI",
+     "name": "MACOM",
+     "role": "高速互連",
+     "tier": "待核對",
+     "src": "MM"
+    }
+   ]
+  },
+  {
+   "cat": "AMD",
+   "name": "AMD｜代工與封裝",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "TSM",
+     "name": "台積電 ADR",
+     "role": "代工與封裝",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "AMKR",
+     "name": "Amkor",
+     "role": "代工與封裝",
+     "tier": "待核對",
+     "src": "MM"
+    }
+   ]
+  },
+  {
+   "cat": "LITE",
+   "name": "LITE｜化合物半導體（磷化銦）",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "LITE",
+     "name": "Lumentum",
+     "role": "化合物半導體（磷化銦）",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "COHR",
+     "name": "Coherent",
+     "role": "化合物半導體（磷化銦）",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "AXTI",
+     "name": "AXT",
+     "role": "化合物半導體（磷化銦）",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MTSI",
+     "name": "MACOM",
+     "role": "化合物半導體（磷化銦）",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "TSEM",
+     "name": "高塔",
+     "role": "化合物半導體（磷化銦）",
+     "tier": "待核對",
+     "src": "MM"
+    }
+   ]
+  },
+  {
+   "cat": "LITE",
+   "name": "LITE｜光收發模組",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "COHR",
+     "name": "Coherent",
+     "role": "光收發模組",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "AAOI",
+     "name": "AAOI",
+     "role": "光收發模組",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "FN",
+     "name": "Fabrinet",
+     "role": "光收發模組",
+     "tier": "待核對",
+     "src": "MM"
+    }
+   ]
+  },
+  {
+   "cat": "LITE",
+   "name": "LITE｜光纖與網通系統",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "GLW",
+     "name": "康寧",
+     "role": "光纖與網通系統",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "CIEN",
+     "name": "Ciena",
+     "role": "光纖與網通系統",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "ANET",
+     "name": "Arista",
+     "role": "光纖與網通系統",
+     "tier": "待核對",
+     "src": "MM"
+    },
+    {
+     "code": "CSCO",
+     "name": "思科",
+     "role": "光纖與網通系統",
+     "tier": "待核對",
+     "src": "MM"
+    }
+   ]
+  },
+  {
+   "cat": "LITE",
+   "name": "LITE｜測試設備",
+   "updated": "2026-12-03",
+   "source": "AI 五層蛋糕主檔的 MacroMicro 美股清單＋本次整理",
+   "stocks": [
+    {
+     "code": "KEYS",
+     "name": "是德",
+     "role": "測試設備",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "VIAV",
+     "name": "Viavi",
+     "role": "測試設備",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  }
+ ],
+ "chains": [
+  {
+   "name": "DELL",
+   "note": "AI 伺服器：系統組裝 → 散熱 → 電源",
+   "layers": [
+    {
+     "layer": "系統組裝",
+     "themes": [
+      "DELL｜系統組裝"
+     ]
+    },
+    {
+     "layer": "散熱解決方案",
+     "themes": [
+      "DELL｜散熱解決方案"
+     ]
+    },
+    {
+     "layer": "電源供應",
+     "themes": [
+      "DELL｜電源供應"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Oracle",
+   "note": "雲端與星際之門：新雲端 → 超大雲端 → 資料中心 → 電力",
+   "layers": [
+    {
+     "layer": "新雲端",
+     "themes": [
+      "Oracle｜新雲端"
+     ]
+    },
+    {
+     "layer": "超大雲端",
+     "themes": [
+      "Oracle｜超大雲端"
+     ]
+    },
+    {
+     "layer": "資料中心 REIT",
+     "themes": [
+      "Oracle｜資料中心 REIT"
+     ]
+    },
+    {
+     "layer": "電力供應",
+     "themes": [
+      "Oracle｜電力供應"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "MU",
+   "note": "記憶體：設備 → 製造 → 控制器 → 封測 → 測試",
+   "layers": [
+    {
+     "layer": "前段設備",
+     "themes": [
+      "MU｜前段設備"
+     ]
+    },
+    {
+     "layer": "記憶體製造",
+     "themes": [
+      "MU｜記憶體製造"
+     ]
+    },
+    {
+     "layer": "SSD 控制器",
+     "themes": [
+      "MU｜SSD 控制器"
+     ]
+    },
+    {
+     "layer": "記憶體封測",
+     "themes": [
+      "MU｜記憶體封測"
+     ]
+    },
+    {
+     "layer": "探針卡測試",
+     "themes": [
+      "MU｜探針卡測試"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ARM",
+   "note": "Arm 生態：IP 與 EDA → 晶片 → 代工",
+   "layers": [
+    {
+     "layer": "矽智財與 EDA",
+     "themes": [
+      "ARM｜矽智財與 EDA"
+     ]
+    },
+    {
+     "layer": "行動與邊緣晶片",
+     "themes": [
+      "ARM｜行動與邊緣晶片"
+     ]
+    },
+    {
+     "layer": "晶圓代工",
+     "themes": [
+      "ARM｜晶圓代工"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AMD",
+   "note": "AI 運算晶片：處理器 → 客製 ASIC → 高速互連 → 代工封裝",
+   "layers": [
+    {
+     "layer": "GPU 與 CPU",
+     "themes": [
+      "AMD｜GPU 與 CPU"
+     ]
+    },
+    {
+     "layer": "客製 ASIC",
+     "themes": [
+      "AMD｜客製 ASIC"
+     ]
+    },
+    {
+     "layer": "高速互連",
+     "themes": [
+      "AMD｜高速互連"
+     ]
+    },
+    {
+     "layer": "代工與封裝",
+     "themes": [
+      "AMD｜代工與封裝"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LITE",
+   "note": "光通訊：化合物半導體 → 光收發模組 → 光纖與系統 → 測試設備",
+   "layers": [
+    {
+     "layer": "化合物半導體（磷化銦）",
+     "themes": [
+      "LITE｜化合物半導體（磷化銦）"
+     ]
+    },
+    {
+     "layer": "光收發模組",
+     "themes": [
+      "LITE｜光收發模組"
+     ]
+    },
+    {
+     "layer": "光纖與網通系統",
+     "themes": [
+      "LITE｜光纖與網通系統"
+     ]
+    },
+    {
+     "layer": "測試設備",
+     "themes": [
+      "LITE｜測試設備"
+     ]
+    }
+   ]
+  }
+ ]
+}

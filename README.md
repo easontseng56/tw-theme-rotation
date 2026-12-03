@@ -49,3 +49,9 @@ cd site && python -m http.server 8000   # 開 http://localhost:8000
 - 證交所可能限制海外雲端 IP；若 Actions 抓取顯示 error，改用本機執行或台灣的主機。
 - N 日漲幅未還原除權息。
 - 成分股是原型的 75 組觀察樣本，tier 全為「待核對」。題材表中 2644、6806 查無官方行情，需確認代號。
+
+## 美股版（網址加 `#us`）
+
+- 題材：`site/themes-us.json`，依 6 張供應鏈地圖（DELL、Oracle、MU、ARM、AMD、LITE）分 23 段、65 檔；`src=MM` 取自 AI 五層蛋糕主檔的 MacroMicro 清單，其餘為整理補上，皆待核對。
+- 資料：`scripts/fetch_us.py` 每個美股交易日收盤後（台北時間 05:30）抓 Yahoo Finance 近 4 個月日線（非官方），輸出 `site/data/us_bundle.json`。
+- 美股沒有每日法人買賣超，第 ③ 步改用「相對 SPY」（題材中位漲幅 − SPY）與「量價比」（近 20 日上漲日成交值 ÷ 下跌日成交值）。

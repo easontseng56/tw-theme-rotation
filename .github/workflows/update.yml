@@ -5,9 +5,11 @@ on:
     # 台北時間週一至週五 15:20 與 17:50（上櫃最晚約 17:35 完成）
     - cron: "20 7 * * 1-5"
     - cron: "50 9 * * 1-5"
+    # 美股收盤後：台北時間週二至週六 05:30（美東 16:30 標準時間）
+    - cron: "30 21 * * 1-5"
   push:
     branches: [main]
-    paths: ["site/themes.json", "site/index.html", "scripts/**", ".github/workflows/**"]
+    paths: ["site/themes.json", "site/themes-us.json", "site/index.html", "scripts/**", ".github/workflows/**"]
   workflow_dispatch:
     inputs:
       backfill:
@@ -44,6 +46,9 @@ jobs:
           elif [ "${{ github.event_name }}" != "push" ]; then
             python scripts/fetch.py
           fi
+      - name: 抓取美股（Yahoo Finance）
+        continue-on-error: true
+        run: python scripts/fetch_us.py
       - name: 產生前端資料包
         run: python scripts/build_bundle.py
       - name: 存回資料
