@@ -31,8 +31,8 @@ function source(){if(demo)return sample??=makeSample();const s={...official};for
 
 function snapshot(){
  const src=source(),dates=Object.keys(src).sort(),n=+$('period').value,date=dates.at(-1),today=src[date]??{},prior=src[dates.at(-1-n)]??{};
- const prev20=dates.length>=21?dates.slice(-21,-1).map(d=>src[d]):[],flow=dates.length>=5?dates.slice(-5).map(d=>src[d]):[];
- return{date,dates,today,pick(code){
+ const prev20=dates.length>=21?dates.slice(-21,-1).map(d=>src[d]):[],flowDates=dates.filter(d=>{const s=meta.status[d];return demo||!s||(s.twse_i==='ok'&&s.tpex_i==='ok')}).slice(-5),flow=flowDates.length===5?flowDates.map(d=>src[d]):[];
+ return{date,dates,today,flowEnd:flowDates.at(-1),pick(code){
   const a=today[code],b=prior[code];
   const base=n===1&&a?.change!=null?a.close-a.change:b?.close;
   const pct=a?.close>0&&base>0?(a.close/base-1)*100:null;
@@ -64,7 +64,7 @@ function signals(data){
 function reviewText(){
  const snap=snapshot(),data=compute(snap),s=signals(data),per={1:'當日',5:'近 5 日',20:'近 20 日'}[$('period').value];
  const f=r=>`・${r.t.name}（${r.t.cat}）中位 ${r.median>0?'+':''}${fmt(r.median,2)}%｜上漲 ${r.up}/${r.valid.length}｜放大 ${r.heat==null?'—':fmt(r.heat,2)+'×'}｜法人 5 日 ${r.net>0?'+':''}${fmt(r.net/1e8,2)} 億（占 ${fmt(r.share,1)}%，覆蓋 ${r.flowCount}/${r.stocks.length}）｜領漲 ${r.valid.slice(0,3).map(x=>x.name||x.code).join('、')}`;
- return[`【題材復盤】行情日 ${snap.date??'—'}｜期間 ${per}${demo?'｜⚠ 示範資料':''}`,
+ return[`【題材復盤】行情日 ${snap.date??'—'}｜法人算到 ${snap.flowEnd??'—'}｜期間 ${per}${demo?'｜⚠ 示範資料':''}`,
   `三訊號：中位前 ${RULE.top} 且 >0、上漲比例 ≥ ${RULE.breadth*100}%、${s.heatOK?'成交放大 ≥ '+RULE.heat+'×、':'（成交放大資料不足，暫不判斷）'}法人 5 日淨買`,'',
   `▶ 三訊號成立（候選觀察）${s.pass.length} 個`,...(s.pass.length?s.pass.map(f):['・無']),'',
   `◆ 價強但法人 5 日淨賣（記錄、不追）${s.diverge.length} 個`,...(s.diverge.length?s.diverge.slice(0,10).map(f):['・無']),'',
@@ -91,7 +91,7 @@ function render(){
  $('demo').textContent=demo?'返回實際行情':'查看示範';
  const stale=!demo&&snap.date&&snap.date<lastWeekday();
  const need=+$('period').value+1;
- $('status').innerHTML=demo?'<span class="warn">示範行情 · 模擬資料，數字不具意義</span>':(snap.date?'行情日期 <b>'+snap.date+'</b>'+(stale?' <span class="warn">（非最新交易日：可能休市、尚未更新或排程失敗）</span>':'')+(snap.dates.length<need?' <span class="warn">· 累積 '+snap.dates.length+' 日，不足以計算此期間</span>':'')+(snap.dates.length<21?' <span class="warn">· 成交放大需 21 日</span>':''):'')+(message?' · '+esc(message):'');
+ $('status').innerHTML=demo?'<span class="warn">示範行情 · 模擬資料，數字不具意義</span>':(snap.date?'行情日期 <b>'+snap.date+'</b>'+(stale?' <span class="warn">（非最新交易日：可能休市、尚未更新或排程失敗）</span>':'')+(snap.dates.length<need?' <span class="warn">· 累積 '+snap.dates.length+' 日，不足以計算此期間</span>':'')+(snap.dates.length<21?' <span class="warn">· 成交放大需 21 日</span>':'')+(snap.flowEnd&&snap.flowEnd!==snap.date?' · <span class="warn">法人資料算到 '+snap.flowEnd+'（'+snap.date+' 尚未公布齊全）</span>':''):'')+(message?' · '+esc(message):'');
  $('markets').innerHTML=marketLine(snap.date);
  if(selected!=null&&$('detail').open)detail(selected,false);
 }
