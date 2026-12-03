@@ -78,7 +78,10 @@ def tpex_quotes(d):
     if not t: return None
     f = t["fields"]
     ic, iname, iclose, ich, iamt = col(f, "代號"), col(f, "名稱"), col(f, "收盤"), col(f, "漲跌"), col(f, "成交金額")
-    return {r[ic].strip(): {"n": r[iname].strip(), "c": num(r[iclose]), "ch": num(r[ich]), "a": num(r[iamt]), "m": "上櫃"} for r in t["data"]}
+    try: ish = col(f, "發行股數")
+    except KeyError: ish = None
+    return {r[ic].strip(): {"n": r[iname].strip(), "c": num(r[iclose]), "ch": num(r[ich]), "a": num(r[iamt]), "m": "上櫃",
+            **({"s": num(r[ish])} if ish is not None else {})} for r in t["data"]}
 
 def tpex_inst(d):
     j = http("https://www.tpex.org.tw/www/zh-tw/insti/dailyTrade", {"type": "Daily", "sect": "EW", "date": roc_slash(d), "response": "json"})
@@ -87,6 +90,22 @@ def tpex_inst(d):
     if not t: return None
     f = t["fields"]; ic, inet = col(f, "代號"), col(f, "三大法人買賣超股數合計", last=True)
     return {r[ic].strip(): num(r[inet]) for r in t["data"]}
+
+SHARES = ROOT / "site" / "data" / "shares_twse.json"
+
+def update_twse_shares(max_age_days=7):
+    """上市公司已發行普通股數（證交所 OpenAPI t187ap03_L），供市值加權使用；失敗不影響其他資料。"""
+    try:
+        if SHARES.exists() and (time.time() - SHARES.stat().st_mtime) < max_age_days * 86400:
+            old = json.loads(SHARES.read_text(encoding="utf-8"))
+            if old.get("shares"): return
+        rows = http("https://openapi.twse.com.tw/v1/opendata/t187ap03_L")
+        key = next(k for k in rows[0] if "已發行普通股數" in k)
+        shares = {str(r["公司代號"]).strip(): num(r[key]) for r in rows if num(r.get(key))}
+        SHARES.write_text(json.dumps({"updated": dt.datetime.now(TZ).isoformat(timespec="seconds"), "field": key, "shares": shares}, ensure_ascii=False), encoding="utf-8")
+        print(f"上市發行股數 {len(shares)} 檔（欄位：{key}）")
+    except Exception as e:
+        print("上市發行股數更新失敗：", str(e)[:200])
 
 def fetch_day(d):
     parts, status = {}, {}
@@ -119,8 +138,10 @@ def complete(p):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--date"); ap.add_argument("--backfill", type=int, default=0)
+    ap.add_argument("--date"); ap.add_argument("--backfill", type=int, default=0); ap.add_argument("--shares-only", action="store_true")
     a = ap.parse_args()
+    update_twse_shares()
+    if a.shares_only: return
     today = dt.datetime.now(TZ).date()
     if a.backfill:
         d, have, tries = today, 0, 0

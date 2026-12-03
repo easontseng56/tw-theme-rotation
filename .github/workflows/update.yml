@@ -46,6 +46,9 @@ jobs:
           elif [ "${{ github.event_name }}" != "push" ]; then
             python scripts/fetch.py
           fi
+      - name: 更新上市發行股數（市值加權用，每週一次）
+        continue-on-error: true
+        run: python scripts/fetch.py --shares-only
       - name: 抓取美股（Yahoo Finance）
         continue-on-error: true
         run: python scripts/fetch_us.py
