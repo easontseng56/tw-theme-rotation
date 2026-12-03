@@ -7,7 +7,7 @@ on:
     - cron: "50 9 * * 1-5"
   push:
     branches: [main]
-    paths: ["site/themes.json", "site/index.html", "scripts/**"]
+    paths: ["site/themes.json", "site/index.html", "scripts/**", ".github/workflows/**"]
   workflow_dispatch:
     inputs:
       backfill:
@@ -34,11 +34,14 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: 抓取官方資料
-        if: github.event_name != 'push'
         run: |
+          have=$(ls site/data/daily/*.json 2>/dev/null | wc -l)
           if [ "${{ github.event.inputs.backfill }}" != "" ] && [ "${{ github.event.inputs.backfill }}" != "0" ]; then
             python scripts/fetch.py --backfill ${{ github.event.inputs.backfill }}
-          else
+          elif [ "$have" -lt 21 ]; then
+            echo "目前只有 $have 個交易日，自動回填 25 日"
+            python scripts/fetch.py --backfill 25
+          elif [ "${{ github.event_name }}" != "push" ]; then
             python scripts/fetch.py
           fi
       - name: 產生前端資料包
