@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""把 daily/*.json 中屬於 themes.json 成分股的資料，壓成前端讀的 site/data/bundle.json（最近 45 個交易日）。"""
+import json, datetime as dt
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = ROOT / "site"
+KEEP = 45
+
+def main():
+    themes = json.loads((SITE / "themes.json").read_text(encoding="utf-8"))["themes"]
+    codes = sorted({s["code"] for t in themes for s in t["stocks"]})
+    files = sorted((SITE / "data" / "daily").glob("*.json"))[-KEEP:]
+    days = [json.loads(p.read_text(encoding="utf-8")) for p in files]
+    names, market, q = {}, {}, {c: [] for c in codes}
+    for day in days:
+        quotes = day["quotes"]
+        for c in codes:
+            r = quotes.get(c)
+            if r:
+                names[c] = r["n"]; market[c] = r["m"]
+                q[c].append([r["c"], r["ch"], r["a"], r.get("i")])
+            else:
+                q[c].append(None)
+    missing = [c for c in codes if c not in names]
+    bundle = {
+        "generated": dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).isoformat(timespec="seconds"),
+        "dates": [d["date"] for d in days],
+        "status": {d["date"]: d["status"] for d in days},
+        "names": names, "market": market, "q": q,
+        "unknownCodes": missing,  # 題材表裡、但官方行情查無的代號（可能下市、改號或打錯）
+    }
+    out = SITE / "data" / "bundle.json"
+    out.write_text(json.dumps(bundle, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"{out}：{len(days)} 個交易日，{len(codes)} 檔，查無代號 {missing}")
+
+if __name__ == "__main__":
+    main()
