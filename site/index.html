@@ -4,17 +4,17 @@
 @media(max-width:700px){main,.wrap{padding:12px}.stats{display:grid;grid-template-columns:1fr 1fr}.tile{min-width:0}.tile strong{font-size:1.2rem}}
 </style></head><body><header><div class="wrap"><div class="bar"><div class="bar"><b class="accent">盤後復盤</b><a class="mk" id="mkTW" href="./">台股</a><a class="mk" id="mkUS" href="./#us">美股</a></div><div class="bar"><label class="file">匯入 CSV<input id="upload" type="file" accept=".csv" hidden></label><button id="demo">查看示範</button></div></div><h1 id="h1">台股題材輪動</h1><p id="status" class="notice" role="status">讀取中…</p><p id="markets" class="notice"></p></div></header><main>
 <section class="stats"><div class="tile"><small>題材總數</small><strong id="count"></strong></div><div class="tile"><small>上漲題材</small><strong id="rising">—</strong></div><div class="tile"><small>行情涵蓋</small><strong id="coverage">—</strong></div><div class="tile"><small>交易日數</small><strong id="days">—</strong></div></section>
-<div class="filters"><input type="search" id="query" placeholder="搜尋題材、公司或股票代號" aria-label="搜尋題材、公司或股票代號"><select id="chain" aria-label="供應鏈總覽"><option value="">供應鏈總覽…</option></select><select id="category" aria-label="題材分類"><option value="">全部分類</option></select><button id="watch" aria-pressed="false">只顯示追蹤</button><button id="signal" aria-pressed="false" title="中位漲幅前 15 名且 > 0、上漲比例 ≥ 60%、成交放大 ≥ 1.5×、近 5 日法人淨買">三訊號篩選</button><button id="copy">複製今日復盤</button><select id="period" aria-label="期間"><option value="1">當日</option><option value="5">近 5 日</option><option value="20">近 20 日</option></select><select id="sort" aria-label="排名依據"><option value="median">中位漲幅</option><option value="breadth">上漲比例</option><option value="amount">成交金額</option><option value="heat">成交放大</option><option value="net" id="oNet">近 5 日法人淨額</option><option value="share" id="oShare">法人占成交值</option></select></div>
+<div class="filters"><input type="search" id="query" placeholder="搜尋題材、公司或股票代號" aria-label="搜尋題材、公司或股票代號"><select id="chain" aria-label="供應鏈總覽"><option value="">供應鏈總覽…</option></select><select id="category" aria-label="題材分類"><option value="">全部分類</option></select><button id="watch" aria-pressed="false">只顯示追蹤</button><button id="signal" aria-pressed="false" title="中位漲幅前 15%（至少 8 名）且 > 0、上漲比例 ≥ 60%、成交放大 ≥ 1.5×、近 5 日法人淨買">三訊號篩選</button><button id="copy">複製今日復盤</button><select id="period" aria-label="期間"><option value="1">當日</option><option value="5">近 5 日</option><option value="20">近 20 日</option></select><select id="sort" aria-label="排名依據"><option value="median">中位漲幅</option><option value="breadth">上漲比例</option><option value="amount">成交金額</option><option value="heat">成交放大</option><option value="net" id="oNet">近 5 日法人淨額</option><option value="share" id="oShare">法人占成交值</option></select></div>
 <section id="chainView" class="chain" hidden></section>
 <div class="scroller"><table class="num"><thead><tr><th>排名</th><th>題材</th><th>中位漲幅</th><th>上漲／有效（全部）</th><th id="hAmt">成交額（億）</th><th>成交放大</th><th id="hNet">近 5 日法人（億）</th><th id="hShare">占成交值</th><th id="hCov">法人覆蓋</th><th>領漲股</th></tr></thead><tbody id="rows"></tbody></table></div><p id="matched"></p>
-<details><summary>計算方式與資料來源</summary><div id="usNote"><p><b>美股資料</b>：每個美股交易日收盤後（台北時間清晨）由排程從 Yahoo Finance 抓取近 4 個月日線（非官方資料，偶有缺漏或限速）。報酬用還原收盤價計算，成交值＝收盤價 × 成交量。成分股依 6 張供應鏈地圖（DELL、Oracle、MU、ARM、AMD、LITE）分段，src=MM 取自 AI 五層蛋糕主檔的 MacroMicro 清單，其餘為整理補上，皆待核對。</p><p><b>美股沒有每日法人買賣超</b>，第 ③ 步改用兩個替代訊號：<b>相對 SPY</b>＝題材中位漲幅 − SPY 同期漲幅（百分點）；<b>量價比</b>＝近 20 日成分股「上漲日成交值 ÷ 下跌日成交值」，&gt; 1 代表上漲日量大、資金偏流入。兩者都是由價量推估，不是實際看到誰在買，可信度低於台股法人資料。◆＝中位漲幅 &gt; 0 但量價比 &lt; 1。<b>三訊號</b>：中位前 8 名且 &gt; 0、上漲比例 ≥ 60%、成交放大 ≥ 1.5 倍、相對 SPY &gt; 0 且量價比 &gt; 1。</p></div><div id="twNote">
+<details><summary>計算方式與資料來源</summary><div id="usNote"><p><b>美股資料</b>：每個美股交易日收盤後（台北時間清晨）由排程從 Yahoo Finance 抓取近 4 個月日線（非官方資料，偶有缺漏或限速）。報酬用還原收盤價計算，成交值＝收盤價 × 成交量。成分股依 6 張供應鏈地圖（DELL、Oracle、MU、ARM、AMD、LITE）分段，src=MM 取自 AI 五層蛋糕主檔的 MacroMicro 清單，其餘為整理補上，皆待核對。</p><p><b>美股沒有每日法人買賣超</b>，第 ③ 步改用兩個替代訊號：<b>相對 SPY</b>＝題材中位漲幅 − SPY 同期漲幅（百分點）；<b>量價比</b>＝近 20 日成分股「上漲日成交值 ÷ 下跌日成交值」，&gt; 1 代表上漲日量大、資金偏流入。兩者都是由價量推估，不是實際看到誰在買，可信度低於台股法人資料。◆＝中位漲幅 &gt; 0 但量價比 &lt; 1。<b>三訊號</b>：中位前 15%（至少 8 名）且 &gt; 0、上漲比例 ≥ 60%、成交放大 ≥ 1.5 倍、相對 SPY &gt; 0 且量價比 &gt; 1。</p></div><div id="twNote">
 <p><b>資料</b>：每個交易日盤後由排程抓取證交所「每日收盤行情（MI_INDEX）」「三大法人買賣超日報（T86）」與櫃買中心「上櫃股票每日收盤行情」「三大法人買賣明細」，存成靜態檔供本頁讀取。題材成分股由本站整理（themes.json），一檔可屬多個題材，因此各題材金額不可相加當作全市場。</p>
 <p><b>中位漲幅</b>：當日用交易所漲跌價差與收盤價換算（收盤 ÷（收盤 − 漲跌）− 1）；近 N 日用期末收盤 ÷ N 個交易日前收盤 − 1，未還原除權息。再取題材內中位數。缺期初或期末行情者排除。</p>
 <p><b>上漲比例</b>：期間報酬為正的檔數 ÷ 有有效報酬的檔數；括號內為題材總檔數。</p>
 <p><b>成交放大</b>：同一批有完整 21 日成交額的個股，今日成交額合計 ÷ 前 20 個交易日日均成交額合計。</p>
 <p><b>法人淨額</b>：每日三大法人買賣超股數 × 當日收盤價，加總最近 5 個交易日；只納入 5 天皆有資料的成分股。<b>占成交值</b>＝法人淨額 ÷ 同一批股票同 5 日成交額合計。<b>覆蓋</b>＝納入檔數／題材總檔數。缺資料留空，0 代表來源確實為 0。</p>
 <p>價強（中位漲幅 &gt; 0）但近 5 日法人淨賣的題材，排行中會以 <span class="both">◆</span> 標記，復盤時兩個訊號都要記下。</p>
-<p><b>三訊號篩選</b>：所選期間中位漲幅前 15 名且 &gt; 0、上漲比例 ≥ 60%、成交放大 ≥ 1.5 倍、近 5 日法人淨買，四條件同時成立。成交放大未滿 21 個交易日時暫以其餘條件篩選。<b>供應鏈總覽</b>：選一條鏈，各段依上下游排列，徽章為鏈內中位漲幅名次，色塊為成分股漲跌；切換期間會同步更新。<b>複製今日復盤</b>會把三訊號題材與 ◆ 題材整理成可貼上的文字。</p>
+<p><b>三訊號篩選</b>：所選期間中位漲幅前 15%（至少 8 名）且 &gt; 0、上漲比例 ≥ 60%、成交放大 ≥ 1.5 倍、近 5 日法人淨買，四條件同時成立。成交放大未滿 21 個交易日時暫以其餘條件篩選。<b>供應鏈總覽</b>：選一條鏈，各段依上下游排列，徽章為鏈內中位漲幅名次，色塊為成分股漲跌；切換期間會同步更新。<b>複製今日復盤</b>會把三訊號題材與 ◆ 題材整理成可貼上的文字。</p>
 </div><p><a href="https://www.twse.com.tw/zh/trading/foreign/t86.html">上市法人日報</a> · <a href="https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html">上櫃法人日報</a> · 本頁為公開資料整理，不構成投資建議。</p></details>
 </main><dialog id="detail"><div class="bar"><h2 id="detailTitle"></h2><form method="dialog"><button>關閉</button></form></div><p id="detailMeta"></p><div id="heatmap" class="heat"></div><div class="scroller"><table class="num"><thead><tr><th>代號</th><th>名稱</th><th>供應鏈角色</th><th>漲跌幅</th><th id="dAmt">成交額（億）</th><th>成交放大</th><th id="dNet">近 5 日法人（億）</th><th id="dMk">市場</th></tr></thead><tbody id="members"></tbody></table></div></dialog>
 <dialog id="review"><div class="bar"><h2>今日復盤</h2><form method="dialog"><button>關閉</button></form></div><p id="reviewNote"></p><textarea id="reviewText" rows="16" style="width:100%;font:14px/1.5 ui-monospace,monospace;background:#0f1b25;color:inherit;border:1px solid var(--line);border-radius:8px;padding:10px"></textarea></dialog>
@@ -62,12 +62,13 @@ function compute(snap){return themes.map((t,i)=>{
 })}
 
 // 三訊號門檻（可直接改數字）
-const RULE={top:US?8:15,breadth:0.6,heat:1.5,flow:1};
+const RULE={breadth:0.6,heat:1.5,flow:1};
+const topN=()=>Math.max(8,Math.round(themes.length*0.15));
 const flowOK=r=>US?(r.net>0&&r.share>RULE.flow):r.net>0;
 const div=r=>r.median>0&&(US?(r.share!=null&&r.share<1):r.net<0);
 function signals(data){
  const heatOK=data.some(r=>r.heat!=null);
- const top=new Set(data.filter(r=>r.median!=null).sort((a,b)=>b.median-a.median).slice(0,RULE.top).map(r=>r.i));
+ const top=new Set(data.filter(r=>r.median!=null).sort((a,b)=>b.median-a.median).slice(0,topN()).map(r=>r.i));
  const pass=data.filter(r=>top.has(r.i)&&r.median>0&&r.breadth>=RULE.breadth&&(!heatOK||r.heat>=RULE.heat)&&flowOK(r)).sort((a,b)=>b.median-a.median);
  const diverge=data.filter(div).sort((a,b)=>b.median-a.median);
  return{heatOK,pass,ids:new Set(pass.map(r=>r.i)),diverge};
@@ -81,7 +82,7 @@ function reviewText(){
  const snap=snapshot(),data=compute(snap),s=signals(data),per={1:'當日',5:'近 5 日',20:'近 20 日'}[$('period').value];
  const f=r=>`・${r.t.name}（${r.t.cat}）中位 ${r.median>0?'+':''}${fmt(r.median,2)}%｜上漲 ${r.up}/${r.valid.length}｜放大 ${r.heat==null?'—':fmt(r.heat,2)+'×'}｜${US?'相對 SPY '+(r.net>0?'+':'')+fmt(r.net,2)+' pt｜量價比 '+fmt(r.share,2)+'×':'法人 5 日 '+(r.net>0?'+':'')+fmt(r.net/1e8,2)+' 億（占 '+fmt(r.share,1)+'%，覆蓋 '+r.flowCount+'/'+r.stocks.length+'）'}｜領漲 ${r.valid.slice(0,3).map(x=>x.name||x.code).join('、')}`;
  return[`【${US?'美股':'台股'}題材復盤】行情日 ${snap.date??'—'}${US?'':'｜法人算到 '+(snap.flowEnd??'—')}｜期間 ${per}${demo?'｜⚠ 示範資料':''}`,
-  `三訊號：中位前 ${RULE.top} 且 >0、上漲比例 ≥ ${RULE.breadth*100}%、${s.heatOK?'成交放大 ≥ '+RULE.heat+'×、':'（成交放大資料不足，暫不判斷）'}${US?'相對 SPY > 0 且量價比 > 1':'法人 5 日淨買'}`,'',
+  `三訊號：中位前 ${topN()} 且 >0、上漲比例 ≥ ${RULE.breadth*100}%、${s.heatOK?'成交放大 ≥ '+RULE.heat+'×、':'（成交放大資料不足，暫不判斷）'}${US?'相對 SPY > 0 且量價比 > 1':'法人 5 日淨買'}`,'',
   `▶ 三訊號成立（候選觀察）${s.pass.length} 個`,...(s.pass.length?s.pass.map(f):['・無']),'',
   `◆ ${US?'價強但下跌日成交較大':'價強但法人 5 日淨賣'}（記錄、不追）${s.diverge.length} 個`,...(s.diverge.length?s.diverge.slice(0,10).map(f):['・無']),'',
   ...chainLines(data),
@@ -143,7 +144,7 @@ function loadBundle(b){
 }
 async function init(){
  try{
-  if(US){document.title='美股題材輪動';$('h1').textContent='美股題材輪動';$('hAmt').textContent=$('dAmt').textContent='成交值（百萬美元）';$('hNet').textContent='相對 SPY';$('hShare').textContent='量價比（20 日）';$('hCov').textContent='量價覆蓋';$('dNet').textContent='量價比';$('dMk').textContent='代號';$('oNet').textContent='相對 SPY';$('oShare').textContent='量價比';$('upload').parentElement.hidden=true;$('signal').title='中位漲幅前 8 名且 > 0、上漲比例 ≥ 60%、成交放大 ≥ 1.5×、相對 SPY > 0 且量價比 > 1';$('twNote').hidden=true}else $('usNote').hidden=true;
+  if(US){document.title='美股題材輪動';$('h1').textContent='美股題材輪動';$('hAmt').textContent=$('dAmt').textContent='成交值（百萬美元）';$('hNet').textContent='相對 SPY';$('hShare').textContent='量價比（20 日）';$('hCov').textContent='量價覆蓋';$('dNet').textContent='量價比';$('dMk').textContent='代號';$('oNet').textContent='相對 SPY';$('oShare').textContent='量價比';$('upload').parentElement.hidden=true;$('signal').title='中位漲幅前 15%（至少 8 名）且 > 0、上漲比例 ≥ 60%、成交放大 ≥ 1.5×、相對 SPY > 0 且量價比 > 1';$('twNote').hidden=true}else $('usNote').hidden=true;
   $(US?'mkUS':'mkTW').classList.add('on');
   const T=window.__THEMES__??await fetch(US?'themes-us.json':'themes.json',{cache:'no-cache'}).then(r=>r.json());
   themes=T.themes;chains=T.chains||[];$('chain').insertAdjacentHTML('beforeend',chains.map(c=>'<option>'+esc(c.name)+'</option>').join(''));allCodes=[...new Set(themes.flatMap(t=>t.stocks.map(s=>s.code)))];

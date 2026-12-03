@@ -4,7 +4,8 @@
  "benchmarks": [
   "SPY",
   "QQQ",
-  "SMH"
+  "SMH",
+  "IWM"
  ],
  "note": "美股成分股：src=MM 取自 AI 五層蛋糕主檔的 MacroMicro AI 供應鏈清單（2026/11/17），src=整理 為本次補上的常見同業，皆待核對。",
  "themes": [
@@ -59,7 +60,7 @@
     },
     {
      "code": "MOD",
-     "name": "Modine",
+     "name": "Modexus（原 Modine）",
      "role": "散熱解決方案",
      "tier": "待核對",
      "src": "整理"
@@ -684,6 +685,1670 @@
      "code": "VIAV",
      "name": "Viavi",
      "role": "測試設備",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "科技",
+   "name": "七巨頭",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "AAPL",
+     "name": "蘋果",
+     "role": "七巨頭",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MSFT",
+     "name": "微軟",
+     "role": "七巨頭",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "GOOGL",
+     "name": "Google",
+     "role": "七巨頭",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "AMZN",
+     "name": "亞馬遜",
+     "role": "七巨頭",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "META",
+     "name": "Meta",
+     "role": "七巨頭",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "NVDA",
+     "name": "輝達",
+     "role": "七巨頭",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "TSLA",
+     "name": "特斯拉",
+     "role": "七巨頭",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "科技",
+   "name": "企業軟體",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "CRM",
+     "name": "Salesforce",
+     "role": "企業軟體",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "NOW",
+     "name": "ServiceNow",
+     "role": "企業軟體",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "ADBE",
+     "name": "Adobe",
+     "role": "企業軟體",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "INTU",
+     "name": "Intuit",
+     "role": "企業軟體",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "WDAY",
+     "name": "Workday",
+     "role": "企業軟體",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "科技",
+   "name": "資安",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "CRWD",
+     "name": "CrowdStrike",
+     "role": "資安",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "PANW",
+     "name": "Palo Alto",
+     "role": "資安",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "ZS",
+     "name": "Zscaler",
+     "role": "資安",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "FTNT",
+     "name": "Fortinet",
+     "role": "資安",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "NET",
+     "name": "Cloudflare",
+     "role": "資安",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "OKTA",
+     "name": "Okta",
+     "role": "資安",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "科技",
+   "name": "AI 軟體與數據",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "PLTR",
+     "name": "Palantir",
+     "role": "AI 軟體與數據",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SNOW",
+     "name": "Snowflake",
+     "role": "AI 軟體與數據",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "DDOG",
+     "name": "Datadog",
+     "role": "AI 軟體與數據",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MDB",
+     "name": "MongoDB",
+     "role": "AI 軟體與數據",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "科技",
+   "name": "量子運算",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "IONQ",
+     "name": "IonQ",
+     "role": "量子運算",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "RGTI",
+     "name": "Rigetti",
+     "role": "量子運算",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "QBTS",
+     "name": "D-Wave",
+     "role": "量子運算",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "QUBT",
+     "name": "Quantum Computing",
+     "role": "量子運算",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "新興",
+   "name": "太空",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "RKLB",
+     "name": "Rocket Lab",
+     "role": "太空",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "ASTS",
+     "name": "AST SpaceMobile",
+     "role": "太空",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "LUNR",
+     "name": "Intuitive Machines",
+     "role": "太空",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "PL",
+     "name": "Planet Labs",
+     "role": "太空",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "IRDM",
+     "name": "Iridium",
+     "role": "太空",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "新興",
+   "name": "國防軍工",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "LMT",
+     "name": "洛克希德",
+     "role": "國防軍工",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "NOC",
+     "name": "諾斯洛普",
+     "role": "國防軍工",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "RTX",
+     "name": "RTX",
+     "role": "國防軍工",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "GD",
+     "name": "通用動力",
+     "role": "國防軍工",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "LHX",
+     "name": "L3Harris",
+     "role": "國防軍工",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "新興",
+   "name": "無人機",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "AVAV",
+     "name": "AeroVironment",
+     "role": "無人機",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "KTOS",
+     "name": "Kratos",
+     "role": "無人機",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "ONDS",
+     "name": "Ondas",
+     "role": "無人機",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "新興",
+   "name": "核能",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "CCJ",
+     "name": "Cameco",
+     "role": "核能",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "OKLO",
+     "name": "Oklo",
+     "role": "核能",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SMR",
+     "name": "NuScale",
+     "role": "核能",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "LEU",
+     "name": "Centrus",
+     "role": "核能",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "BWXT",
+     "name": "BWX",
+     "role": "核能",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "新興",
+   "name": "機器人與自動化",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "ISRG",
+     "name": "直覺手術",
+     "role": "機器人與自動化",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "ROK",
+     "name": "羅克韋爾",
+     "role": "機器人與自動化",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SYM",
+     "name": "Symbotic",
+     "role": "機器人與自動化",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "TER",
+     "name": "泰瑞達",
+     "role": "機器人與自動化",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "新興",
+   "name": "電動車",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "TSLA",
+     "name": "特斯拉",
+     "role": "電動車",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "RIVN",
+     "name": "Rivian",
+     "role": "電動車",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "LCID",
+     "name": "Lucid",
+     "role": "電動車",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "新興",
+   "name": "加密貨幣概念",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "COIN",
+     "name": "Coinbase",
+     "role": "加密貨幣概念",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MSTR",
+     "name": "Strategy",
+     "role": "加密貨幣概念",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MARA",
+     "name": "MARA",
+     "role": "加密貨幣概念",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "RIOT",
+     "name": "Riot",
+     "role": "加密貨幣概念",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "HOOD",
+     "name": "Robinhood",
+     "role": "加密貨幣概念",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "能源",
+   "name": "油氣上游",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "XOM",
+     "name": "埃克森美孚",
+     "role": "油氣上游",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "CVX",
+     "name": "雪佛龍",
+     "role": "油氣上游",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "COP",
+     "name": "康菲",
+     "role": "油氣上游",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "OXY",
+     "name": "西方石油",
+     "role": "油氣上游",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "能源",
+   "name": "油服",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "SLB",
+     "name": "SLB",
+     "role": "油服",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "HAL",
+     "name": "哈里伯頓",
+     "role": "油服",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "BKR",
+     "name": "貝克休斯",
+     "role": "油服",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "能源",
+   "name": "天然氣與 LNG",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "LNG",
+     "name": "Cheniere",
+     "role": "天然氣與 LNG",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "EQT",
+     "name": "EQT",
+     "role": "天然氣與 LNG",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "KMI",
+     "name": "Kinder Morgan",
+     "role": "天然氣與 LNG",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "WMB",
+     "name": "Williams",
+     "role": "天然氣與 LNG",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "能源",
+   "name": "太陽能",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "FSLR",
+     "name": "First Solar",
+     "role": "太陽能",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "ENPH",
+     "name": "Enphase",
+     "role": "太陽能",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "NXT",
+     "name": "Nextpower",
+     "role": "太陽能",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SEDG",
+     "name": "SolarEdge",
+     "role": "太陽能",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "能源",
+   "name": "電力公用事業",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "NEE",
+     "name": "NextEra",
+     "role": "電力公用事業",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "DUK",
+     "name": "杜克能源",
+     "role": "電力公用事業",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SO",
+     "name": "南方電力",
+     "role": "電力公用事業",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "AEP",
+     "name": "美國電力",
+     "role": "電力公用事業",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "金融",
+   "name": "大型銀行",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "JPM",
+     "name": "摩根大通",
+     "role": "大型銀行",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "BAC",
+     "name": "美國銀行",
+     "role": "大型銀行",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "WFC",
+     "name": "富國銀行",
+     "role": "大型銀行",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "C",
+     "name": "花旗",
+     "role": "大型銀行",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "金融",
+   "name": "區域銀行",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "PNC",
+     "name": "PNC",
+     "role": "區域銀行",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "USB",
+     "name": "美國合眾",
+     "role": "區域銀行",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "TFC",
+     "name": "Truist",
+     "role": "區域銀行",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "RF",
+     "name": "Regions",
+     "role": "區域銀行",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "金融",
+   "name": "投行與券商",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "GS",
+     "name": "高盛",
+     "role": "投行與券商",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MS",
+     "name": "摩根士丹利",
+     "role": "投行與券商",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SCHW",
+     "name": "嘉信",
+     "role": "投行與券商",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "IBKR",
+     "name": "盈透",
+     "role": "投行與券商",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "金融",
+   "name": "支付",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "V",
+     "name": "Visa",
+     "role": "支付",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MA",
+     "name": "萬事達",
+     "role": "支付",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "PYPL",
+     "name": "PayPal",
+     "role": "支付",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "AXP",
+     "name": "美國運通",
+     "role": "支付",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "金融",
+   "name": "保險",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "BRK-B",
+     "name": "波克夏",
+     "role": "保險",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "PGR",
+     "name": "Progressive",
+     "role": "保險",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "CB",
+     "name": "安達",
+     "role": "保險",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "TRV",
+     "name": "旅行家",
+     "role": "保險",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "醫療",
+   "name": "大型藥廠",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "LLY",
+     "name": "禮來",
+     "role": "大型藥廠",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "JNJ",
+     "name": "嬌生",
+     "role": "大型藥廠",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MRK",
+     "name": "默克",
+     "role": "大型藥廠",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "PFE",
+     "name": "輝瑞",
+     "role": "大型藥廠",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "ABBV",
+     "name": "艾伯維",
+     "role": "大型藥廠",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "醫療",
+   "name": "減重藥 GLP-1",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "LLY",
+     "name": "禮來",
+     "role": "減重藥 GLP-1",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "NVO",
+     "name": "諾和諾德",
+     "role": "減重藥 GLP-1",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "VKTX",
+     "name": "Viking",
+     "role": "減重藥 GLP-1",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "醫療",
+   "name": "生技",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "AMGN",
+     "name": "安進",
+     "role": "生技",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "VRTX",
+     "name": "福泰",
+     "role": "生技",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "REGN",
+     "name": "再生元",
+     "role": "生技",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "GILD",
+     "name": "吉利德",
+     "role": "生技",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "醫療",
+   "name": "醫材",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "ISRG",
+     "name": "直覺手術",
+     "role": "醫材",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SYK",
+     "name": "史賽克",
+     "role": "醫材",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "BSX",
+     "name": "波士頓科學",
+     "role": "醫材",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MDT",
+     "name": "美敦力",
+     "role": "醫材",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "醫療",
+   "name": "健保與醫療服務",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "UNH",
+     "name": "聯合健康",
+     "role": "健保與醫療服務",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "ELV",
+     "name": "Elevance",
+     "role": "健保與醫療服務",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "CI",
+     "name": "Cigna",
+     "role": "健保與醫療服務",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "HUM",
+     "name": "Humana",
+     "role": "健保與醫療服務",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "消費",
+   "name": "量販零售",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "WMT",
+     "name": "沃爾瑪",
+     "role": "量販零售",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "COST",
+     "name": "好市多",
+     "role": "量販零售",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "TGT",
+     "name": "Target",
+     "role": "量販零售",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "HD",
+     "name": "家得寶",
+     "role": "量販零售",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "消費",
+   "name": "電商",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "AMZN",
+     "name": "亞馬遜",
+     "role": "電商",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SHOP",
+     "name": "Shopify",
+     "role": "電商",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MELI",
+     "name": "MercadoLibre",
+     "role": "電商",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "消費",
+   "name": "餐飲",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "MCD",
+     "name": "麥當勞",
+     "role": "餐飲",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SBUX",
+     "name": "星巴克",
+     "role": "餐飲",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "CMG",
+     "name": "Chipotle",
+     "role": "餐飲",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "消費",
+   "name": "服飾品牌",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "NKE",
+     "name": "Nike",
+     "role": "服飾品牌",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "LULU",
+     "name": "Lululemon",
+     "role": "服飾品牌",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "DECK",
+     "name": "Deckers",
+     "role": "服飾品牌",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "消費",
+   "name": "旅遊航空",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "DAL",
+     "name": "達美",
+     "role": "旅遊航空",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "UAL",
+     "name": "聯合航空",
+     "role": "旅遊航空",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "BKNG",
+     "name": "Booking",
+     "role": "旅遊航空",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MAR",
+     "name": "萬豪",
+     "role": "旅遊航空",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "消費",
+   "name": "郵輪",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "RCL",
+     "name": "皇家加勒比",
+     "role": "郵輪",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "CCL",
+     "name": "嘉年華",
+     "role": "郵輪",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "NCLH",
+     "name": "挪威郵輪",
+     "role": "郵輪",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "消費",
+   "name": "飲料菸草",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "KO",
+     "name": "可口可樂",
+     "role": "飲料菸草",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "PEP",
+     "name": "百事",
+     "role": "飲料菸草",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "PM",
+     "name": "菲利普莫里斯",
+     "role": "飲料菸草",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MO",
+     "name": "奧馳亞",
+     "role": "飲料菸草",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "通訊媒體",
+   "name": "串流與娛樂",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "NFLX",
+     "name": "Netflix",
+     "role": "串流與娛樂",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "DIS",
+     "name": "迪士尼",
+     "role": "串流與娛樂",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SPOT",
+     "name": "Spotify",
+     "role": "串流與娛樂",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "通訊媒體",
+   "name": "遊戲",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "TTWO",
+     "name": "Take-Two",
+     "role": "遊戲",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "RBLX",
+     "name": "Roblox",
+     "role": "遊戲",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "通訊媒體",
+   "name": "數位廣告",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "TTD",
+     "name": "Trade Desk",
+     "role": "數位廣告",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "PINS",
+     "name": "Pinterest",
+     "role": "數位廣告",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SNAP",
+     "name": "Snap",
+     "role": "數位廣告",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "APP",
+     "name": "AppLovin",
+     "role": "數位廣告",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "通訊媒體",
+   "name": "電信",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "T",
+     "name": "AT&T",
+     "role": "電信",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "VZ",
+     "name": "威訊",
+     "role": "電信",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "TMUS",
+     "name": "T-Mobile",
+     "role": "電信",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "工業",
+   "name": "工程機械",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "CAT",
+     "name": "開拓重工",
+     "role": "工程機械",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "DE",
+     "name": "迪爾",
+     "role": "工程機械",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "PCAR",
+     "name": "Paccar",
+     "role": "工程機械",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "工業",
+   "name": "航太",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "BA",
+     "name": "波音",
+     "role": "航太",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "GE",
+     "name": "GE Aerospace",
+     "role": "航太",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "HWM",
+     "name": "Howmet",
+     "role": "航太",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "TDG",
+     "name": "TransDigm",
+     "role": "航太",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "工業",
+   "name": "運輸物流",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "UNP",
+     "name": "聯合太平洋",
+     "role": "運輸物流",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "CSX",
+     "name": "CSX",
+     "role": "運輸物流",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "UPS",
+     "name": "UPS",
+     "role": "運輸物流",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "FDX",
+     "name": "FedEx",
+     "role": "運輸物流",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "工業",
+   "name": "房屋建商",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "DHI",
+     "name": "霍頓",
+     "role": "房屋建商",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "LEN",
+     "name": "萊納",
+     "role": "房屋建商",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "PHM",
+     "name": "普爾特",
+     "role": "房屋建商",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "工業",
+   "name": "不動產 REIT",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "PLD",
+     "name": "Prologis",
+     "role": "不動產 REIT",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "AMT",
+     "name": "美國電塔",
+     "role": "不動產 REIT",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "O",
+     "name": "Realty Income",
+     "role": "不動產 REIT",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SPG",
+     "name": "西蒙地產",
+     "role": "不動產 REIT",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "原物料",
+   "name": "銅與工業金屬",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "FCX",
+     "name": "自由港",
+     "role": "銅與工業金屬",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SCCO",
+     "name": "南方銅業",
+     "role": "銅與工業金屬",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "AA",
+     "name": "美國鋁業",
+     "role": "銅與工業金屬",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "NUE",
+     "name": "紐柯鋼鐵",
+     "role": "銅與工業金屬",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "原物料",
+   "name": "黃金白銀",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "NEM",
+     "name": "紐蒙特",
+     "role": "黃金白銀",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "AEM",
+     "name": "Agnico Eagle",
+     "role": "黃金白銀",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "WPM",
+     "name": "Wheaton",
+     "role": "黃金白銀",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "PAAS",
+     "name": "泛美白銀",
+     "role": "黃金白銀",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "原物料",
+   "name": "鋰與稀土",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "ALB",
+     "name": "雅保",
+     "role": "鋰與稀土",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "MP",
+     "name": "MP Materials",
+     "role": "鋰與稀土",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "SQM",
+     "name": "智利礦業",
+     "role": "鋰與稀土",
+     "tier": "待核對",
+     "src": "整理"
+    }
+   ]
+  },
+  {
+   "cat": "新興",
+   "name": "中概股",
+   "updated": "2026-12-04",
+   "source": "本次整理（各產業常見代表股）",
+   "stocks": [
+    {
+     "code": "BABA",
+     "name": "阿里巴巴",
+     "role": "中概股",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "PDD",
+     "name": "拼多多",
+     "role": "中概股",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "JD",
+     "name": "京東",
+     "role": "中概股",
+     "tier": "待核對",
+     "src": "整理"
+    },
+    {
+     "code": "BIDU",
+     "name": "百度",
+     "role": "中概股",
      "tier": "待核對",
      "src": "整理"
     }
