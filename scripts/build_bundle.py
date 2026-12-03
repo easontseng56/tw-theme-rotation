@@ -31,11 +31,18 @@ def main():
         for c, r in days[-1]["quotes"].items():
             if r.get("s"): shares[c] = r["s"]
     shares = {c: int(shares[c]) for c in codes if shares.get(c)}
+    # 主要產業：每檔股票第一個出現的官方產業鏈（給「大類資金流」用）
+    sector = {}
+    for t in themes:
+        if t.get("layer") == "chain":
+            for st in t["stocks"]: sector.setdefault(st["code"], t["cat"])
+    # 全市場個股成交總額（排除 00 開頭 ETF 與非 4 碼證券）
+    totals = {d["date"]: int(sum(r["a"] for c, r in d["quotes"].items() if r.get("a") and len(c) == 4 and not c.startswith("00"))) for d in days}
     bundle = {
         "generated": dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).isoformat(timespec="seconds"),
         "dates": [d["date"] for d in days],
         "status": {d["date"]: d["status"] for d in days},
-        "names": names, "market": market, "q": q, "shares": shares,
+        "names": names, "market": market, "q": q, "shares": shares, "sector": sector, "totals": totals,
         "unknownCodes": missing,  # 題材表裡、但官方行情查無的代號（可能下市、改號或打錯）
     }
     out = SITE / "data" / "bundle.json"
