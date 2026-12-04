@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:47:44+08:00",
+ "generated": "2026-12-05T00:03:20+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -374,107 +374,78 @@
   ]
  },
  "us": {
-  "date": "2026-12-03",
-  "spy_5d": 3.14,
-  "signals_5d": [
-   {
-    "theme": "量子運算",
-    "cat": "科技",
-    "median_5d": 49.58,
-    "up_valid": "4/4",
-    "heat": 4.06,
-    "vs_spy_pt": 46.44,
-    "updown_ratio_20d": 1.27,
-    "leaders": [
-     "Rigetti",
-     "D-Wave",
-     "IonQ"
-    ]
-   },
-   {
-    "theme": "資安",
-    "cat": "科技",
-    "median_5d": 29.74,
-    "up_valid": "6/6",
-    "heat": 2.65,
-    "vs_spy_pt": 26.6,
-    "updown_ratio_20d": 1.55,
-    "leaders": [
-     "Cloudflare",
-     "Zscaler",
-     "CrowdStrike"
-    ]
-   }
-  ],
+  "date": "2026-12-04",
+  "spy_5d": 0.29,
+  "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "量子運算",
     "cat": "科技",
-    "median_5d": 49.58,
+    "median_5d": 40.02,
     "up_valid": "4/4",
-    "heat": 4.06,
-    "vs_spy_pt": 46.44,
-    "updown_ratio_20d": 1.27,
+    "heat": 0.79,
+    "vs_spy_pt": 39.73,
+    "updown_ratio_20d": 1.52,
     "leaders": [
-     "Rigetti",
      "D-Wave",
-     "IonQ"
+     "IonQ",
+     "Rigetti"
     ]
    },
    {
     "theme": "資安",
     "cat": "科技",
-    "median_5d": 29.74,
+    "median_5d": 23.65,
     "up_valid": "6/6",
-    "heat": 2.65,
-    "vs_spy_pt": 26.6,
-    "updown_ratio_20d": 1.55,
+    "heat": 0.38,
+    "vs_spy_pt": 23.36,
+    "updown_ratio_20d": 1.83,
     "leaders": [
-     "Cloudflare",
+     "Palo Alto",
      "Zscaler",
-     "CrowdStrike"
+     "Fortinet"
     ]
    },
    {
-    "theme": "LITE｜化合物半導體（磷化銦）",
-    "cat": "LITE",
-    "median_5d": 28.55,
-    "up_valid": "5/5",
-    "heat": 0.78,
-    "vs_spy_pt": 25.41,
-    "updown_ratio_20d": 1.14,
+    "theme": "MU｜記憶體製造",
+    "cat": "MU",
+    "median_5d": 8.73,
+    "up_valid": "4/4",
+    "heat": 0.4,
+    "vs_spy_pt": 8.44,
+    "updown_ratio_20d": 0.84,
     "leaders": [
-     "Coherent",
-     "AXT",
-     "Lumentum"
+     "閃迪",
+     "美光",
+     "威騰"
+    ]
+   },
+   {
+    "theme": "LITE｜光纖與網通系統",
+    "cat": "LITE",
+    "median_5d": 8.34,
+    "up_valid": "4/4",
+    "heat": 0.19,
+    "vs_spy_pt": 8.06,
+    "updown_ratio_20d": 1.46,
+    "leaders": [
+     "思科",
+     "Arista",
+     "康寧"
     ]
    },
    {
     "theme": "Oracle｜新雲端",
     "cat": "Oracle",
-    "median_5d": 28.31,
-    "up_valid": "3/3",
-    "heat": 0.78,
-    "vs_spy_pt": 25.17,
-    "updown_ratio_20d": 0.75,
+    "median_5d": 8.24,
+    "up_valid": "2/3",
+    "heat": 0.42,
+    "vs_spy_pt": 7.96,
+    "updown_ratio_20d": 0.83,
     "leaders": [
      "Nebius",
      "CoreWeave",
      "甲骨文"
-    ]
-   },
-   {
-    "theme": "LITE｜光收發模組",
-    "cat": "LITE",
-    "median_5d": 24.58,
-    "up_valid": "3/3",
-    "heat": 0.66,
-    "vs_spy_pt": 21.44,
-    "updown_ratio_20d": 1.29,
-    "leaders": [
-     "Coherent",
-     "Fabrinet",
-     "AAOI"
     ]
    }
   ]
