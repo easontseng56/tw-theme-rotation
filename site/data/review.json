@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:50:39+08:00",
+ "generated": "2026-12-04T15:05:40+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -9,51 +9,51 @@
    "twse_q": "ok",
    "twse_i": "empty",
    "tpex_q": "ok",
-   "tpex_i": "empty"
+   "tpex_i": "ok"
   },
   "themes": 187,
   "flow_in_top3": [
    {
+    "sector": "半導體",
+    "share_pct": 42.9,
+    "delta_pt": 1.21,
+    "median_5d": 6.72,
+    "net_5d_e8": 110.2
+   },
+   {
     "sector": "通信網路",
     "share_pct": 4.5,
-    "delta_pt": 1.21,
+    "delta_pt": 1.15,
     "median_5d": 5.31,
     "net_5d_e8": 28.65
    },
    {
     "sector": "電機機械",
-    "share_pct": 2.4,
-    "delta_pt": 0.92,
+    "share_pct": 2.3,
+    "delta_pt": 0.9,
     "median_5d": 3.81,
     "net_5d_e8": -19.59
-   },
-   {
-    "sector": "印刷電路板",
-    "share_pct": 22.8,
-    "delta_pt": 0.88,
-    "median_5d": 12.67,
-    "net_5d_e8": -4.97
    }
   ],
   "flow_out_top3": [
    {
     "sector": "金融",
     "share_pct": 2.8,
-    "delta_pt": -1.37,
+    "delta_pt": -1.41,
     "median_5d": -0.31,
     "net_5d_e8": -51.95
    },
    {
     "sector": "電腦及週邊設備",
     "share_pct": 5.0,
-    "delta_pt": -1.15,
+    "delta_pt": -1.12,
     "median_5d": 4.69,
     "net_5d_e8": -25.06
    },
    {
     "sector": "交通運輸及航運",
-    "share_pct": 0.7,
-    "delta_pt": -0.96,
+    "share_pct": 0.6,
+    "delta_pt": -0.97,
     "median_5d": 1.14,
     "net_5d_e8": 1.35
    }
@@ -64,7 +64,7 @@
     "cat": "軟體與消費",
     "median_5d": 25.61,
     "up_valid": "18/19",
-    "heat": 2.45,
+    "heat": 2.48,
     "net_5d_e8": 3.93,
     "share_pct": 2.2,
     "leaders": [
@@ -81,7 +81,7 @@
     "cat": "晶片",
     "median_5d": 20.51,
     "up_valid": "4/4",
-    "heat": 1.61,
+    "heat": 1.7,
     "net_5d_e8": 89.87,
     "share_pct": 6.1,
     "leaders": [
@@ -90,7 +90,7 @@
      "世芯-KY"
     ],
     "sector": "半導體",
-    "sector_delta_pt": 0.75,
+    "sector_delta_pt": 1.21,
     "status": "候選"
    },
    {
@@ -98,7 +98,7 @@
     "cat": "軟體與消費",
     "median_5d": 17.11,
     "up_valid": "4/4",
-    "heat": 4.61,
+    "heat": 4.67,
     "net_5d_e8": 1.84,
     "share_pct": 7.4,
     "leaders": [
@@ -107,7 +107,7 @@
      "凌群"
     ],
     "sector": "區塊鏈",
-    "sector_delta_pt": 0.25,
+    "sector_delta_pt": 0.24,
     "status": "候選"
    },
    {
@@ -115,7 +115,7 @@
     "cat": "軟體與消費",
     "median_5d": 15.93,
     "up_valid": "56/61",
-    "heat": 1.84,
+    "heat": 1.86,
     "net_5d_e8": 2.58,
     "share_pct": 0.3,
     "leaders": [
@@ -132,7 +132,7 @@
     "cat": "太空與自動化",
     "median_5d": 13.79,
     "up_valid": "3/4",
-    "heat": 1.56,
+    "heat": 1.59,
     "net_5d_e8": 10.64,
     "share_pct": 8.1,
     "leaders": [
@@ -149,7 +149,7 @@
     "cat": "金融與景氣",
     "median_5d": 13.16,
     "up_valid": "10/12",
-    "heat": 3.32,
+    "heat": 3.33,
     "net_5d_e8": 2.65,
     "share_pct": 5.9,
     "leaders": [
@@ -158,7 +158,7 @@
      "騰雲"
     ],
     "sector": "區塊鏈",
-    "sector_delta_pt": 0.25,
+    "sector_delta_pt": 0.24,
     "status": "候選"
    }
   ],
@@ -183,7 +183,7 @@
     "cat": "軟體與消費",
     "median_5d": 18.87,
     "up_valid": "30/34",
-    "heat": 1.44,
+    "heat": 1.48,
     "net_5d_e8": -74.63,
     "share_pct": -4.4,
     "leaders": [
@@ -197,7 +197,7 @@
     "cat": "AI基礎設施",
     "median_5d": 18.29,
     "up_valid": "15/17",
-    "heat": 1.37,
+    "heat": 1.42,
     "net_5d_e8": -96.97,
     "share_pct": -5.7,
     "leaders": [
@@ -211,7 +211,7 @@
     "cat": "AI基礎設施",
     "median_5d": 16.88,
     "up_valid": "7/7",
-    "heat": 2.17,
+    "heat": 2.18,
     "net_5d_e8": -9.59,
     "share_pct": -1.5,
     "leaders": [
@@ -225,7 +225,7 @@
     "cat": "AI基礎設施",
     "median_5d": 16.31,
     "up_valid": "5/5",
-    "heat": 1.81,
+    "heat": 1.82,
     "net_5d_e8": -8.24,
     "share_pct": -2.3,
     "leaders": [
@@ -241,7 +241,7 @@
     "cat": "軟體與消費",
     "median_5d": 25.61,
     "up_valid": "18/19",
-    "heat": 2.45,
+    "heat": 2.48,
     "net_5d_e8": 3.93,
     "share_pct": 2.2,
     "leaders": [
@@ -269,7 +269,7 @@
     "cat": "晶片",
     "median_5d": 23.63,
     "up_valid": "3/3",
-    "heat": 0.73,
+    "heat": 0.74,
     "net_5d_e8": 8.98,
     "share_pct": 10.7,
     "leaders": [
@@ -283,7 +283,7 @@
     "cat": "晶片",
     "median_5d": 20.51,
     "up_valid": "4/4",
-    "heat": 1.61,
+    "heat": 1.7,
     "net_5d_e8": 89.87,
     "share_pct": 6.1,
     "leaders": [
@@ -297,7 +297,7 @@
     "cat": "軟體與消費",
     "median_5d": 18.87,
     "up_valid": "30/34",
-    "heat": 1.44,
+    "heat": 1.48,
     "net_5d_e8": -74.63,
     "share_pct": -4.4,
     "leaders": [
@@ -481,17 +481,17 @@
     ]
    },
    {
-    "theme": "LITE｜光收發模組",
-    "cat": "LITE",
-    "median_5d": 24.58,
-    "up_valid": "3/3",
-    "heat": 0.66,
-    "vs_spy_pt": 21.44,
-    "updown_ratio_20d": 1.29,
+    "theme": "MU｜記憶體製造",
+    "cat": "MU",
+    "median_5d": 24.87,
+    "up_valid": "4/4",
+    "heat": 1.03,
+    "vs_spy_pt": 21.73,
+    "updown_ratio_20d": 0.73,
     "leaders": [
-     "Coherent",
-     "Fabrinet",
-     "AAOI"
+     "閃迪",
+     "美光",
+     "希捷"
     ]
    }
   ]
