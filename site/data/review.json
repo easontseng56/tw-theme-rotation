@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:28:18+08:00",
+ "generated": "2026-12-05T11:03:34+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -375,58 +375,73 @@
  },
  "us": {
   "date": "2026-12-04",
-  "spy_5d": 0.09,
-  "signals_5d": [],
-  "top5_median_5d": [
+  "spy_5d": -0.03,
+  "signals_5d": [
    {
     "theme": "量子運算",
     "cat": "科技",
-    "median_5d": 38.54,
+    "median_5d": 24.63,
     "up_valid": "4/4",
-    "heat": 1.35,
-    "vs_spy_pt": 38.45,
-    "updown_ratio_20d": 1.51,
+    "heat": 2.54,
+    "vs_spy_pt": 24.66,
+    "updown_ratio_20d": 1.1,
     "leaders": [
      "D-Wave",
-     "IonQ",
-     "Rigetti"
+     "Rigetti",
+     "IonQ"
     ]
-   },
+   }
+  ],
+  "top5_median_5d": [
    {
     "theme": "資安",
     "cat": "科技",
-    "median_5d": 23.45,
+    "median_5d": 25.61,
     "up_valid": "6/6",
-    "heat": 0.63,
-    "vs_spy_pt": 23.36,
-    "updown_ratio_20d": 1.71,
+    "heat": 1.31,
+    "vs_spy_pt": 25.64,
+    "updown_ratio_20d": 1.85,
     "leaders": [
-     "Palo Alto",
+     "Cloudflare",
      "Fortinet",
-     "Cloudflare"
+     "Palo Alto"
     ]
    },
    {
-    "theme": "LITE｜化合物半導體（磷化銦）",
-    "cat": "LITE",
-    "median_5d": 11.06,
-    "up_valid": "5/5",
-    "heat": 0.54,
-    "vs_spy_pt": 10.97,
-    "updown_ratio_20d": 1.3,
+    "theme": "量子運算",
+    "cat": "科技",
+    "median_5d": 24.63,
+    "up_valid": "4/4",
+    "heat": 2.54,
+    "vs_spy_pt": 24.66,
+    "updown_ratio_20d": 1.1,
     "leaders": [
-     "Lumentum",
-     "Coherent",
-     "MACOM"
+     "D-Wave",
+     "Rigetti",
+     "IonQ"
+    ]
+   },
+   {
+    "theme": "LITE｜光纖與網通系統",
+    "cat": "LITE",
+    "median_5d": 10.28,
+    "up_valid": "4/4",
+    "heat": 0.88,
+    "vs_spy_pt": 10.31,
+    "updown_ratio_20d": 1.46,
+    "leaders": [
+     "思科",
+     "Arista",
+     "Ciena"
     ]
    },
    {
     "theme": "MU｜記憶體製造",
     "cat": "MU",
-    "median_5d": 10.91,
+    "median_5d": 10.25,
     "up_valid": "4/4",
-    "heat": 0.67,
-    "vs_spy_pt": 10.82,
+    "heat": 1.04,
+    "vs_spy_pt": 10.28,
     "updown_ratio_20d": 0.86,
     "leaders": [
      "閃迪",
@@ -435,17 +450,17 @@
     ]
    },
    {
-    "theme": "LITE｜光纖與網通系統",
-    "cat": "LITE",
-    "median_5d": 10.83,
-    "up_valid": "4/4",
-    "heat": 0.35,
-    "vs_spy_pt": 10.73,
-    "updown_ratio_20d": 1.43,
+    "theme": "Oracle｜新雲端",
+    "cat": "Oracle",
+    "median_5d": 8.58,
+    "up_valid": "2/3",
+    "heat": 1.0,
+    "vs_spy_pt": 8.62,
+    "updown_ratio_20d": 0.79,
     "leaders": [
-     "思科",
-     "Arista",
-     "Ciena"
+     "Nebius",
+     "CoreWeave",
+     "甲骨文"
     ]
    }
   ]
