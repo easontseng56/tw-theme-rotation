@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T04:52:11+08:00",
+ "generated": "2026-12-08T07:24:00+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -375,31 +375,60 @@
  },
  "us": {
   "date": "2026-12-07",
-  "spy_5d": -1.68,
-  "signals_5d": [],
+  "spy_5d": -1.61,
+  "signals_5d": [
+   {
+    "theme": "量子運算",
+    "cat": "科技",
+    "median_5d": 20.14,
+    "up_valid": "4/4",
+    "heat": 1.55,
+    "vs_spy_pt": 21.75,
+    "updown_ratio_20d": 1.09,
+    "leaders": [
+     "Rigetti",
+     "D-Wave",
+     "IonQ"
+    ]
+   },
+   {
+    "theme": "天然氣與 LNG",
+    "cat": "能源",
+    "median_5d": 3.15,
+    "up_valid": "3/4",
+    "heat": 1.84,
+    "vs_spy_pt": 4.76,
+    "updown_ratio_20d": 1.45,
+    "leaders": [
+     "Williams",
+     "Kinder Morgan",
+     "Cheniere"
+    ]
+   }
+  ],
   "top5_median_5d": [
    {
     "theme": "量子運算",
     "cat": "科技",
-    "median_5d": 19.96,
+    "median_5d": 20.14,
     "up_valid": "4/4",
-    "heat": 1.4,
-    "vs_spy_pt": 21.64,
-    "updown_ratio_20d": 1.08,
+    "heat": 1.55,
+    "vs_spy_pt": 21.75,
+    "updown_ratio_20d": 1.09,
     "leaders": [
-     "D-Wave",
      "Rigetti",
+     "D-Wave",
      "IonQ"
     ]
    },
    {
     "theme": "資安",
     "cat": "科技",
-    "median_5d": 7.0,
+    "median_5d": 7.17,
     "up_valid": "5/6",
-    "heat": 0.91,
-    "vs_spy_pt": 8.68,
-    "updown_ratio_20d": 1.75,
+    "heat": 1.2,
+    "vs_spy_pt": 8.78,
+    "updown_ratio_20d": 1.69,
     "leaders": [
      "Fortinet",
      "Palo Alto",
@@ -409,11 +438,11 @@
    {
     "theme": "黃金白銀",
     "cat": "原物料",
-    "median_5d": 6.08,
+    "median_5d": 6.3,
     "up_valid": "4/4",
-    "heat": 0.47,
-    "vs_spy_pt": 7.76,
-    "updown_ratio_20d": 0.85,
+    "heat": 0.64,
+    "vs_spy_pt": 7.9,
+    "updown_ratio_20d": 0.84,
     "leaders": [
      "Wheaton",
      "紐蒙特",
@@ -423,11 +452,11 @@
    {
     "theme": "生技",
     "cat": "醫療",
-    "median_5d": 4.39,
+    "median_5d": 4.31,
     "up_valid": "3/4",
-    "heat": 0.56,
-    "vs_spy_pt": 6.06,
-    "updown_ratio_20d": 0.84,
+    "heat": 1.05,
+    "vs_spy_pt": 5.92,
+    "updown_ratio_20d": 0.82,
     "leaders": [
      "再生元",
      "福泰",
@@ -435,17 +464,17 @@
     ]
    },
    {
-    "theme": "串流與娛樂",
-    "cat": "通訊媒體",
-    "median_5d": 3.1,
-    "up_valid": "2/3",
-    "heat": 0.64,
-    "vs_spy_pt": 4.77,
-    "updown_ratio_20d": 1.25,
+    "theme": "天然氣與 LNG",
+    "cat": "能源",
+    "median_5d": 3.15,
+    "up_valid": "3/4",
+    "heat": 1.84,
+    "vs_spy_pt": 4.76,
+    "updown_ratio_20d": 1.45,
     "leaders": [
-     "迪士尼",
-     "Spotify",
-     "Netflix"
+     "Williams",
+     "Kinder Morgan",
+     "Cheniere"
     ]
    }
   ]
