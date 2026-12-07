@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:03:34+08:00",
+ "generated": "2026-12-08T04:52:11+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -374,93 +374,78 @@
   ]
  },
  "us": {
-  "date": "2026-12-04",
-  "spy_5d": -0.03,
-  "signals_5d": [
+  "date": "2026-12-07",
+  "spy_5d": -1.68,
+  "signals_5d": [],
+  "top5_median_5d": [
    {
     "theme": "量子運算",
     "cat": "科技",
-    "median_5d": 24.63,
+    "median_5d": 19.96,
     "up_valid": "4/4",
-    "heat": 2.54,
-    "vs_spy_pt": 24.66,
-    "updown_ratio_20d": 1.1,
+    "heat": 1.4,
+    "vs_spy_pt": 21.64,
+    "updown_ratio_20d": 1.08,
     "leaders": [
      "D-Wave",
      "Rigetti",
      "IonQ"
     ]
-   }
-  ],
-  "top5_median_5d": [
+   },
    {
     "theme": "資安",
     "cat": "科技",
-    "median_5d": 25.61,
-    "up_valid": "6/6",
-    "heat": 1.31,
-    "vs_spy_pt": 25.64,
-    "updown_ratio_20d": 1.85,
+    "median_5d": 7.0,
+    "up_valid": "5/6",
+    "heat": 0.91,
+    "vs_spy_pt": 8.68,
+    "updown_ratio_20d": 1.75,
     "leaders": [
-     "Cloudflare",
      "Fortinet",
-     "Palo Alto"
+     "Palo Alto",
+     "Cloudflare"
     ]
    },
    {
-    "theme": "量子運算",
-    "cat": "科技",
-    "median_5d": 24.63,
+    "theme": "黃金白銀",
+    "cat": "原物料",
+    "median_5d": 6.08,
     "up_valid": "4/4",
-    "heat": 2.54,
-    "vs_spy_pt": 24.66,
-    "updown_ratio_20d": 1.1,
+    "heat": 0.47,
+    "vs_spy_pt": 7.76,
+    "updown_ratio_20d": 0.85,
     "leaders": [
-     "D-Wave",
-     "Rigetti",
-     "IonQ"
+     "Wheaton",
+     "紐蒙特",
+     "Agnico Eagle"
     ]
    },
    {
-    "theme": "LITE｜光纖與網通系統",
-    "cat": "LITE",
-    "median_5d": 10.28,
-    "up_valid": "4/4",
-    "heat": 0.88,
-    "vs_spy_pt": 10.31,
-    "updown_ratio_20d": 1.46,
+    "theme": "生技",
+    "cat": "醫療",
+    "median_5d": 4.39,
+    "up_valid": "3/4",
+    "heat": 0.56,
+    "vs_spy_pt": 6.06,
+    "updown_ratio_20d": 0.84,
     "leaders": [
-     "思科",
-     "Arista",
-     "Ciena"
+     "再生元",
+     "福泰",
+     "安進"
     ]
    },
    {
-    "theme": "MU｜記憶體製造",
-    "cat": "MU",
-    "median_5d": 10.25,
-    "up_valid": "4/4",
-    "heat": 1.04,
-    "vs_spy_pt": 10.28,
-    "updown_ratio_20d": 0.86,
-    "leaders": [
-     "閃迪",
-     "美光",
-     "威騰"
-    ]
-   },
-   {
-    "theme": "Oracle｜新雲端",
-    "cat": "Oracle",
-    "median_5d": 8.58,
+    "theme": "串流與娛樂",
+    "cat": "通訊媒體",
+    "median_5d": 3.1,
     "up_valid": "2/3",
-    "heat": 1.0,
-    "vs_spy_pt": 8.62,
-    "updown_ratio_20d": 0.79,
+    "heat": 0.64,
+    "vs_spy_pt": 4.77,
+    "updown_ratio_20d": 1.25,
     "leaders": [
-     "Nebius",
-     "CoreWeave",
-     "甲骨文"
+     "迪士尼",
+     "Spotify",
+     "Netflix"
     ]
    }
   ]
