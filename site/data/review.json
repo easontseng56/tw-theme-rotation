@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T03:38:10+08:00",
+ "generated": "2026-12-09T05:39:28+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -341,17 +341,17 @@
  },
  "us": {
   "date": "2026-12-08",
-  "spy_5d": -2.05,
+  "spy_5d": -1.99,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "資安",
     "cat": "科技",
-    "median_5d": 11.7,
+    "median_5d": 12.26,
     "up_valid": "6/6",
-    "heat": 0.88,
-    "vs_spy_pt": 13.74,
-    "updown_ratio_20d": 1.71,
+    "heat": 1.29,
+    "vs_spy_pt": 14.24,
+    "updown_ratio_20d": 1.76,
     "leaders": [
      "Fortinet",
      "Palo Alto",
@@ -361,11 +361,11 @@
    {
     "theme": "量子運算",
     "cat": "科技",
-    "median_5d": 9.62,
+    "median_5d": 10.37,
     "up_valid": "4/4",
-    "heat": 0.81,
-    "vs_spy_pt": 11.67,
-    "updown_ratio_20d": 0.87,
+    "heat": 1.1,
+    "vs_spy_pt": 12.36,
+    "updown_ratio_20d": 0.89,
     "leaders": [
      "IonQ",
      "D-Wave",
@@ -375,10 +375,10 @@
    {
     "theme": "黃金白銀",
     "cat": "原物料",
-    "median_5d": 6.01,
+    "median_5d": 5.52,
     "up_valid": "4/4",
-    "heat": 0.4,
-    "vs_spy_pt": 8.06,
+    "heat": 0.69,
+    "vs_spy_pt": 7.51,
     "updown_ratio_20d": 0.74,
     "leaders": [
      "Wheaton",
@@ -387,31 +387,31 @@
     ]
    },
    {
-    "theme": "生技",
-    "cat": "醫療",
-    "median_5d": 3.81,
-    "up_valid": "3/4",
-    "heat": 0.41,
-    "vs_spy_pt": 5.86,
-    "updown_ratio_20d": 0.76,
-    "leaders": [
-     "再生元",
-     "福泰",
-     "安進"
-    ]
-   },
-   {
     "theme": "飲料菸草",
     "cat": "消費",
-    "median_5d": 3.78,
+    "median_5d": 3.82,
     "up_valid": "3/4",
-    "heat": 0.34,
-    "vs_spy_pt": 5.83,
-    "updown_ratio_20d": 1.03,
+    "heat": 0.75,
+    "vs_spy_pt": 5.81,
+    "updown_ratio_20d": 1.01,
     "leaders": [
      "菲利普莫里斯",
      "奧馳亞",
      "可口可樂"
+    ]
+   },
+   {
+    "theme": "生技",
+    "cat": "醫療",
+    "median_5d": 3.5,
+    "up_valid": "3/4",
+    "heat": 1.01,
+    "vs_spy_pt": 5.49,
+    "updown_ratio_20d": 0.73,
+    "leaders": [
+     "再生元",
+     "福泰",
+     "安進"
     ]
    }
   ]
