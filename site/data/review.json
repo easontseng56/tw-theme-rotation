@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T05:39:28+08:00",
+ "generated": "2026-12-09T14:03:33+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -349,9 +349,9 @@
     "cat": "科技",
     "median_5d": 12.26,
     "up_valid": "6/6",
-    "heat": 1.29,
+    "heat": 1.33,
     "vs_spy_pt": 14.24,
-    "updown_ratio_20d": 1.76,
+    "updown_ratio_20d": 1.77,
     "leaders": [
      "Fortinet",
      "Palo Alto",
@@ -377,7 +377,7 @@
     "cat": "原物料",
     "median_5d": 5.52,
     "up_valid": "4/4",
-    "heat": 0.69,
+    "heat": 0.7,
     "vs_spy_pt": 7.51,
     "updown_ratio_20d": 0.74,
     "leaders": [
@@ -391,7 +391,7 @@
     "cat": "消費",
     "median_5d": 3.82,
     "up_valid": "3/4",
-    "heat": 0.75,
+    "heat": 0.79,
     "vs_spy_pt": 5.81,
     "updown_ratio_20d": 1.01,
     "leaders": [
@@ -405,9 +405,9 @@
     "cat": "醫療",
     "median_5d": 3.5,
     "up_valid": "3/4",
-    "heat": 1.01,
+    "heat": 1.12,
     "vs_spy_pt": 5.49,
-    "updown_ratio_20d": 0.73,
+    "updown_ratio_20d": 0.72,
     "leaders": [
      "再生元",
      "福泰",
