@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:56:09+08:00",
+ "generated": "2026-12-11T08:19:25+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -357,60 +357,18 @@
   ]
  },
  "us": {
-  "date": "2026-12-09",
-  "spy_5d": -1.91,
+  "date": "2026-12-10",
+  "spy_5d": -4.83,
   "signals_5d": [],
   "top5_median_5d": [
    {
-    "theme": "量子運算",
-    "cat": "科技",
-    "median_5d": 7.68,
-    "up_valid": "4/4",
-    "heat": 1.23,
-    "vs_spy_pt": 9.59,
-    "updown_ratio_20d": 1.1,
-    "leaders": [
-     "IonQ",
-     "Rigetti",
-     "D-Wave"
-    ]
-   },
-   {
-    "theme": "黃金白銀",
-    "cat": "原物料",
-    "median_5d": 6.03,
-    "up_valid": "4/4",
-    "heat": 1.05,
-    "vs_spy_pt": 7.94,
-    "updown_ratio_20d": 0.91,
-    "leaders": [
-     "Wheaton",
-     "Agnico Eagle",
-     "紐蒙特"
-    ]
-   },
-   {
-    "theme": "資安",
-    "cat": "科技",
-    "median_5d": 4.88,
-    "up_valid": "5/6",
-    "heat": 1.0,
-    "vs_spy_pt": 6.79,
-    "updown_ratio_20d": 1.59,
-    "leaders": [
-     "Fortinet",
-     "Palo Alto",
-     "Cloudflare"
-    ]
-   },
-   {
     "theme": "無人機",
     "cat": "新興",
-    "median_5d": 4.56,
+    "median_5d": 2.43,
     "up_valid": "2/3",
-    "heat": 3.46,
-    "vs_spy_pt": 6.47,
-    "updown_ratio_20d": 0.97,
+    "heat": 1.35,
+    "vs_spy_pt": 7.25,
+    "updown_ratio_20d": 0.85,
     "leaders": [
      "AeroVironment",
      "Kratos",
@@ -418,17 +376,59 @@
     ]
    },
    {
-    "theme": "ARM｜矽智財與 EDA",
-    "cat": "ARM",
-    "median_5d": 3.09,
-    "up_valid": "3/4",
-    "heat": 1.49,
-    "vs_spy_pt": 5.0,
-    "updown_ratio_20d": 0.7,
+    "theme": "串流與娛樂",
+    "cat": "通訊媒體",
+    "median_5d": 0.93,
+    "up_valid": "3/3",
+    "heat": 0.98,
+    "vs_spy_pt": 5.76,
+    "updown_ratio_20d": 1.34,
     "leaders": [
-     "新思",
-     "Rambus",
-     "益華"
+     "迪士尼",
+     "Spotify",
+     "Netflix"
+    ]
+   },
+   {
+    "theme": "餐飲",
+    "cat": "消費",
+    "median_5d": 0.83,
+    "up_valid": "2/3",
+    "heat": 0.88,
+    "vs_spy_pt": 5.65,
+    "updown_ratio_20d": 1.08,
+    "leaders": [
+     "Chipotle",
+     "麥當勞",
+     "星巴克"
+    ]
+   },
+   {
+    "theme": "中概股",
+    "cat": "新興",
+    "median_5d": 0.12,
+    "up_valid": "2/4",
+    "heat": 0.64,
+    "vs_spy_pt": 4.95,
+    "updown_ratio_20d": 0.71,
+    "leaders": [
+     "京東",
+     "拼多多",
+     "阿里巴巴"
+    ]
+   },
+   {
+    "theme": "國防軍工",
+    "cat": "新興",
+    "median_5d": -0.37,
+    "up_valid": "2/5",
+    "heat": 0.94,
+    "vs_spy_pt": 4.45,
+    "updown_ratio_20d": 1.17,
+    "leaders": [
+     "通用動力",
+     "洛克希德",
+     "RTX"
     ]
    }
   ]
