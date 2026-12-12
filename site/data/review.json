@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:04:17+08:00",
+ "generated": "2026-12-12T08:38:10+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -306,18 +306,47 @@
   ]
  },
  "us": {
-  "date": "2026-12-10",
-  "spy_5d": -4.83,
-  "signals_5d": [],
+  "date": "2026-12-11",
+  "spy_5d": -3.13,
+  "signals_5d": [
+   {
+    "theme": "郵輪",
+    "cat": "消費",
+    "median_5d": 1.52,
+    "up_valid": "3/3",
+    "heat": 3.15,
+    "vs_spy_pt": 4.65,
+    "updown_ratio_20d": 1.27,
+    "leaders": [
+     "挪威郵輪",
+     "嘉年華",
+     "皇家加勒比"
+    ]
+   }
+  ],
   "top5_median_5d": [
+   {
+    "theme": "中概股",
+    "cat": "新興",
+    "median_5d": 6.89,
+    "up_valid": "4/4",
+    "heat": 1.05,
+    "vs_spy_pt": 10.02,
+    "updown_ratio_20d": 0.92,
+    "leaders": [
+     "拼多多",
+     "京東",
+     "百度"
+    ]
+   },
    {
     "theme": "無人機",
     "cat": "新興",
-    "median_5d": 2.43,
+    "median_5d": 4.92,
     "up_valid": "2/3",
-    "heat": 1.36,
-    "vs_spy_pt": 7.25,
-    "updown_ratio_20d": 0.85,
+    "heat": 1.02,
+    "vs_spy_pt": 8.05,
+    "updown_ratio_20d": 0.88,
     "leaders": [
      "AeroVironment",
      "Kratos",
@@ -325,59 +354,45 @@
     ]
    },
    {
-    "theme": "串流與娛樂",
-    "cat": "通訊媒體",
-    "median_5d": 0.93,
-    "up_valid": "3/3",
-    "heat": 0.98,
-    "vs_spy_pt": 5.76,
-    "updown_ratio_20d": 1.34,
+    "theme": "ARM｜矽智財與 EDA",
+    "cat": "ARM",
+    "median_5d": 4.59,
+    "up_valid": "3/4",
+    "heat": 0.97,
+    "vs_spy_pt": 7.72,
+    "updown_ratio_20d": 0.59,
     "leaders": [
-     "迪士尼",
-     "Spotify",
-     "Netflix"
+     "新思",
+     "Rambus",
+     "益華"
     ]
    },
    {
-    "theme": "餐飲",
-    "cat": "消費",
-    "median_5d": 0.83,
+    "theme": "LITE｜光收發模組",
+    "cat": "LITE",
+    "median_5d": 3.02,
     "up_valid": "2/3",
-    "heat": 0.89,
-    "vs_spy_pt": 5.65,
-    "updown_ratio_20d": 1.08,
+    "heat": 0.93,
+    "vs_spy_pt": 6.15,
+    "updown_ratio_20d": 1.05,
     "leaders": [
-     "Chipotle",
-     "麥當勞",
-     "星巴克"
+     "Coherent",
+     "Fabrinet",
+     "AAOI"
     ]
    },
    {
-    "theme": "中概股",
-    "cat": "新興",
-    "median_5d": 0.12,
-    "up_valid": "2/4",
-    "heat": 0.65,
-    "vs_spy_pt": 4.95,
-    "updown_ratio_20d": 0.71,
+    "theme": "旅遊航空",
+    "cat": "消費",
+    "median_5d": 2.97,
+    "up_valid": "3/4",
+    "heat": 1.72,
+    "vs_spy_pt": 6.1,
+    "updown_ratio_20d": 0.81,
     "leaders": [
-     "京東",
-     "拼多多",
-     "阿里巴巴"
-    ]
-   },
-   {
-    "theme": "國防軍工",
-    "cat": "新興",
-    "median_5d": -0.37,
-    "up_valid": "2/5",
-    "heat": 0.95,
-    "vs_spy_pt": 4.45,
-    "updown_ratio_20d": 1.17,
-    "leaders": [
-     "通用動力",
-     "洛克希德",
-     "RTX"
+     "聯合航空",
+     "Booking",
+     "達美"
     ]
    }
   ]
