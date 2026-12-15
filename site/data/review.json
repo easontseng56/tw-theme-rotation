@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-15T15:10:12+08:00",
+ "generated": "2026-12-15T23:37:30+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
   "date": "2026-12-15",
-  "inst_through": "2026-12-11",
+  "inst_through": "2026-12-15",
   "sources_today": {
    "twse_q": "ok",
-   "twse_i": "empty",
+   "twse_i": "ok",
    "tpex_q": "ok",
    "tpex_i": "ok"
   },
@@ -16,65 +16,82 @@
    {
     "sector": "雲端運算",
     "share_pct": 2.4,
-    "delta_pt": 1.23,
+    "delta_pt": 1.21,
     "median_5d": -2.41,
-    "net_5d_e8": 3.56
+    "net_5d_e8": 14.79
    },
    {
     "sector": "資通訊安全",
     "share_pct": 0.7,
     "delta_pt": 0.49,
     "median_5d": 19.28,
-    "net_5d_e8": -1.23
+    "net_5d_e8": -2.95
    },
    {
     "sector": "軟體服務",
     "share_pct": 1.0,
     "delta_pt": 0.46,
     "median_5d": -1.93,
-    "net_5d_e8": 0.72
+    "net_5d_e8": 0.6
    }
   ],
   "flow_out_top3": [
    {
     "sector": "印刷電路板",
-    "share_pct": 17.3,
-    "delta_pt": -2.99,
+    "share_pct": 17.2,
+    "delta_pt": -3.1,
     "median_5d": -20.65,
-    "net_5d_e8": -100.98
+    "net_5d_e8": -154.16
    },
    {
     "sector": "電動車輛產業",
-    "share_pct": 2.1,
-    "delta_pt": -0.3,
+    "share_pct": 2.0,
+    "delta_pt": -0.31,
     "median_5d": -7.88,
-    "net_5d_e8": -42.58
+    "net_5d_e8": -56.06
    },
    {
     "sector": "LED照明產業",
     "share_pct": 0.3,
     "delta_pt": -0.26,
     "median_5d": -13.57,
-    "net_5d_e8": -3.71
+    "net_5d_e8": -4.94
    }
   ],
   "signals_5d": [
+   {
+    "theme": "資安服務",
+    "cat": "軟體與消費",
+    "median_5d": 1.03,
+    "up_valid": "12/19",
+    "heat": 3.63,
+    "net_5d_e8": 6.25,
+    "share_pct": 1.1,
+    "leaders": [
+     "偉康科技",
+     "創泓科技",
+     "安碁資訊"
+    ],
+    "sector": "雲端運算",
+    "sector_delta_pt": 1.21,
+    "status": "候選"
+   }
+  ],
+  "signal_rule": "中位漲幅前 28 名且>0、上漲比例≥60%、成交放大≥1.5×、近5日法人淨買；所屬大產業占比變化<-1pt 時只列觀察",
+  "diverge_price_up_inst_sell": [
    {
     "theme": "國防航空",
     "cat": "太空與自動化",
     "median_5d": 6.07,
     "up_valid": "3/4",
     "heat": 4.88,
-    "net_5d_e8": 0.38,
-    "share_pct": 1.7,
+    "net_5d_e8": -2.04,
+    "share_pct": -5.1,
     "leaders": [
      "晟田",
      "漢翔",
      "龍德造船"
-    ],
-    "sector": "其他",
-    "sector_delta_pt": 0.16,
-    "status": "候選"
+    ]
    },
    {
     "theme": "航太零組件",
@@ -82,45 +99,36 @@
     "median_5d": 5.23,
     "up_valid": "3/4",
     "heat": 5.09,
-    "net_5d_e8": 0.48,
-    "share_pct": 2.5,
+    "net_5d_e8": -1.62,
+    "share_pct": -4.8,
     "leaders": [
      "晟田",
      "漢翔",
      "寶一"
-    ],
-    "sector": "其他",
-    "sector_delta_pt": 0.16,
-    "status": "候選"
+    ]
    },
    {
-    "theme": "資安服務",
-    "cat": "軟體與消費",
-    "median_5d": 1.03,
-    "up_valid": "12/19",
-    "heat": 3.63,
-    "net_5d_e8": 13.97,
-    "share_pct": 3.2,
+    "theme": "支付與金融科技",
+    "cat": "金融與景氣",
+    "median_5d": 2.03,
+    "up_valid": "6/12",
+    "heat": 2.48,
+    "net_5d_e8": -0.51,
+    "share_pct": -0.6,
     "leaders": [
-     "偉康科技",
-     "創泓科技",
-     "安碁資訊"
-    ],
-    "sector": "雲端運算",
-    "sector_delta_pt": 1.23,
-    "status": "候選"
-   }
-  ],
-  "signal_rule": "中位漲幅前 28 名且>0、上漲比例≥60%、成交放大≥1.5×、近5日法人淨買；所屬大產業占比變化<-1pt 時只列觀察",
-  "diverge_price_up_inst_sell": [
+     "普鴻",
+     "資拓宏宇",
+     "精誠金融"
+    ]
+   },
    {
     "theme": "CDMO委託製造",
     "cat": "生技醫療",
     "median_5d": 1.72,
     "up_valid": "2/3",
     "heat": 0.95,
-    "net_5d_e8": -0.11,
-    "share_pct": -0.6,
+    "net_5d_e8": -0.25,
+    "share_pct": -1.2,
     "leaders": [
      "保瑞",
      "神隆",
@@ -133,8 +141,8 @@
     "median_5d": 0.43,
     "up_valid": "23/44",
     "heat": 1.65,
-    "net_5d_e8": -0.81,
-    "share_pct": -1.0,
+    "net_5d_e8": -1.2,
+    "share_pct": -1.2,
     "leaders": [
      "易威",
      "國邑*",
@@ -149,8 +157,8 @@
     "median_5d": 6.07,
     "up_valid": "3/4",
     "heat": 4.88,
-    "net_5d_e8": 0.38,
-    "share_pct": 1.7,
+    "net_5d_e8": -2.04,
+    "share_pct": -5.1,
     "leaders": [
      "晟田",
      "漢翔",
@@ -163,8 +171,8 @@
     "median_5d": 5.23,
     "up_valid": "3/4",
     "heat": 5.09,
-    "net_5d_e8": 0.48,
-    "share_pct": 2.5,
+    "net_5d_e8": -1.62,
+    "share_pct": -4.8,
     "leaders": [
      "晟田",
      "漢翔",
@@ -177,8 +185,8 @@
     "median_5d": 4.93,
     "up_valid": "3/5",
     "heat": 0.59,
-    "net_5d_e8": 11.09,
-    "share_pct": 6.6,
+    "net_5d_e8": 6.55,
+    "share_pct": 4.1,
     "leaders": [
      "浩鼎",
      "智擎",
@@ -191,8 +199,8 @@
     "median_5d": 3.37,
     "up_valid": "3/4",
     "heat": 0.9,
-    "net_5d_e8": 9.61,
-    "share_pct": 5.0,
+    "net_5d_e8": 5.32,
+    "share_pct": 2.7,
     "leaders": [
      "美時",
      "保瑞",
@@ -205,8 +213,8 @@
     "median_5d": 2.9,
     "up_valid": "4/6",
     "heat": 0.64,
-    "net_5d_e8": 65.1,
-    "share_pct": 24.7,
+    "net_5d_e8": 74.71,
+    "share_pct": 33.1,
     "leaders": [
      "台灣大",
      "中華電",
@@ -298,18 +306,18 @@
   ]
  },
  "us": {
-  "date": "2026-12-14",
-  "spy_5d": -3.29,
+  "date": "2026-12-15",
+  "spy_5d": -4.03,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "無人機",
     "cat": "新興",
-    "median_5d": 9.88,
+    "median_5d": 9.91,
     "up_valid": "2/3",
-    "heat": 1.01,
-    "vs_spy_pt": 13.17,
-    "updown_ratio_20d": 0.93,
+    "heat": 0.16,
+    "vs_spy_pt": 13.94,
+    "updown_ratio_20d": 1.03,
     "leaders": [
      "AeroVironment",
      "Kratos",
@@ -317,27 +325,13 @@
     ]
    },
    {
-    "theme": "MU｜記憶體製造",
-    "cat": "MU",
-    "median_5d": 4.34,
-    "up_valid": "3/4",
-    "heat": 1.07,
-    "vs_spy_pt": 7.63,
-    "updown_ratio_20d": 0.76,
-    "leaders": [
-     "美光",
-     "威騰",
-     "希捷"
-    ]
-   },
-   {
     "theme": "LITE｜化合物半導體（磷化銦）",
     "cat": "LITE",
-    "median_5d": 4.12,
-    "up_valid": "4/5",
-    "heat": 0.99,
-    "vs_spy_pt": 7.41,
-    "updown_ratio_20d": 1.16,
+    "median_5d": 6.58,
+    "up_valid": "3/5",
+    "heat": 0.22,
+    "vs_spy_pt": 10.61,
+    "updown_ratio_20d": 1.32,
     "leaders": [
      "Coherent",
      "MACOM",
@@ -345,31 +339,45 @@
     ]
    },
    {
-    "theme": "ARM｜矽智財與 EDA",
-    "cat": "ARM",
-    "median_5d": 3.76,
+    "theme": "MU｜記憶體製造",
+    "cat": "MU",
+    "median_5d": 6.26,
     "up_valid": "3/4",
-    "heat": 1.1,
-    "vs_spy_pt": 7.05,
-    "updown_ratio_20d": 0.7,
+    "heat": 0.33,
+    "vs_spy_pt": 10.29,
+    "updown_ratio_20d": 0.84,
     "leaders": [
-     "新思",
-     "益華",
-     "Rambus"
+     "美光",
+     "威騰",
+     "希捷"
     ]
    },
    {
-    "theme": "航太",
-    "cat": "工業",
-    "median_5d": 3.1,
-    "up_valid": "3/4",
-    "heat": 1.7,
-    "vs_spy_pt": 6.38,
-    "updown_ratio_20d": 0.95,
+    "theme": "LITE｜光收發模組",
+    "cat": "LITE",
+    "median_5d": 4.92,
+    "up_valid": "2/3",
+    "heat": 0.23,
+    "vs_spy_pt": 8.96,
+    "updown_ratio_20d": 1.17,
     "leaders": [
-     "TransDigm",
-     "Howmet",
-     "GE Aerospace"
+     "Coherent",
+     "Fabrinet",
+     "AAOI"
+    ]
+   },
+   {
+    "theme": "AMD｜高速互連",
+    "cat": "AMD",
+    "median_5d": 4.14,
+    "up_valid": "2/3",
+    "heat": 0.14,
+    "vs_spy_pt": 8.17,
+    "updown_ratio_20d": 0.77,
+    "leaders": [
+     "MACOM",
+     "Astera Labs",
+     "Credo"
     ]
    }
   ]
