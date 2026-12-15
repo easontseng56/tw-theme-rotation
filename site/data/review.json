@@ -1,79 +1,113 @@
 {
- "generated": "2026-12-15T11:47:20+08:00",
+ "generated": "2026-12-15T15:10:12+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "inst_through": "2026-12-11",
   "sources_today": {
    "twse_q": "ok",
-   "twse_i": "ok",
+   "twse_i": "empty",
    "tpex_q": "ok",
    "tpex_i": "ok"
   },
   "themes": 187,
   "flow_in_top3": [
    {
-    "sector": "半導體",
-    "share_pct": 46.4,
-    "delta_pt": 4.56,
-    "median_5d": -8.07,
-    "net_5d_e8": -248.17
-   },
-   {
     "sector": "雲端運算",
-    "share_pct": 2.7,
-    "delta_pt": 1.96,
-    "median_5d": 0.91,
+    "share_pct": 2.4,
+    "delta_pt": 1.23,
+    "median_5d": -2.41,
     "net_5d_e8": 3.56
    },
    {
-    "sector": "金融",
-    "share_pct": 4.0,
-    "delta_pt": 1.1,
-    "median_5d": -3.29,
-    "net_5d_e8": -52.17
+    "sector": "資通訊安全",
+    "share_pct": 0.7,
+    "delta_pt": 0.49,
+    "median_5d": 19.28,
+    "net_5d_e8": -1.23
+   },
+   {
+    "sector": "軟體服務",
+    "share_pct": 1.0,
+    "delta_pt": 0.46,
+    "median_5d": -1.93,
+    "net_5d_e8": 0.72
    }
   ],
   "flow_out_top3": [
    {
     "sector": "印刷電路板",
-    "share_pct": 13.2,
-    "delta_pt": -9.47,
-    "median_5d": -9.98,
+    "share_pct": 17.3,
+    "delta_pt": -2.99,
+    "median_5d": -20.65,
     "net_5d_e8": -100.98
    },
    {
-    "sector": "通信網路",
-    "share_pct": 3.1,
-    "delta_pt": -1.57,
-    "median_5d": -4.28,
-    "net_5d_e8": 3.27
+    "sector": "電動車輛產業",
+    "share_pct": 2.1,
+    "delta_pt": -0.3,
+    "median_5d": -7.88,
+    "net_5d_e8": -42.58
    },
    {
-    "sector": "被動元件",
-    "share_pct": 2.0,
-    "delta_pt": -1.17,
-    "median_5d": -11.95,
-    "net_5d_e8": -79.98
+    "sector": "LED照明產業",
+    "share_pct": 0.3,
+    "delta_pt": -0.26,
+    "median_5d": -13.57,
+    "net_5d_e8": -3.71
    }
   ],
   "signals_5d": [
    {
+    "theme": "國防航空",
+    "cat": "太空與自動化",
+    "median_5d": 6.07,
+    "up_valid": "3/4",
+    "heat": 4.88,
+    "net_5d_e8": 0.38,
+    "share_pct": 1.7,
+    "leaders": [
+     "晟田",
+     "漢翔",
+     "龍德造船"
+    ],
+    "sector": "其他",
+    "sector_delta_pt": 0.16,
+    "status": "候選"
+   },
+   {
+    "theme": "航太零組件",
+    "cat": "太空與自動化",
+    "median_5d": 5.23,
+    "up_valid": "3/4",
+    "heat": 5.09,
+    "net_5d_e8": 0.48,
+    "share_pct": 2.5,
+    "leaders": [
+     "晟田",
+     "漢翔",
+     "寶一"
+    ],
+    "sector": "其他",
+    "sector_delta_pt": 0.16,
+    "status": "候選"
+   },
+   {
     "theme": "資安服務",
     "cat": "軟體與消費",
-    "median_5d": 8.89,
+    "median_5d": 1.03,
     "up_valid": "12/19",
-    "heat": 3.08,
+    "heat": 3.63,
     "net_5d_e8": 13.97,
     "share_pct": 3.2,
     "leaders": [
      "偉康科技",
      "創泓科技",
-     "叡揚"
+     "安碁資訊"
     ],
     "sector": "雲端運算",
-    "sector_delta_pt": 1.96,
+    "sector_delta_pt": 1.23,
     "status": "候選"
    }
   ],
@@ -82,9 +116,9 @@
    {
     "theme": "CDMO委託製造",
     "cat": "生技醫療",
-    "median_5d": 4.65,
-    "up_valid": "3/3",
-    "heat": 2.03,
+    "median_5d": 1.72,
+    "up_valid": "2/3",
+    "heat": 0.95,
     "net_5d_e8": -0.11,
     "share_pct": -0.6,
     "leaders": [
@@ -94,97 +128,69 @@
     ]
    },
    {
-    "theme": "雲端服務",
-    "cat": "軟體與消費",
-    "median_5d": 1.94,
-    "up_valid": "19/35",
-    "heat": 1.07,
-    "net_5d_e8": -69.32,
-    "share_pct": -3.8,
-    "leaders": [
-     "偉康科技",
-     "研勤",
-     "創泓科技"
-    ]
-   },
-   {
     "theme": "學名藥與製劑",
     "cat": "生技醫療",
-    "median_5d": 1.37,
-    "up_valid": "26/44",
-    "heat": 1.75,
+    "median_5d": 0.43,
+    "up_valid": "23/44",
+    "heat": 1.65,
     "net_5d_e8": -0.81,
     "share_pct": -1.0,
     "leaders": [
      "易威",
      "國邑*",
-     "漢康-KY創"
-    ]
-   },
-   {
-    "theme": "美妝清潔用品",
-    "cat": "傳產",
-    "median_5d": 0.72,
-    "up_valid": "5/8",
-    "heat": 0.7,
-    "net_5d_e8": -0.18,
-    "share_pct": -6.3,
-    "leaders": [
-     "寶齡富錦",
-     "美吾華",
-     "南六"
-    ]
-   },
-   {
-    "theme": "AI運算設備",
-    "cat": "AI基礎設施",
-    "median_5d": 0.26,
-    "up_valid": "9/17",
-    "heat": 0.78,
-    "net_5d_e8": -72.51,
-    "share_pct": -4.6,
-    "leaders": [
-     "偉康科技",
-     "叡揚",
-     "藍新資訊"
+     "美時"
     ]
    }
   ],
   "top5_median_5d": [
    {
-    "theme": "資安服務",
-    "cat": "軟體與消費",
-    "median_5d": 8.89,
-    "up_valid": "12/19",
-    "heat": 3.08,
-    "net_5d_e8": 13.97,
-    "share_pct": 3.2,
+    "theme": "國防航空",
+    "cat": "太空與自動化",
+    "median_5d": 6.07,
+    "up_valid": "3/4",
+    "heat": 4.88,
+    "net_5d_e8": 0.38,
+    "share_pct": 1.7,
     "leaders": [
-     "偉康科技",
-     "創泓科技",
-     "叡揚"
+     "晟田",
+     "漢翔",
+     "龍德造船"
+    ]
+   },
+   {
+    "theme": "航太零組件",
+    "cat": "太空與自動化",
+    "median_5d": 5.23,
+    "up_valid": "3/4",
+    "heat": 5.09,
+    "net_5d_e8": 0.48,
+    "share_pct": 2.5,
+    "leaders": [
+     "晟田",
+     "漢翔",
+     "寶一"
     ]
    },
    {
     "theme": "新藥研發",
     "cat": "生技醫療",
-    "median_5d": 8.27,
-    "up_valid": "4/5",
-    "heat": 0.83,
+    "median_5d": 4.93,
+    "up_valid": "3/5",
+    "heat": 0.59,
     "net_5d_e8": 11.09,
     "share_pct": 6.6,
     "leaders": [
      "浩鼎",
-     "合一",
-     "智擎"
+     "智擎",
+     "合一"
     ]
    },
    {
     "theme": "生技製藥",
     "cat": "生技醫療",
-    "median_5d": 7.43,
-    "up_valid": "4/4",
-    "heat": 1.13,
+    "median_5d": 3.37,
+    "up_valid": "3/4",
+    "heat": 0.9,
     "net_5d_e8": 9.61,
     "share_pct": 5.0,
     "leaders": [
@@ -194,31 +200,17 @@
     ]
    },
    {
-    "theme": "航太零組件",
-    "cat": "太空與自動化",
-    "median_5d": 5.01,
-    "up_valid": "3/4",
-    "heat": 1.26,
-    "net_5d_e8": 0.48,
-    "share_pct": 2.5,
+    "theme": "電信",
+    "cat": "軟體與消費",
+    "median_5d": 2.9,
+    "up_valid": "4/6",
+    "heat": 0.64,
+    "net_5d_e8": 65.1,
+    "share_pct": 24.7,
     "leaders": [
-     "晟田",
-     "寶一",
-     "漢翔"
-    ]
-   },
-   {
-    "theme": "國防航空",
-    "cat": "太空與自動化",
-    "median_5d": 4.87,
-    "up_valid": "3/4",
-    "heat": 1.37,
-    "net_5d_e8": 0.38,
-    "share_pct": 1.7,
-    "leaders": [
-     "晟田",
-     "龍德造船",
-     "漢翔"
+     "台灣大",
+     "中華電",
+     "遠傳"
     ]
    }
   ],
@@ -227,25 +219,41 @@
     "code": "8272",
     "name": "全景軟體",
     "sector": "資通訊安全",
-    "days_in_5": 4,
+    "days_in_5": 5,
     "today": true,
-    "pct_5d": 44.92
+    "pct_5d": 38.04
    },
    {
-    "code": "5274",
-    "name": "信驊",
-    "sector": "半導體",
+    "code": "6231",
+    "name": "系微",
+    "sector": "電腦及週邊設備",
     "days_in_5": 3,
-    "today": false,
-    "pct_5d": -3.94
+    "today": true,
+    "pct_5d": 12.5
    },
    {
-    "code": "6199",
-    "name": "天品",
+    "code": "6691",
+    "name": "洋基工程",
     "sector": "其他",
     "days_in_5": 3,
-    "today": false,
-    "pct_5d": 4.57
+    "today": true,
+    "pct_5d": -2.54
+   },
+   {
+    "code": "3051",
+    "name": "力特",
+    "sector": "平面顯示器",
+    "days_in_5": 3,
+    "today": true,
+    "pct_5d": 45.56
+   },
+   {
+    "code": "8114",
+    "name": "振樺電",
+    "sector": "電腦及週邊設備",
+    "days_in_5": 3,
+    "today": true,
+    "pct_5d": -1.34
    },
    {
     "code": "4556",
@@ -253,55 +261,39 @@
     "sector": "其他",
     "days_in_5": 3,
     "today": false,
-    "pct_5d": 23.29
+    "pct_5d": 0.76
    },
    {
-    "code": "6588",
-    "name": "東典光電",
-    "sector": "通信網路",
-    "days_in_5": 3,
-    "today": false,
-    "pct_5d": -10.36
-   },
-   {
-    "code": "6691",
-    "name": "洋基工程",
-    "sector": "其他",
-    "days_in_5": 3,
-    "today": false,
-    "pct_5d": 0.0
-   },
-   {
-    "code": "3285",
-    "name": "微端",
-    "sector": "電腦及週邊設備",
+    "code": "5314",
+    "name": "世紀*",
+    "sector": "建材營造",
     "days_in_5": 2,
     "today": true,
-    "pct_5d": 13.91
+    "pct_5d": 1.16
    },
    {
-    "code": "5258",
-    "name": "虹堡",
-    "sector": "電腦及週邊設備",
-    "days_in_5": 2,
-    "today": true,
-    "pct_5d": 19.04
-   },
-   {
-    "code": "6538",
-    "name": "倉和",
-    "sector": "其他",
-    "days_in_5": 2,
-    "today": false,
-    "pct_5d": -10.11
-   },
-   {
-    "code": "4991",
-    "name": "環宇-KY",
+    "code": "6423",
+    "name": "億而得",
     "sector": "半導體",
     "days_in_5": 2,
-    "today": false,
-    "pct_5d": -13.93
+    "today": true,
+    "pct_5d": 48.07
+   },
+   {
+    "code": "7777",
+    "name": "能率亞洲",
+    "sector": "其他",
+    "days_in_5": 2,
+    "today": true,
+    "pct_5d": 8.68
+   },
+   {
+    "code": "7721",
+    "name": "微程式",
+    "sector": "電子商務",
+    "days_in_5": 2,
+    "today": true,
+    "pct_5d": 20.0
    }
   ]
  },
