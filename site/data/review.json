@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:23:03+08:00",
+ "generated": "2026-12-15T11:47:20+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -306,47 +306,18 @@
   ]
  },
  "us": {
-  "date": "2026-12-11",
-  "spy_5d": -3.13,
-  "signals_5d": [
-   {
-    "theme": "郵輪",
-    "cat": "消費",
-    "median_5d": 1.52,
-    "up_valid": "3/3",
-    "heat": 3.16,
-    "vs_spy_pt": 4.65,
-    "updown_ratio_20d": 1.27,
-    "leaders": [
-     "挪威郵輪",
-     "嘉年華",
-     "皇家加勒比"
-    ]
-   }
-  ],
+  "date": "2026-12-14",
+  "spy_5d": -3.29,
+  "signals_5d": [],
   "top5_median_5d": [
-   {
-    "theme": "中概股",
-    "cat": "新興",
-    "median_5d": 6.89,
-    "up_valid": "4/4",
-    "heat": 1.07,
-    "vs_spy_pt": 10.02,
-    "updown_ratio_20d": 0.92,
-    "leaders": [
-     "拼多多",
-     "京東",
-     "百度"
-    ]
-   },
    {
     "theme": "無人機",
     "cat": "新興",
-    "median_5d": 4.92,
+    "median_5d": 9.88,
     "up_valid": "2/3",
-    "heat": 1.05,
-    "vs_spy_pt": 8.05,
-    "updown_ratio_20d": 0.88,
+    "heat": 1.01,
+    "vs_spy_pt": 13.17,
+    "updown_ratio_20d": 0.93,
     "leaders": [
      "AeroVironment",
      "Kratos",
@@ -354,45 +325,59 @@
     ]
    },
    {
-    "theme": "ARM｜矽智財與 EDA",
-    "cat": "ARM",
-    "median_5d": 4.59,
+    "theme": "MU｜記憶體製造",
+    "cat": "MU",
+    "median_5d": 4.34,
     "up_valid": "3/4",
-    "heat": 0.97,
-    "vs_spy_pt": 7.72,
-    "updown_ratio_20d": 0.59,
+    "heat": 1.07,
+    "vs_spy_pt": 7.63,
+    "updown_ratio_20d": 0.76,
     "leaders": [
-     "新思",
-     "Rambus",
-     "益華"
+     "美光",
+     "威騰",
+     "希捷"
     ]
    },
    {
-    "theme": "旅遊航空",
-    "cat": "消費",
-    "median_5d": 3.11,
-    "up_valid": "3/4",
-    "heat": 1.75,
-    "vs_spy_pt": 6.24,
-    "updown_ratio_20d": 0.81,
-    "leaders": [
-     "聯合航空",
-     "Booking",
-     "達美"
-    ]
-   },
-   {
-    "theme": "LITE｜光收發模組",
+    "theme": "LITE｜化合物半導體（磷化銦）",
     "cat": "LITE",
-    "median_5d": 3.02,
-    "up_valid": "2/3",
-    "heat": 0.93,
-    "vs_spy_pt": 6.15,
-    "updown_ratio_20d": 1.05,
+    "median_5d": 4.12,
+    "up_valid": "4/5",
+    "heat": 0.99,
+    "vs_spy_pt": 7.41,
+    "updown_ratio_20d": 1.16,
     "leaders": [
      "Coherent",
-     "Fabrinet",
-     "AAOI"
+     "MACOM",
+     "Lumentum"
+    ]
+   },
+   {
+    "theme": "ARM｜矽智財與 EDA",
+    "cat": "ARM",
+    "median_5d": 3.76,
+    "up_valid": "3/4",
+    "heat": 1.1,
+    "vs_spy_pt": 7.05,
+    "updown_ratio_20d": 0.7,
+    "leaders": [
+     "新思",
+     "益華",
+     "Rambus"
+    ]
+   },
+   {
+    "theme": "航太",
+    "cat": "工業",
+    "median_5d": 3.1,
+    "up_valid": "3/4",
+    "heat": 1.7,
+    "vs_spy_pt": 6.38,
+    "updown_ratio_20d": 0.95,
+    "leaders": [
+     "TransDigm",
+     "Howmet",
+     "GE Aerospace"
     ]
    }
   ]
