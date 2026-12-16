@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T02:03:55+08:00",
+ "generated": "2026-12-17T03:42:54+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -289,59 +289,31 @@
  },
  "us": {
   "date": "2026-12-16",
-  "spy_5d": -4.43,
+  "spy_5d": -3.92,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "LITE｜化合物半導體（磷化銦）",
     "cat": "LITE",
-    "median_5d": 4.5,
+    "median_5d": 6.81,
     "up_valid": "4/5",
-    "heat": 0.43,
-    "vs_spy_pt": 8.93,
-    "updown_ratio_20d": 1.23,
+    "heat": 0.57,
+    "vs_spy_pt": 10.73,
+    "updown_ratio_20d": 1.25,
     "leaders": [
-     "Coherent",
+     "MACOM",
      "Lumentum",
-     "MACOM"
-    ]
-   },
-   {
-    "theme": "MU｜記憶體製造",
-    "cat": "MU",
-    "median_5d": 3.88,
-    "up_valid": "3/4",
-    "heat": 0.63,
-    "vs_spy_pt": 8.32,
-    "updown_ratio_20d": 1.0,
-    "leaders": [
-     "美光",
-     "威騰",
-     "希捷"
-    ]
-   },
-   {
-    "theme": "電動車",
-    "cat": "新興",
-    "median_5d": 3.74,
-    "up_valid": "2/3",
-    "heat": 0.35,
-    "vs_spy_pt": 8.17,
-    "updown_ratio_20d": 0.99,
-    "leaders": [
-     "Rivian",
-     "特斯拉",
-     "Lucid"
+     "Coherent"
     ]
    },
    {
     "theme": "AMD｜高速互連",
     "cat": "AMD",
-    "median_5d": 1.89,
+    "median_5d": 6.41,
     "up_valid": "2/3",
-    "heat": 0.33,
-    "vs_spy_pt": 6.32,
-    "updown_ratio_20d": 0.73,
+    "heat": 0.46,
+    "vs_spy_pt": 10.32,
+    "updown_ratio_20d": 0.75,
     "leaders": [
      "MACOM",
      "Astera Labs",
@@ -349,17 +321,45 @@
     ]
    },
    {
+    "theme": "MU｜記憶體製造",
+    "cat": "MU",
+    "median_5d": 6.05,
+    "up_valid": "3/4",
+    "heat": 0.83,
+    "vs_spy_pt": 9.96,
+    "updown_ratio_20d": 1.02,
+    "leaders": [
+     "威騰",
+     "美光",
+     "希捷"
+    ]
+   },
+   {
     "theme": "LITE｜光收發模組",
     "cat": "LITE",
-    "median_5d": 1.26,
+    "median_5d": 5.17,
     "up_valid": "2/3",
-    "heat": 0.4,
-    "vs_spy_pt": 5.69,
-    "updown_ratio_20d": 0.99,
+    "heat": 0.52,
+    "vs_spy_pt": 9.09,
+    "updown_ratio_20d": 1.02,
     "leaders": [
      "Coherent",
      "Fabrinet",
      "AAOI"
+    ]
+   },
+   {
+    "theme": "電動車",
+    "cat": "新興",
+    "median_5d": 4.93,
+    "up_valid": "3/3",
+    "heat": 0.47,
+    "vs_spy_pt": 8.85,
+    "updown_ratio_20d": 1.07,
+    "leaders": [
+     "Rivian",
+     "特斯拉",
+     "Lucid"
     ]
    }
   ]
