@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:37:57+08:00",
+ "generated": "2026-12-17T02:03:55+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -288,32 +288,32 @@
   ]
  },
  "us": {
-  "date": "2026-12-14",
-  "spy_5d": -3.29,
+  "date": "2026-12-16",
+  "spy_5d": -4.43,
   "signals_5d": [],
   "top5_median_5d": [
    {
-    "theme": "無人機",
-    "cat": "新興",
-    "median_5d": 9.88,
-    "up_valid": "2/3",
-    "heat": 1.01,
-    "vs_spy_pt": 13.17,
-    "updown_ratio_20d": 0.93,
+    "theme": "LITE｜化合物半導體（磷化銦）",
+    "cat": "LITE",
+    "median_5d": 4.5,
+    "up_valid": "4/5",
+    "heat": 0.43,
+    "vs_spy_pt": 8.93,
+    "updown_ratio_20d": 1.23,
     "leaders": [
-     "AeroVironment",
-     "Kratos",
-     "Ondas"
+     "Coherent",
+     "Lumentum",
+     "MACOM"
     ]
    },
    {
     "theme": "MU｜記憶體製造",
     "cat": "MU",
-    "median_5d": 4.34,
+    "median_5d": 3.88,
     "up_valid": "3/4",
-    "heat": 1.07,
-    "vs_spy_pt": 7.63,
-    "updown_ratio_20d": 0.76,
+    "heat": 0.63,
+    "vs_spy_pt": 8.32,
+    "updown_ratio_20d": 1.0,
     "leaders": [
      "美光",
      "威騰",
@@ -321,45 +321,45 @@
     ]
    },
    {
-    "theme": "LITE｜化合物半導體（磷化銦）",
+    "theme": "電動車",
+    "cat": "新興",
+    "median_5d": 3.74,
+    "up_valid": "2/3",
+    "heat": 0.35,
+    "vs_spy_pt": 8.17,
+    "updown_ratio_20d": 0.99,
+    "leaders": [
+     "Rivian",
+     "特斯拉",
+     "Lucid"
+    ]
+   },
+   {
+    "theme": "AMD｜高速互連",
+    "cat": "AMD",
+    "median_5d": 1.89,
+    "up_valid": "2/3",
+    "heat": 0.33,
+    "vs_spy_pt": 6.32,
+    "updown_ratio_20d": 0.73,
+    "leaders": [
+     "MACOM",
+     "Astera Labs",
+     "Credo"
+    ]
+   },
+   {
+    "theme": "LITE｜光收發模組",
     "cat": "LITE",
-    "median_5d": 4.12,
-    "up_valid": "4/5",
-    "heat": 0.99,
-    "vs_spy_pt": 7.41,
-    "updown_ratio_20d": 1.16,
+    "median_5d": 1.26,
+    "up_valid": "2/3",
+    "heat": 0.4,
+    "vs_spy_pt": 5.69,
+    "updown_ratio_20d": 0.99,
     "leaders": [
      "Coherent",
-     "MACOM",
-     "Lumentum"
-    ]
-   },
-   {
-    "theme": "ARM｜矽智財與 EDA",
-    "cat": "ARM",
-    "median_5d": 3.76,
-    "up_valid": "3/4",
-    "heat": 1.1,
-    "vs_spy_pt": 7.05,
-    "updown_ratio_20d": 0.7,
-    "leaders": [
-     "新思",
-     "益華",
-     "Rambus"
-    ]
-   },
-   {
-    "theme": "航太",
-    "cat": "工業",
-    "median_5d": 3.1,
-    "up_valid": "3/4",
-    "heat": 1.7,
-    "vs_spy_pt": 6.38,
-    "updown_ratio_20d": 0.95,
-    "leaders": [
-     "TransDigm",
-     "Howmet",
-     "GE Aerospace"
+     "Fabrinet",
+     "AAOI"
     ]
    }
   ]
