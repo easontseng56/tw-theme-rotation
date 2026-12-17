@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:29:35+08:00",
+ "generated": "2026-12-18T00:09:19+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -442,78 +442,78 @@
   ]
  },
  "us": {
-  "date": "2026-12-16",
-  "spy_5d": -3.95,
+  "date": "2026-12-17",
+  "spy_5d": 1.31,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "AMD｜高速互連",
     "cat": "AMD",
-    "median_5d": 7.92,
-    "up_valid": "2/3",
-    "heat": 0.92,
-    "vs_spy_pt": 11.87,
-    "updown_ratio_20d": 0.79,
-    "leaders": [
-     "MACOM",
-     "Astera Labs",
-     "Credo"
-    ]
-   },
-   {
-    "theme": "電動車",
-    "cat": "新興",
-    "median_5d": 7.77,
+    "median_5d": 22.24,
     "up_valid": "3/3",
-    "heat": 0.73,
-    "vs_spy_pt": 11.72,
-    "updown_ratio_20d": 0.95,
+    "heat": 0.32,
+    "vs_spy_pt": 20.93,
+    "updown_ratio_20d": 0.8,
     "leaders": [
-     "Lucid",
-     "Rivian",
-     "特斯拉"
+     "Astera Labs",
+     "MACOM",
+     "Credo"
     ]
    },
    {
     "theme": "LITE｜化合物半導體（磷化銦）",
     "cat": "LITE",
-    "median_5d": 7.57,
+    "median_5d": 20.69,
     "up_valid": "5/5",
-    "heat": 0.86,
-    "vs_spy_pt": 11.51,
-    "updown_ratio_20d": 1.28,
+    "heat": 0.37,
+    "vs_spy_pt": 19.37,
+    "updown_ratio_20d": 1.37,
     "leaders": [
      "Lumentum",
      "MACOM",
-     "Coherent"
-    ]
-   },
-   {
-    "theme": "LITE｜光收發模組",
-    "cat": "LITE",
-    "median_5d": 7.37,
-    "up_valid": "2/3",
-    "heat": 0.77,
-    "vs_spy_pt": 11.32,
-    "updown_ratio_20d": 1.04,
-    "leaders": [
-     "Coherent",
-     "Fabrinet",
-     "AAOI"
+     "高塔"
     ]
    },
    {
     "theme": "MU｜記憶體製造",
     "cat": "MU",
-    "median_5d": 7.0,
-    "up_valid": "3/4",
-    "heat": 1.17,
-    "vs_spy_pt": 10.94,
-    "updown_ratio_20d": 1.05,
+    "median_5d": 19.29,
+    "up_valid": "4/4",
+    "heat": 0.46,
+    "vs_spy_pt": 17.98,
+    "updown_ratio_20d": 1.17,
     "leaders": [
      "威騰",
-     "美光",
-     "希捷"
+     "希捷",
+     "美光"
+    ]
+   },
+   {
+    "theme": "Oracle｜新雲端",
+    "cat": "Oracle",
+    "median_5d": 17.98,
+    "up_valid": "3/3",
+    "heat": 0.49,
+    "vs_spy_pt": 16.67,
+    "updown_ratio_20d": 1.17,
+    "leaders": [
+     "甲骨文",
+     "CoreWeave",
+     "Nebius"
+    ]
+   },
+   {
+    "theme": "LITE｜光收發模組",
+    "cat": "LITE",
+    "median_5d": 16.94,
+    "up_valid": "3/3",
+    "heat": 0.43,
+    "vs_spy_pt": 15.63,
+    "updown_ratio_20d": 1.06,
+    "leaders": [
+     "Fabrinet",
+     "Coherent",
+     "AAOI"
     ]
    }
   ]
