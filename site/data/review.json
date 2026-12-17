@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T03:42:54+08:00",
+ "generated": "2026-12-17T09:55:08+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -288,60 +288,46 @@
   ]
  },
  "us": {
-  "date": "2026-12-16",
-  "spy_5d": -3.92,
+  "date": "2026-12-15",
+  "spy_5d": -4.94,
   "signals_5d": [],
   "top5_median_5d": [
    {
+    "theme": "無人機",
+    "cat": "新興",
+    "median_5d": 6.63,
+    "up_valid": "2/3",
+    "heat": 0.86,
+    "vs_spy_pt": 11.57,
+    "updown_ratio_20d": 0.94,
+    "leaders": [
+     "AeroVironment",
+     "Kratos",
+     "Ondas"
+    ]
+   },
+   {
     "theme": "LITE｜化合物半導體（磷化銦）",
     "cat": "LITE",
-    "median_5d": 6.81,
-    "up_valid": "4/5",
-    "heat": 0.57,
-    "vs_spy_pt": 10.73,
-    "updown_ratio_20d": 1.25,
+    "median_5d": 5.04,
+    "up_valid": "3/5",
+    "heat": 0.81,
+    "vs_spy_pt": 9.98,
+    "updown_ratio_20d": 1.29,
     "leaders": [
+     "Coherent",
      "MACOM",
-     "Lumentum",
-     "Coherent"
-    ]
-   },
-   {
-    "theme": "AMD｜高速互連",
-    "cat": "AMD",
-    "median_5d": 6.41,
-    "up_valid": "2/3",
-    "heat": 0.46,
-    "vs_spy_pt": 10.32,
-    "updown_ratio_20d": 0.75,
-    "leaders": [
-     "MACOM",
-     "Astera Labs",
-     "Credo"
-    ]
-   },
-   {
-    "theme": "MU｜記憶體製造",
-    "cat": "MU",
-    "median_5d": 6.05,
-    "up_valid": "3/4",
-    "heat": 0.83,
-    "vs_spy_pt": 9.96,
-    "updown_ratio_20d": 1.02,
-    "leaders": [
-     "威騰",
-     "美光",
-     "希捷"
+     "Lumentum"
     ]
    },
    {
     "theme": "LITE｜光收發模組",
     "cat": "LITE",
-    "median_5d": 5.17,
+    "median_5d": 4.84,
     "up_valid": "2/3",
-    "heat": 0.52,
-    "vs_spy_pt": 9.09,
-    "updown_ratio_20d": 1.02,
+    "heat": 0.76,
+    "vs_spy_pt": 9.79,
+    "updown_ratio_20d": 1.09,
     "leaders": [
      "Coherent",
      "Fabrinet",
@@ -349,17 +335,31 @@
     ]
    },
    {
-    "theme": "電動車",
-    "cat": "新興",
-    "median_5d": 4.93,
-    "up_valid": "3/3",
-    "heat": 0.47,
-    "vs_spy_pt": 8.85,
-    "updown_ratio_20d": 1.07,
+    "theme": "AMD｜高速互連",
+    "cat": "AMD",
+    "median_5d": 3.64,
+    "up_valid": "2/3",
+    "heat": 0.52,
+    "vs_spy_pt": 8.58,
+    "updown_ratio_20d": 0.79,
     "leaders": [
-     "Rivian",
-     "特斯拉",
-     "Lucid"
+     "MACOM",
+     "Astera Labs",
+     "Credo"
+    ]
+   },
+   {
+    "theme": "ARM｜矽智財與 EDA",
+    "cat": "ARM",
+    "median_5d": 3.07,
+    "up_valid": "3/4",
+    "heat": 1.02,
+    "vs_spy_pt": 8.01,
+    "updown_ratio_20d": 0.73,
+    "leaders": [
+     "新思",
+     "Rambus",
+     "安謀"
     ]
    }
   ]
