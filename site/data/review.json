@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T00:09:19+08:00",
+ "generated": "2026-12-18T08:55:55+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -443,17 +443,46 @@
  },
  "us": {
   "date": "2026-12-17",
-  "spy_5d": 1.31,
-  "signals_5d": [],
+  "spy_5d": 2.22,
+  "signals_5d": [
+   {
+    "theme": "ARM｜矽智財與 EDA",
+    "cat": "ARM",
+    "median_5d": 15.52,
+    "up_valid": "4/4",
+    "heat": 1.61,
+    "vs_spy_pt": 13.3,
+    "updown_ratio_20d": 1.03,
+    "leaders": [
+     "安謀",
+     "Rambus",
+     "益華"
+    ]
+   },
+   {
+    "theme": "LITE｜光纖與網通系統",
+    "cat": "LITE",
+    "median_5d": 13.82,
+    "up_valid": "4/4",
+    "heat": 1.55,
+    "vs_spy_pt": 11.6,
+    "updown_ratio_20d": 1.93,
+    "leaders": [
+     "Ciena",
+     "Arista",
+     "康寧"
+    ]
+   }
+  ],
   "top5_median_5d": [
    {
     "theme": "AMD｜高速互連",
     "cat": "AMD",
-    "median_5d": 22.24,
+    "median_5d": 24.7,
     "up_valid": "3/3",
-    "heat": 0.32,
-    "vs_spy_pt": 20.93,
-    "updown_ratio_20d": 0.8,
+    "heat": 1.36,
+    "vs_spy_pt": 22.48,
+    "updown_ratio_20d": 0.9,
     "leaders": [
      "Astera Labs",
      "MACOM",
@@ -463,11 +492,11 @@
    {
     "theme": "LITE｜化合物半導體（磷化銦）",
     "cat": "LITE",
-    "median_5d": 20.69,
+    "median_5d": 24.12,
     "up_valid": "5/5",
-    "heat": 0.37,
-    "vs_spy_pt": 19.37,
-    "updown_ratio_20d": 1.37,
+    "heat": 1.19,
+    "vs_spy_pt": 21.9,
+    "updown_ratio_20d": 1.46,
     "leaders": [
      "Lumentum",
      "MACOM",
@@ -477,11 +506,11 @@
    {
     "theme": "MU｜記憶體製造",
     "cat": "MU",
-    "median_5d": 19.29,
+    "median_5d": 23.08,
     "up_valid": "4/4",
-    "heat": 0.46,
-    "vs_spy_pt": 17.98,
-    "updown_ratio_20d": 1.17,
+    "heat": 1.38,
+    "vs_spy_pt": 20.85,
+    "updown_ratio_20d": 1.28,
     "leaders": [
      "威騰",
      "希捷",
@@ -489,31 +518,31 @@
     ]
    },
    {
-    "theme": "Oracle｜新雲端",
-    "cat": "Oracle",
-    "median_5d": 17.98,
-    "up_valid": "3/3",
-    "heat": 0.49,
-    "vs_spy_pt": 16.67,
-    "updown_ratio_20d": 1.17,
-    "leaders": [
-     "甲骨文",
-     "CoreWeave",
-     "Nebius"
-    ]
-   },
-   {
     "theme": "LITE｜光收發模組",
     "cat": "LITE",
-    "median_5d": 16.94,
+    "median_5d": 20.14,
     "up_valid": "3/3",
-    "heat": 0.43,
-    "vs_spy_pt": 15.63,
-    "updown_ratio_20d": 1.06,
+    "heat": 1.16,
+    "vs_spy_pt": 17.92,
+    "updown_ratio_20d": 1.14,
     "leaders": [
      "Fabrinet",
      "Coherent",
      "AAOI"
+    ]
+   },
+   {
+    "theme": "Oracle｜新雲端",
+    "cat": "Oracle",
+    "median_5d": 17.48,
+    "up_valid": "3/3",
+    "heat": 1.25,
+    "vs_spy_pt": 15.26,
+    "updown_ratio_20d": 1.25,
+    "leaders": [
+     "甲骨文",
+     "CoreWeave",
+     "Nebius"
     ]
    }
   ]
