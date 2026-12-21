@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T08:50:58+08:00",
+ "generated": "2026-12-22T00:58:05+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -493,103 +493,60 @@
   ]
  },
  "us": {
-  "date": "2026-12-18",
-  "spy_5d": 3.13,
-  "signals_5d": [
+  "date": "2026-12-21",
+  "spy_5d": 4.86,
+  "signals_5d": [],
+  "top5_median_5d": [
    {
     "theme": "量子運算",
     "cat": "科技",
-    "median_5d": 23.61,
+    "median_5d": 25.41,
     "up_valid": "4/4",
-    "heat": 1.76,
-    "vs_spy_pt": 20.48,
-    "updown_ratio_20d": 1.99,
+    "heat": 0.58,
+    "vs_spy_pt": 20.54,
+    "updown_ratio_20d": 2.07,
     "leaders": [
      "Rigetti",
      "IonQ",
      "D-Wave"
     ]
    },
-   {
-    "theme": "LITE｜光纖與網通系統",
-    "cat": "LITE",
-    "median_5d": 15.36,
-    "up_valid": "4/4",
-    "heat": 2.53,
-    "vs_spy_pt": 12.23,
-    "updown_ratio_20d": 2.42,
-    "leaders": [
-     "Ciena",
-     "Arista",
-     "思科"
-    ]
-   },
-   {
-    "theme": "ARM｜矽智財與 EDA",
-    "cat": "ARM",
-    "median_5d": 14.2,
-    "up_valid": "4/4",
-    "heat": 1.75,
-    "vs_spy_pt": 11.06,
-    "updown_ratio_20d": 1.3,
-    "leaders": [
-     "安謀",
-     "Rambus",
-     "新思"
-    ]
-   },
-   {
-    "theme": "MU｜記憶體製造",
-    "cat": "MU",
-    "median_5d": 14.0,
-    "up_valid": "4/4",
-    "heat": 1.78,
-    "vs_spy_pt": 10.87,
-    "updown_ratio_20d": 1.15,
-    "leaders": [
-     "希捷",
-     "威騰",
-     "閃迪"
-    ]
-   }
-  ],
-  "top5_median_5d": [
    {
     "theme": "Oracle｜新雲端",
     "cat": "Oracle",
-    "median_5d": 25.96,
+    "median_5d": 23.24,
     "up_valid": "3/3",
-    "heat": 1.32,
-    "vs_spy_pt": 22.82,
-    "updown_ratio_20d": 1.6,
+    "heat": 0.42,
+    "vs_spy_pt": 18.37,
+    "updown_ratio_20d": 1.86,
     "leaders": [
      "CoreWeave",
-     "Nebius",
-     "甲骨文"
+     "甲骨文",
+     "Nebius"
     ]
    },
    {
-    "theme": "量子運算",
-    "cat": "科技",
-    "median_5d": 23.61,
+    "theme": "太空",
+    "cat": "新興",
+    "median_5d": 18.61,
     "up_valid": "4/4",
-    "heat": 1.76,
-    "vs_spy_pt": 20.48,
-    "updown_ratio_20d": 1.99,
+    "heat": 1.33,
+    "vs_spy_pt": 13.75,
+    "updown_ratio_20d": 2.16,
     "leaders": [
-     "Rigetti",
-     "IonQ",
-     "D-Wave"
+     "AST SpaceMobile",
+     "Intuitive Machines",
+     "Planet Labs"
     ]
    },
    {
     "theme": "DELL｜系統組裝",
     "cat": "DELL",
-    "median_5d": 19.13,
+    "median_5d": 18.17,
     "up_valid": "4/4",
-    "heat": 1.17,
-    "vs_spy_pt": 16.0,
-    "updown_ratio_20d": 1.52,
+    "heat": 0.24,
+    "vs_spy_pt": 13.3,
+    "updown_ratio_20d": 1.72,
     "leaders": [
      "美超微",
      "天弘",
@@ -597,31 +554,17 @@
     ]
    },
    {
-    "theme": "AMD｜高速互連",
-    "cat": "AMD",
-    "median_5d": 18.96,
+    "theme": "Oracle｜電力供應",
+    "cat": "Oracle",
+    "median_5d": 16.85,
     "up_valid": "3/3",
-    "heat": 1.17,
-    "vs_spy_pt": 15.83,
-    "updown_ratio_20d": 1.02,
+    "heat": 0.52,
+    "vs_spy_pt": 11.99,
+    "updown_ratio_20d": 2.46,
     "leaders": [
-     "Astera Labs",
-     "MACOM",
-     "Credo"
-    ]
-   },
-   {
-    "theme": "LITE｜化合物半導體（磷化銦）",
-    "cat": "LITE",
-    "median_5d": 18.96,
-    "up_valid": "5/5",
-    "heat": 1.37,
-    "vs_spy_pt": 15.83,
-    "updown_ratio_20d": 1.46,
-    "leaders": [
-     "AXT",
-     "Lumentum",
-     "MACOM"
+     "Constellation",
+     "Vistra",
+     "Talen"
     ]
    }
   ]
