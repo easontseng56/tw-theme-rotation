@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:58:05+08:00",
+ "generated": "2026-12-22T03:32:17+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -494,17 +494,32 @@
  },
  "us": {
   "date": "2026-12-21",
-  "spy_5d": 4.86,
-  "signals_5d": [],
+  "spy_5d": 5.08,
+  "signals_5d": [
+   {
+    "theme": "太空",
+    "cat": "新興",
+    "median_5d": 20.21,
+    "up_valid": "4/4",
+    "heat": 1.75,
+    "vs_spy_pt": 15.13,
+    "updown_ratio_20d": 2.22,
+    "leaders": [
+     "AST SpaceMobile",
+     "Intuitive Machines",
+     "Planet Labs"
+    ]
+   }
+  ],
   "top5_median_5d": [
    {
     "theme": "量子運算",
     "cat": "科技",
-    "median_5d": 25.41,
+    "median_5d": 25.01,
     "up_valid": "4/4",
-    "heat": 0.58,
-    "vs_spy_pt": 20.54,
-    "updown_ratio_20d": 2.07,
+    "heat": 0.75,
+    "vs_spy_pt": 19.93,
+    "updown_ratio_20d": 2.03,
     "leaders": [
      "Rigetti",
      "IonQ",
@@ -514,10 +529,10 @@
    {
     "theme": "Oracle｜新雲端",
     "cat": "Oracle",
-    "median_5d": 23.24,
+    "median_5d": 22.91,
     "up_valid": "3/3",
-    "heat": 0.42,
-    "vs_spy_pt": 18.37,
+    "heat": 0.55,
+    "vs_spy_pt": 17.83,
     "updown_ratio_20d": 1.86,
     "leaders": [
      "CoreWeave",
@@ -528,11 +543,11 @@
    {
     "theme": "太空",
     "cat": "新興",
-    "median_5d": 18.61,
+    "median_5d": 20.21,
     "up_valid": "4/4",
-    "heat": 1.33,
-    "vs_spy_pt": 13.75,
-    "updown_ratio_20d": 2.16,
+    "heat": 1.75,
+    "vs_spy_pt": 15.13,
+    "updown_ratio_20d": 2.22,
     "leaders": [
      "AST SpaceMobile",
      "Intuitive Machines",
@@ -542,11 +557,11 @@
    {
     "theme": "DELL｜系統組裝",
     "cat": "DELL",
-    "median_5d": 18.17,
+    "median_5d": 19.0,
     "up_valid": "4/4",
-    "heat": 0.24,
-    "vs_spy_pt": 13.3,
-    "updown_ratio_20d": 1.72,
+    "heat": 0.34,
+    "vs_spy_pt": 13.92,
+    "updown_ratio_20d": 1.71,
     "leaders": [
      "美超微",
      "天弘",
@@ -554,17 +569,17 @@
     ]
    },
    {
-    "theme": "Oracle｜電力供應",
-    "cat": "Oracle",
-    "median_5d": 16.85,
+    "theme": "AMD｜高速互連",
+    "cat": "AMD",
+    "median_5d": 17.08,
     "up_valid": "3/3",
-    "heat": 0.52,
-    "vs_spy_pt": 11.99,
-    "updown_ratio_20d": 2.46,
+    "heat": 0.49,
+    "vs_spy_pt": 12.01,
+    "updown_ratio_20d": 1.12,
     "leaders": [
-     "Constellation",
-     "Vistra",
-     "Talen"
+     "Astera Labs",
+     "Credo",
+     "MACOM"
     ]
    }
   ]
