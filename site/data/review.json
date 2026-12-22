@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-22T10:51:07+08:00",
+ "generated": "2026-12-22T23:06:55+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
-  "date": "2026-12-18",
-  "inst_through": "2026-12-18",
+  "date": "2026-12-22",
+  "inst_through": "2026-12-22",
   "sources_today": {
    "twse_q": "ok",
    "twse_i": "ok",
@@ -14,194 +14,211 @@
   "themes": 187,
   "flow_in_top3": [
    {
-    "sector": "金融",
-    "share_pct": 5.0,
-    "delta_pt": 1.71,
-    "median_5d": -3.96,
-    "net_5d_e8": -90.24
+    "sector": "通信網路",
+    "share_pct": 6.9,
+    "delta_pt": 2.96,
+    "median_5d": 6.26,
+    "net_5d_e8": 24.93
    },
    {
-    "sector": "電機機械",
-    "share_pct": 2.3,
-    "delta_pt": 0.82,
-    "median_5d": 0.0,
-    "net_5d_e8": -7.37
+    "sector": "太空衛星科技",
+    "share_pct": 3.4,
+    "delta_pt": 2.05,
+    "median_5d": 14.89,
+    "net_5d_e8": 71.66
    },
    {
-    "sector": "人工智慧",
-    "share_pct": 2.8,
-    "delta_pt": 0.81,
-    "median_5d": 2.61,
-    "net_5d_e8": 52.41
+    "sector": "自動化",
+    "share_pct": 1.4,
+    "delta_pt": 1.1,
+    "median_5d": 1.03,
+    "net_5d_e8": 23.1
    }
   ],
   "flow_out_top3": [
    {
     "sector": "半導體",
-    "share_pct": 42.2,
-    "delta_pt": -1.96,
-    "median_5d": -3.44,
-    "net_5d_e8": 0.09
+    "share_pct": 41.2,
+    "delta_pt": -3.25,
+    "median_5d": 4.78,
+    "net_5d_e8": 237.78
    },
    {
     "sector": "印刷電路板",
-    "share_pct": 15.3,
-    "delta_pt": -1.18,
-    "median_5d": -6.39,
-    "net_5d_e8": -198.52
+    "share_pct": 13.1,
+    "delta_pt": -2.0,
+    "median_5d": -1.59,
+    "net_5d_e8": -214.97
    },
    {
-    "sector": "通信網路",
-    "share_pct": 3.9,
-    "delta_pt": -0.55,
-    "median_5d": -1.88,
-    "net_5d_e8": 51.23
+    "sector": "被動元件",
+    "share_pct": 1.6,
+    "delta_pt": -0.83,
+    "median_5d": 4.68,
+    "net_5d_e8": 6.21
    }
   ],
   "signals_5d": [
    {
     "theme": "高速交換器",
     "cat": "AI基礎設施",
-    "median_5d": 9.86,
+    "median_5d": 36.74,
     "up_valid": "4/4",
-    "heat": 2.1,
-    "net_5d_e8": 90.39,
-    "share_pct": 9.2,
+    "heat": 2.48,
+    "net_5d_e8": 99.66,
+    "share_pct": 7.8,
     "leaders": [
      "啟碁",
      "合勤控",
-     "智邦"
+     "中磊"
     ],
     "sector": "太空衛星科技",
-    "sector_delta_pt": 0.71,
+    "sector_delta_pt": 2.05,
     "status": "候選"
+   },
+   {
+    "theme": "高速傳輸介面IC",
+    "cat": "晶片",
+    "median_5d": 23.72,
+    "up_valid": "4/4",
+    "heat": 4.94,
+    "net_5d_e8": 42.12,
+    "share_pct": 9.9,
+    "leaders": [
+     "祥碩",
+     "瑞昱",
+     "譜瑞-KY"
+    ],
+    "sector": "半導體",
+    "sector_delta_pt": -3.25,
+    "status": "觀察（大產業資金流出，跟大方向）"
    },
    {
     "theme": "機器人關節與減速機",
     "cat": "太空與自動化",
-    "median_5d": 6.02,
+    "median_5d": 23.25,
     "up_valid": "4/4",
-    "heat": 3.73,
-    "net_5d_e8": 6.14,
-    "share_pct": 3.1,
+    "heat": 5.28,
+    "net_5d_e8": 23.56,
+    "share_pct": 7.0,
     "leaders": [
-     "全球傳動",
      "上銀",
-     "亞德客-KY"
+     "全球傳動",
+     "台灣精銳"
     ],
     "sector": "自動化",
-    "sector_delta_pt": 0.37,
+    "sector_delta_pt": 1.1,
     "status": "候選"
    },
    {
-    "theme": "AI伺服器組裝",
-    "cat": "AI基礎設施",
-    "median_5d": 4.46,
-    "up_valid": "4/5",
-    "heat": 2.07,
-    "net_5d_e8": 117.83,
-    "share_pct": 8.2,
+    "theme": "矽智財",
+    "cat": "晶片",
+    "median_5d": 20.34,
+    "up_valid": "3/3",
+    "heat": 4.36,
+    "net_5d_e8": 50.07,
+    "share_pct": 16.3,
     "leaders": [
-     "緯穎",
-     "廣達",
-     "鴻海"
+     "力旺",
+     "晶心科",
+     "M31"
     ],
-    "sector": "人工智慧",
-    "sector_delta_pt": 0.81,
-    "status": "候選"
+    "sector": "半導體",
+    "sector_delta_pt": -3.25,
+    "status": "觀察（大產業資金流出，跟大方向）"
    },
    {
-    "theme": "電商通路",
-    "cat": "軟體與消費",
-    "median_5d": 4.46,
-    "up_valid": "2/3",
-    "heat": 1.54,
-    "net_5d_e8": 0.64,
-    "share_pct": 3.5,
+    "theme": "MCU微控制器",
+    "cat": "晶片",
+    "median_5d": 12.87,
+    "up_valid": "3/3",
+    "heat": 5.01,
+    "net_5d_e8": 3.28,
+    "share_pct": 4.8,
     "leaders": [
-     "富邦媒",
-     "網家",
-     "寶雅*"
+     "新唐",
+     "松翰",
+     "凌陽"
     ],
-    "sector": "電子商務",
-    "sector_delta_pt": 0.01,
-    "status": "候選"
+    "sector": "半導體",
+    "sector_delta_pt": -3.25,
+    "status": "觀察（大產業資金流出，跟大方向）"
    },
    {
     "theme": "衛星射頻",
     "cat": "太空與自動化",
-    "median_5d": 3.72,
-    "up_valid": "3/5",
-    "heat": 2.12,
-    "net_5d_e8": 49.16,
-    "share_pct": 4.0,
+    "median_5d": 12.18,
+    "up_valid": "4/4",
+    "heat": 2.32,
+    "net_5d_e8": 48.36,
+    "share_pct": 3.0,
     "leaders": [
-     "台揚",
      "昇達科",
-     "穩懋"
+     "穩懋",
+     "宏捷科"
     ],
     "sector": "半導體",
-    "sector_delta_pt": -1.96,
+    "sector_delta_pt": -3.25,
     "status": "觀察（大產業資金流出，跟大方向）"
    },
    {
-    "theme": "支付與金融科技",
-    "cat": "金融與景氣",
-    "median_5d": 3.24,
-    "up_valid": "7/11",
-    "heat": 4.18,
-    "net_5d_e8": 0.67,
-    "share_pct": 0.5,
+    "theme": "雲端與系統整合",
+    "cat": "軟體與消費",
+    "median_5d": 12.09,
+    "up_valid": "4/4",
+    "heat": 2.58,
+    "net_5d_e8": 1.61,
+    "share_pct": 2.9,
     "leaders": [
-     "資拓宏宇",
-     "精誠金融",
-     "普鴻"
+     "精誠",
+     "敦陽科",
+     "伊雲谷"
     ],
-    "sector": "醫療器材",
-    "sector_delta_pt": 0.14,
+    "sector": "軟體服務",
+    "sector_delta_pt": -0.22,
     "status": "候選"
    },
    {
     "theme": "工業電腦",
     "cat": "AI基礎設施",
-    "median_5d": 2.79,
-    "up_valid": "36/48",
-    "heat": 2.49,
-    "net_5d_e8": 54.98,
-    "share_pct": 6.4,
+    "median_5d": 10.68,
+    "up_valid": "46/47",
+    "heat": 2.69,
+    "net_5d_e8": 73.81,
+    "share_pct": 6.9,
     "leaders": [
-     "凌華",
-     "磐儀",
-     "同亨"
+     "立端",
+     "廣積",
+     "凌華"
     ],
     "sector": "電腦及週邊設備",
-    "sector_delta_pt": 0.59,
+    "sector_delta_pt": 0.16,
     "status": "候選"
    },
    {
-    "theme": "資安服務",
-    "cat": "軟體與消費",
-    "median_5d": 2.46,
-    "up_valid": "12/19",
-    "heat": 2.77,
-    "net_5d_e8": 4.91,
-    "share_pct": 0.5,
+    "theme": "低軌衛星",
+    "cat": "太空與自動化",
+    "median_5d": 10.64,
+    "up_valid": "15/17",
+    "heat": 1.73,
+    "net_5d_e8": 107.13,
+    "share_pct": 2.9,
     "leaders": [
-     "資拓宏宇",
-     "藍新資訊",
-     "東捷資訊"
+     "啟碁",
+     "智易",
+     "原相"
     ],
-    "sector": "雲端運算",
-    "sector_delta_pt": -0.05,
-    "status": "候選"
+    "sector": "半導體",
+    "sector_delta_pt": -3.25,
+    "status": "觀察（大產業資金流出，跟大方向）"
    },
    {
     "theme": "AI PC與邊緣運算",
     "cat": "AI基礎設施",
-    "median_5d": 2.26,
-    "up_valid": "3/4",
-    "heat": 2.38,
-    "net_5d_e8": 45.17,
+    "median_5d": 9.89,
+    "up_valid": "4/4",
+    "heat": 1.84,
+    "net_5d_e8": 51.67,
     "share_pct": 8.5,
     "leaders": [
      "研華",
@@ -209,131 +226,80 @@
      "技嘉"
     ],
     "sector": "智慧電網",
-    "sector_delta_pt": 0.19,
-    "status": "候選"
-   },
-   {
-    "theme": "再生醫療",
-    "cat": "生技醫療",
-    "median_5d": 2.26,
-    "up_valid": "9/13",
-    "heat": 3.87,
-    "net_5d_e8": 1.41,
-    "share_pct": 5.9,
-    "leaders": [
-     "北極星藥業-KY",
-     "沛爾*-創",
-     "向榮生技"
-    ],
-    "sector": "再生醫療",
-    "sector_delta_pt": 0.07,
-    "status": "候選"
-   },
-   {
-    "theme": "變壓器",
-    "cat": "能源與材料",
-    "median_5d": 1.75,
-    "up_valid": "4/4",
-    "heat": 3.09,
-    "net_5d_e8": 9.81,
-    "share_pct": 9.7,
-    "leaders": [
-     "華城",
-     "士電",
-     "中興電"
-    ],
-    "sector": "電動車輛產業",
-    "sector_delta_pt": 0.12,
-    "status": "候選"
-   },
-   {
-    "theme": "系統整合",
-    "cat": "軟體與消費",
-    "median_5d": 1.55,
-    "up_valid": "37/59",
-    "heat": 1.81,
-    "net_5d_e8": 13.65,
-    "share_pct": 0.7,
-    "leaders": [
-     "資拓宏宇",
-     "精誠金融",
-     "仁大資訊"
-    ],
-    "sector": "雲端運算",
-    "sector_delta_pt": -0.05,
+    "sector_delta_pt": 0.52,
     "status": "候選"
    }
   ],
   "signal_rule": "中位漲幅前 28 名且>0、上漲比例≥60%、成交放大≥1.5×、近5日法人淨買；所屬大產業占比變化<-1pt 時只列觀察",
   "diverge_price_up_inst_sell": [
    {
+    "theme": "資安服務",
+    "cat": "軟體與消費",
+    "median_5d": 16.53,
+    "up_valid": "19/19",
+    "heat": 2.41,
+    "net_5d_e8": -1.63,
+    "share_pct": -0.2,
+    "leaders": [
+     "東捷資訊",
+     "資拓宏宇",
+     "中華資安"
+    ]
+   },
+   {
+    "theme": "國防航空",
+    "cat": "太空與自動化",
+    "median_5d": 12.41,
+    "up_valid": "4/4",
+    "heat": 2.24,
+    "net_5d_e8": -1.01,
+    "share_pct": -1.5,
+    "leaders": [
+     "龍德造船",
+     "漢翔",
+     "全訊"
+    ]
+   },
+   {
     "theme": "無人機",
     "cat": "太空與自動化",
-    "median_5d": 1.19,
-    "up_valid": "2/4",
-    "heat": 1.77,
-    "net_5d_e8": -5.5,
-    "share_pct": -5.4,
+    "median_5d": 12.32,
+    "up_valid": "4/4",
+    "heat": 1.97,
+    "net_5d_e8": -4.82,
+    "share_pct": -4.2,
     "leaders": [
      "雷虎",
-     "駐龍",
-     "漢翔"
+     "漢翔",
+     "駐龍"
     ]
    },
    {
     "theme": "航太零組件",
     "cat": "太空與自動化",
-    "median_5d": 1.14,
-    "up_valid": "2/4",
-    "heat": 1.17,
-    "net_5d_e8": -0.77,
-    "share_pct": -1.6,
+    "median_5d": 11.16,
+    "up_valid": "4/4",
+    "heat": 2.25,
+    "net_5d_e8": -0.59,
+    "share_pct": -1.0,
     "leaders": [
+     "漢翔",
      "駐龍",
-     "晟田",
-     "漢翔"
+     "晟田"
     ]
    },
    {
-    "theme": "電控與繼電器",
-    "cat": "太空與自動化",
-    "median_5d": 0.4,
-    "up_valid": "8/15",
-    "heat": 1.1,
-    "net_5d_e8": -52.38,
-    "share_pct": -2.9,
+    "theme": "矽晶圓",
+    "cat": "晶片",
+    "median_5d": 8.91,
+    "up_valid": "3/3",
+    "heat": 1.25,
+    "net_5d_e8": -12.49,
+    "share_pct": -4.2,
     "leaders": [
-     "新代",
-     "直得",
-     "桓達"
-    ]
-   },
-   {
-    "theme": "電池模組",
-    "cat": "能源與材料",
-    "median_5d": 0.4,
-    "up_valid": "11/21",
-    "heat": 0.9,
-    "net_5d_e8": -3.82,
-    "share_pct": -0.3,
-    "leaders": [
-     "新普",
-     "桓鼎-KY",
-     "興能高"
-    ]
-   },
-   {
-    "theme": "航空客貨運",
-    "cat": "金融與景氣",
-    "median_5d": 0.24,
-    "up_valid": "2/3",
-    "heat": 1.09,
-    "net_5d_e8": -6.73,
-    "share_pct": -4.6,
-    "leaders": [
-     "長榮航",
-     "華航",
-     "星宇航空"
+     "台勝科",
+     "環球晶",
+     "合晶"
     ]
    }
   ],
@@ -341,213 +307,170 @@
    {
     "theme": "高速交換器",
     "cat": "AI基礎設施",
-    "median_5d": 9.86,
+    "median_5d": 36.74,
     "up_valid": "4/4",
-    "heat": 2.1,
-    "net_5d_e8": 90.39,
-    "share_pct": 9.2,
+    "heat": 2.48,
+    "net_5d_e8": 99.66,
+    "share_pct": 7.8,
     "leaders": [
      "啟碁",
      "合勤控",
-     "智邦"
+     "中磊"
     ]
    },
    {
-    "theme": "矽智財",
+    "theme": "Wi-Fi與網通晶片",
     "cat": "晶片",
-    "median_5d": 6.77,
-    "up_valid": "3/3",
-    "heat": 1.13,
-    "net_5d_e8": 35.08,
-    "share_pct": 19.2,
+    "median_5d": 32.17,
+    "up_valid": "4/4",
+    "heat": 1.09,
+    "net_5d_e8": 151.53,
+    "share_pct": 6.6,
     "leaders": [
-     "力旺",
-     "晶心科",
-     "M31"
+     "達發",
+     "瑞昱",
+     "立積"
+    ]
+   },
+   {
+    "theme": "高速傳輸介面IC",
+    "cat": "晶片",
+    "median_5d": 23.72,
+    "up_valid": "4/4",
+    "heat": 4.94,
+    "net_5d_e8": 42.12,
+    "share_pct": 9.9,
+    "leaders": [
+     "祥碩",
+     "瑞昱",
+     "譜瑞-KY"
     ]
    },
    {
     "theme": "機器人關節與減速機",
     "cat": "太空與自動化",
-    "median_5d": 6.02,
+    "median_5d": 23.25,
     "up_valid": "4/4",
-    "heat": 3.73,
-    "net_5d_e8": 6.14,
-    "share_pct": 3.1,
+    "heat": 5.28,
+    "net_5d_e8": 23.56,
+    "share_pct": 7.0,
     "leaders": [
-     "全球傳動",
      "上銀",
-     "亞德客-KY"
+     "全球傳動",
+     "台灣精銳"
     ]
    },
    {
-    "theme": "ASIC設計服務",
+    "theme": "NAND控制與儲存",
     "cat": "晶片",
-    "median_5d": 5.55,
+    "median_5d": 22.52,
     "up_valid": "4/4",
-    "heat": 1.31,
-    "net_5d_e8": 77.43,
-    "share_pct": 3.6,
+    "heat": 1.41,
+    "net_5d_e8": 86.89,
+    "share_pct": 12.4,
     "leaders": [
-     "世芯-KY",
-     "晶心科",
-     "智原"
-    ]
-   },
-   {
-    "theme": "機器人與自動化",
-    "cat": "太空與自動化",
-    "median_5d": 5.27,
-    "up_valid": "9/14",
-    "heat": 1.35,
-    "net_5d_e8": 41.53,
-    "share_pct": 2.7,
-    "leaders": [
-     "所羅門",
-     "大銀微系統",
-     "叡揚"
+     "威剛",
+     "創見",
+     "宜鼎"
     ]
    }
   ],
   "gaps_repeating": [
+   {
+    "code": "6231",
+    "name": "系微",
+    "sector": "電腦及週邊設備",
+    "days_in_5": 5,
+    "today": true,
+    "pct_5d": 60.9
+   },
    {
     "code": "8272",
     "name": "全景軟體",
     "sector": "資通訊安全",
     "days_in_5": 5,
     "today": true,
-    "pct_5d": 32.8
-   },
-   {
-    "code": "6231",
-    "name": "系微",
-    "sector": "電腦及週邊設備",
-    "days_in_5": 4,
-    "today": true,
-    "pct_5d": 35.14
+    "pct_5d": 59.76
    },
    {
     "code": "6426",
     "name": "統新",
     "sector": "通信網路",
-    "days_in_5": 3,
+    "days_in_5": 4,
     "today": true,
-    "pct_5d": -9.41
-   },
-   {
-    "code": "6215",
-    "name": "和椿",
-    "sector": "其他",
-    "days_in_5": 3,
-    "today": true,
-    "pct_5d": 20.37
-   },
-   {
-    "code": "4915",
-    "name": "致伸",
-    "sector": "電腦及週邊設備",
-    "days_in_5": 3,
-    "today": true,
-    "pct_5d": -0.23
-   },
-   {
-    "code": "5258",
-    "name": "虹堡",
-    "sector": "電腦及週邊設備",
-    "days_in_5": 3,
-    "today": true,
-    "pct_5d": 24.24
+    "pct_5d": 9.43
    },
    {
     "code": "3691",
     "name": "碩禾",
     "sector": "太陽能產業",
-    "days_in_5": 3,
+    "days_in_5": 4,
     "today": true,
-    "pct_5d": 0.84
+    "pct_5d": 16.89
    },
    {
-    "code": "7777",
-    "name": "能率亞洲",
-    "sector": "其他",
-    "days_in_5": 3,
+    "code": "3051",
+    "name": "力特",
+    "sector": "平面顯示器",
+    "days_in_5": 4,
     "today": true,
-    "pct_5d": 14.53
+    "pct_5d": 23.43
+   },
+   {
+    "code": "4915",
+    "name": "致伸",
+    "sector": "電腦及週邊設備",
+    "days_in_5": 4,
+    "today": true,
+    "pct_5d": 9.83
    },
    {
     "code": "6691",
     "name": "洋基工程",
     "sector": "其他",
-    "days_in_5": 3,
+    "days_in_5": 4,
     "today": true,
-    "pct_5d": -3.35
+    "pct_5d": 10.36
    },
    {
     "code": "8464",
     "name": "億豐",
     "sector": "其他",
+    "days_in_5": 4,
+    "today": true,
+    "pct_5d": -2.62
+   },
+   {
+    "code": "7777",
+    "name": "能率亞洲",
+    "sector": "其他",
+    "days_in_5": 4,
+    "today": true,
+    "pct_5d": 30.28
+   },
+   {
+    "code": "4991",
+    "name": "環宇-KY",
+    "sector": "半導體",
     "days_in_5": 3,
     "today": true,
-    "pct_5d": -4.11
+    "pct_5d": -5.12
    }
   ]
  },
  "us": {
-  "date": "2026-12-21",
-  "spy_5d": 5.22,
-  "signals_5d": [
-   {
-    "theme": "太空",
-    "cat": "新興",
-    "median_5d": 21.76,
-    "up_valid": "4/4",
-    "heat": 2.5,
-    "vs_spy_pt": 16.53,
-    "updown_ratio_20d": 2.34,
-    "leaders": [
-     "AST SpaceMobile",
-     "Intuitive Machines",
-     "Planet Labs"
-    ]
-   }
-  ],
+  "date": "2026-12-22",
+  "spy_5d": 5.84,
+  "signals_5d": [],
   "top5_median_5d": [
    {
-    "theme": "量子運算",
-    "cat": "科技",
-    "median_5d": 24.63,
-    "up_valid": "4/4",
-    "heat": 1.03,
-    "vs_spy_pt": 19.41,
-    "updown_ratio_20d": 1.96,
-    "leaders": [
-     "Rigetti",
-     "IonQ",
-     "D-Wave"
-    ]
-   },
-   {
-    "theme": "Oracle｜新雲端",
-    "cat": "Oracle",
-    "median_5d": 22.7,
-    "up_valid": "3/3",
-    "heat": 0.73,
-    "vs_spy_pt": 17.47,
-    "updown_ratio_20d": 1.84,
-    "leaders": [
-     "CoreWeave",
-     "甲骨文",
-     "Nebius"
-    ]
-   },
-   {
     "theme": "太空",
     "cat": "新興",
-    "median_5d": 21.76,
+    "median_5d": 18.57,
     "up_valid": "4/4",
-    "heat": 2.5,
-    "vs_spy_pt": 16.53,
-    "updown_ratio_20d": 2.34,
+    "heat": 0.26,
+    "vs_spy_pt": 12.73,
+    "updown_ratio_20d": 2.09,
     "leaders": [
      "AST SpaceMobile",
      "Intuitive Machines",
@@ -555,31 +478,59 @@
     ]
    },
    {
-    "theme": "AMD｜高速互連",
-    "cat": "AMD",
-    "median_5d": 20.47,
+    "theme": "Oracle｜電力供應",
+    "cat": "Oracle",
+    "median_5d": 13.29,
     "up_valid": "3/3",
-    "heat": 0.83,
-    "vs_spy_pt": 15.24,
-    "updown_ratio_20d": 1.08,
+    "heat": 0.09,
+    "vs_spy_pt": 7.44,
+    "updown_ratio_20d": 2.34,
     "leaders": [
-     "Astera Labs",
-     "Credo",
-     "MACOM"
+     "Constellation",
+     "Vistra",
+     "Talen"
     ]
    },
    {
     "theme": "DELL｜系統組裝",
     "cat": "DELL",
-    "median_5d": 20.05,
+    "median_5d": 12.75,
     "up_valid": "4/4",
-    "heat": 0.55,
-    "vs_spy_pt": 14.82,
-    "updown_ratio_20d": 1.82,
+    "heat": 0.12,
+    "vs_spy_pt": 6.9,
+    "updown_ratio_20d": 1.54,
     "leaders": [
      "美超微",
-     "天弘",
-     "戴爾"
+     "戴爾",
+     "天弘"
+    ]
+   },
+   {
+    "theme": "量子運算",
+    "cat": "科技",
+    "median_5d": 12.65,
+    "up_valid": "4/4",
+    "heat": 0.19,
+    "vs_spy_pt": 6.8,
+    "updown_ratio_20d": 1.82,
+    "leaders": [
+     "IonQ",
+     "Quantum Computing",
+     "D-Wave"
+    ]
+   },
+   {
+    "theme": "電動車",
+    "cat": "新興",
+    "median_5d": 12.26,
+    "up_valid": "3/3",
+    "heat": 0.15,
+    "vs_spy_pt": 6.42,
+    "updown_ratio_20d": 1.1,
+    "leaders": [
+     "Rivian",
+     "Lucid",
+     "特斯拉"
     ]
    }
   ]
