@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T03:32:17+08:00",
+ "generated": "2026-12-22T10:51:07+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -494,16 +494,16 @@
  },
  "us": {
   "date": "2026-12-21",
-  "spy_5d": 5.08,
+  "spy_5d": 5.22,
   "signals_5d": [
    {
     "theme": "太空",
     "cat": "新興",
-    "median_5d": 20.21,
+    "median_5d": 21.76,
     "up_valid": "4/4",
-    "heat": 1.75,
-    "vs_spy_pt": 15.13,
-    "updown_ratio_20d": 2.22,
+    "heat": 2.5,
+    "vs_spy_pt": 16.53,
+    "updown_ratio_20d": 2.34,
     "leaders": [
      "AST SpaceMobile",
      "Intuitive Machines",
@@ -515,11 +515,11 @@
    {
     "theme": "量子運算",
     "cat": "科技",
-    "median_5d": 25.01,
+    "median_5d": 24.63,
     "up_valid": "4/4",
-    "heat": 0.75,
-    "vs_spy_pt": 19.93,
-    "updown_ratio_20d": 2.03,
+    "heat": 1.03,
+    "vs_spy_pt": 19.41,
+    "updown_ratio_20d": 1.96,
     "leaders": [
      "Rigetti",
      "IonQ",
@@ -529,11 +529,11 @@
    {
     "theme": "Oracle｜新雲端",
     "cat": "Oracle",
-    "median_5d": 22.91,
+    "median_5d": 22.7,
     "up_valid": "3/3",
-    "heat": 0.55,
-    "vs_spy_pt": 17.83,
-    "updown_ratio_20d": 1.86,
+    "heat": 0.73,
+    "vs_spy_pt": 17.47,
+    "updown_ratio_20d": 1.84,
     "leaders": [
      "CoreWeave",
      "甲骨文",
@@ -543,11 +543,11 @@
    {
     "theme": "太空",
     "cat": "新興",
-    "median_5d": 20.21,
+    "median_5d": 21.76,
     "up_valid": "4/4",
-    "heat": 1.75,
-    "vs_spy_pt": 15.13,
-    "updown_ratio_20d": 2.22,
+    "heat": 2.5,
+    "vs_spy_pt": 16.53,
+    "updown_ratio_20d": 2.34,
     "leaders": [
      "AST SpaceMobile",
      "Intuitive Machines",
@@ -555,31 +555,31 @@
     ]
    },
    {
-    "theme": "DELL｜系統組裝",
-    "cat": "DELL",
-    "median_5d": 19.0,
-    "up_valid": "4/4",
-    "heat": 0.34,
-    "vs_spy_pt": 13.92,
-    "updown_ratio_20d": 1.71,
-    "leaders": [
-     "美超微",
-     "天弘",
-     "戴爾"
-    ]
-   },
-   {
     "theme": "AMD｜高速互連",
     "cat": "AMD",
-    "median_5d": 17.08,
+    "median_5d": 20.47,
     "up_valid": "3/3",
-    "heat": 0.49,
-    "vs_spy_pt": 12.01,
-    "updown_ratio_20d": 1.12,
+    "heat": 0.83,
+    "vs_spy_pt": 15.24,
+    "updown_ratio_20d": 1.08,
     "leaders": [
      "Astera Labs",
      "Credo",
      "MACOM"
+    ]
+   },
+   {
+    "theme": "DELL｜系統組裝",
+    "cat": "DELL",
+    "median_5d": 20.05,
+    "up_valid": "4/4",
+    "heat": 0.55,
+    "vs_spy_pt": 14.82,
+    "updown_ratio_20d": 1.82,
+    "leaders": [
+     "美超微",
+     "天弘",
+     "戴爾"
     ]
    }
   ]
