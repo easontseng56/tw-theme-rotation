@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T23:06:55+08:00",
+ "generated": "2026-12-23T01:19:20+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -460,17 +460,17 @@
  },
  "us": {
   "date": "2026-12-22",
-  "spy_5d": 5.84,
+  "spy_5d": 5.67,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "太空",
     "cat": "新興",
-    "median_5d": 18.57,
-    "up_valid": "4/4",
-    "heat": 0.26,
-    "vs_spy_pt": 12.73,
-    "updown_ratio_20d": 2.09,
+    "median_5d": 15.42,
+    "up_valid": "3/4",
+    "heat": 0.52,
+    "vs_spy_pt": 9.75,
+    "updown_ratio_20d": 2.01,
     "leaders": [
      "AST SpaceMobile",
      "Intuitive Machines",
@@ -480,11 +480,11 @@
    {
     "theme": "Oracle｜電力供應",
     "cat": "Oracle",
-    "median_5d": 13.29,
+    "median_5d": 13.76,
     "up_valid": "3/3",
-    "heat": 0.09,
-    "vs_spy_pt": 7.44,
-    "updown_ratio_20d": 2.34,
+    "heat": 0.26,
+    "vs_spy_pt": 8.09,
+    "updown_ratio_20d": 2.27,
     "leaders": [
      "Constellation",
      "Vistra",
@@ -492,45 +492,45 @@
     ]
    },
    {
-    "theme": "DELL｜系統組裝",
-    "cat": "DELL",
-    "median_5d": 12.75,
-    "up_valid": "4/4",
-    "heat": 0.12,
-    "vs_spy_pt": 6.9,
-    "updown_ratio_20d": 1.54,
-    "leaders": [
-     "美超微",
-     "戴爾",
-     "天弘"
-    ]
-   },
-   {
-    "theme": "量子運算",
-    "cat": "科技",
-    "median_5d": 12.65,
-    "up_valid": "4/4",
-    "heat": 0.19,
-    "vs_spy_pt": 6.8,
-    "updown_ratio_20d": 1.82,
-    "leaders": [
-     "IonQ",
-     "Quantum Computing",
-     "D-Wave"
-    ]
-   },
-   {
     "theme": "電動車",
     "cat": "新興",
-    "median_5d": 12.26,
+    "median_5d": 13.57,
     "up_valid": "3/3",
-    "heat": 0.15,
-    "vs_spy_pt": 6.42,
-    "updown_ratio_20d": 1.1,
+    "heat": 0.29,
+    "vs_spy_pt": 7.9,
+    "updown_ratio_20d": 1.08,
     "leaders": [
      "Rivian",
      "Lucid",
      "特斯拉"
+    ]
+   },
+   {
+    "theme": "DELL｜系統組裝",
+    "cat": "DELL",
+    "median_5d": 13.24,
+    "up_valid": "4/4",
+    "heat": 0.27,
+    "vs_spy_pt": 7.57,
+    "updown_ratio_20d": 1.51,
+    "leaders": [
+     "美超微",
+     "戴爾",
+     "慧與"
+    ]
+   },
+   {
+    "theme": "AMD｜GPU 與 CPU",
+    "cat": "AMD",
+    "median_5d": 12.72,
+    "up_valid": "3/3",
+    "heat": 0.36,
+    "vs_spy_pt": 7.05,
+    "updown_ratio_20d": 0.93,
+    "leaders": [
+     "輝達",
+     "超微",
+     "英特爾"
     ]
    }
   ]
