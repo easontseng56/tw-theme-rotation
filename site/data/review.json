@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T22:59:47+08:00",
+ "generated": "2026-12-24T00:56:05+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -494,17 +494,17 @@
  },
  "us": {
   "date": "2026-12-23",
-  "spy_5d": 6.52,
+  "spy_5d": 6.31,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "DELL｜系統組裝",
     "cat": "DELL",
-    "median_5d": 17.33,
+    "median_5d": 16.53,
     "up_valid": "4/4",
-    "heat": 0.08,
-    "vs_spy_pt": 10.8,
-    "updown_ratio_20d": 1.56,
+    "heat": 0.19,
+    "vs_spy_pt": 10.22,
+    "updown_ratio_20d": 1.55,
     "leaders": [
      "美超微",
      "戴爾",
@@ -514,39 +514,25 @@
    {
     "theme": "Oracle｜電力供應",
     "cat": "Oracle",
-    "median_5d": 15.66,
+    "median_5d": 15.04,
     "up_valid": "3/3",
-    "heat": 0.06,
-    "vs_spy_pt": 9.13,
-    "updown_ratio_20d": 2.38,
+    "heat": 0.29,
+    "vs_spy_pt": 8.72,
+    "updown_ratio_20d": 2.31,
     "leaders": [
-     "Vistra",
+     "Talen",
      "Constellation",
-     "Talen"
-    ]
-   },
-   {
-    "theme": "太空",
-    "cat": "新興",
-    "median_5d": 14.41,
-    "up_valid": "4/4",
-    "heat": 0.15,
-    "vs_spy_pt": 7.89,
-    "updown_ratio_20d": 2.13,
-    "leaders": [
-     "AST SpaceMobile",
-     "Intuitive Machines",
-     "Planet Labs"
+     "Vistra"
     ]
    },
    {
     "theme": "AMD｜GPU 與 CPU",
     "cat": "AMD",
-    "median_5d": 13.96,
+    "median_5d": 13.76,
     "up_valid": "3/3",
-    "heat": 0.11,
-    "vs_spy_pt": 7.44,
-    "updown_ratio_20d": 0.95,
+    "heat": 0.23,
+    "vs_spy_pt": 7.45,
+    "updown_ratio_20d": 0.94,
     "leaders": [
      "超微",
      "輝達",
@@ -554,17 +540,31 @@
     ]
    },
    {
-    "theme": "電動車",
+    "theme": "太空",
     "cat": "新興",
-    "median_5d": 12.57,
-    "up_valid": "3/3",
-    "heat": 0.1,
-    "vs_spy_pt": 6.04,
-    "updown_ratio_20d": 1.11,
+    "median_5d": 12.26,
+    "up_valid": "3/4",
+    "heat": 0.41,
+    "vs_spy_pt": 5.95,
+    "updown_ratio_20d": 2.04,
     "leaders": [
-     "Rivian",
-     "Lucid",
-     "特斯拉"
+     "AST SpaceMobile",
+     "Intuitive Machines",
+     "Planet Labs"
+    ]
+   },
+   {
+    "theme": "資安",
+    "cat": "科技",
+    "median_5d": 12.0,
+    "up_valid": "6/6",
+    "heat": 0.17,
+    "vs_spy_pt": 5.69,
+    "updown_ratio_20d": 2.25,
+    "leaders": [
+     "Fortinet",
+     "Cloudflare",
+     "Palo Alto"
     ]
    }
   ]
