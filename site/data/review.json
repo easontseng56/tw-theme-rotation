@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:55:14+08:00",
+ "generated": "2026-12-25T09:34:39+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -408,18 +408,18 @@
   ]
  },
  "us": {
-  "date": "2026-12-24",
-  "spy_5d": 3.19,
+  "date": "2026-12-23",
+  "spy_5d": 5.84,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "Oracle｜電力供應",
     "cat": "Oracle",
-    "median_5d": 10.25,
+    "median_5d": 13.73,
     "up_valid": "3/3",
-    "heat": 0.13,
-    "vs_spy_pt": 7.06,
-    "updown_ratio_20d": 2.54,
+    "heat": 0.75,
+    "vs_spy_pt": 7.88,
+    "updown_ratio_20d": 2.39,
     "leaders": [
      "Talen",
      "Vistra",
@@ -427,59 +427,59 @@
     ]
    },
    {
-    "theme": "資安",
-    "cat": "科技",
-    "median_5d": 8.06,
-    "up_valid": "6/6",
-    "heat": 0.17,
-    "vs_spy_pt": 4.87,
-    "updown_ratio_20d": 2.28,
+    "theme": "加密貨幣概念",
+    "cat": "新興",
+    "median_5d": 13.47,
+    "up_valid": "5/5",
+    "heat": 0.65,
+    "vs_spy_pt": 7.62,
+    "updown_ratio_20d": 0.99,
     "leaders": [
-     "Fortinet",
-     "Cloudflare",
-     "Okta"
+     "Robinhood",
+     "Strategy",
+     "Coinbase"
     ]
    },
    {
-    "theme": "油服",
-    "cat": "能源",
-    "median_5d": 8.04,
-    "up_valid": "3/3",
-    "heat": 0.13,
-    "vs_spy_pt": 4.85,
-    "updown_ratio_20d": 1.46,
+    "theme": "太空",
+    "cat": "新興",
+    "median_5d": 12.96,
+    "up_valid": "4/4",
+    "heat": 0.86,
+    "vs_spy_pt": 7.12,
+    "updown_ratio_20d": 2.03,
     "leaders": [
-     "SLB",
-     "哈里伯頓",
-     "貝克休斯"
+     "AST SpaceMobile",
+     "Intuitive Machines",
+     "Planet Labs"
     ]
    },
    {
-    "theme": "串流與娛樂",
-    "cat": "通訊媒體",
-    "median_5d": 7.7,
-    "up_valid": "3/3",
-    "heat": 0.19,
-    "vs_spy_pt": 4.5,
-    "updown_ratio_20d": 2.3,
+    "theme": "DELL｜系統組裝",
+    "cat": "DELL",
+    "median_5d": 12.2,
+    "up_valid": "3/4",
+    "heat": 0.64,
+    "vs_spy_pt": 6.36,
+    "updown_ratio_20d": 2.01,
     "leaders": [
-     "Netflix",
-     "迪士尼",
-     "Spotify"
+     "美超微",
+     "慧與",
+     "戴爾"
     ]
    },
    {
-    "theme": "電信",
-    "cat": "通訊媒體",
-    "median_5d": 7.25,
+    "theme": "無人機",
+    "cat": "新興",
+    "median_5d": 11.35,
     "up_valid": "3/3",
-    "heat": 0.17,
-    "vs_spy_pt": 4.06,
-    "updown_ratio_20d": 1.43,
+    "heat": 0.74,
+    "vs_spy_pt": 5.5,
+    "updown_ratio_20d": 1.63,
     "leaders": [
-     "T-Mobile",
-     "AT&T",
-     "威訊"
+     "Ondas",
+     "AeroVironment",
+     "Kratos"
     ]
    }
   ]
