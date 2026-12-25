@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T09:34:39+08:00",
+ "generated": "2026-12-25T22:53:21+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -408,18 +408,18 @@
   ]
  },
  "us": {
-  "date": "2026-12-23",
-  "spy_5d": 5.84,
+  "date": "2026-12-24",
+  "spy_5d": 3.27,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "Oracle｜電力供應",
     "cat": "Oracle",
-    "median_5d": 13.73,
+    "median_5d": 9.94,
     "up_valid": "3/3",
-    "heat": 0.75,
-    "vs_spy_pt": 7.88,
-    "updown_ratio_20d": 2.39,
+    "heat": 0.3,
+    "vs_spy_pt": 6.67,
+    "updown_ratio_20d": 2.52,
     "leaders": [
      "Talen",
      "Vistra",
@@ -427,59 +427,59 @@
     ]
    },
    {
-    "theme": "加密貨幣概念",
-    "cat": "新興",
-    "median_5d": 13.47,
-    "up_valid": "5/5",
-    "heat": 0.65,
-    "vs_spy_pt": 7.62,
-    "updown_ratio_20d": 0.99,
-    "leaders": [
-     "Robinhood",
-     "Strategy",
-     "Coinbase"
-    ]
-   },
-   {
-    "theme": "太空",
-    "cat": "新興",
-    "median_5d": 12.96,
-    "up_valid": "4/4",
-    "heat": 0.86,
-    "vs_spy_pt": 7.12,
-    "updown_ratio_20d": 2.03,
-    "leaders": [
-     "AST SpaceMobile",
-     "Intuitive Machines",
-     "Planet Labs"
-    ]
-   },
-   {
-    "theme": "DELL｜系統組裝",
-    "cat": "DELL",
-    "median_5d": 12.2,
-    "up_valid": "3/4",
-    "heat": 0.64,
-    "vs_spy_pt": 6.36,
-    "updown_ratio_20d": 2.01,
-    "leaders": [
-     "美超微",
-     "慧與",
-     "戴爾"
-    ]
-   },
-   {
-    "theme": "無人機",
-    "cat": "新興",
-    "median_5d": 11.35,
+    "theme": "油服",
+    "cat": "能源",
+    "median_5d": 8.2,
     "up_valid": "3/3",
-    "heat": 0.74,
-    "vs_spy_pt": 5.5,
-    "updown_ratio_20d": 1.63,
+    "heat": 0.3,
+    "vs_spy_pt": 4.93,
+    "updown_ratio_20d": 1.48,
     "leaders": [
-     "Ondas",
-     "AeroVironment",
-     "Kratos"
+     "SLB",
+     "哈里伯頓",
+     "貝克休斯"
+    ]
+   },
+   {
+    "theme": "資安",
+    "cat": "科技",
+    "median_5d": 8.0,
+    "up_valid": "6/6",
+    "heat": 0.32,
+    "vs_spy_pt": 4.74,
+    "updown_ratio_20d": 2.3,
+    "leaders": [
+     "Fortinet",
+     "Cloudflare",
+     "Okta"
+    ]
+   },
+   {
+    "theme": "串流與娛樂",
+    "cat": "通訊媒體",
+    "median_5d": 7.83,
+    "up_valid": "3/3",
+    "heat": 0.38,
+    "vs_spy_pt": 4.57,
+    "updown_ratio_20d": 2.33,
+    "leaders": [
+     "Netflix",
+     "迪士尼",
+     "Spotify"
+    ]
+   },
+   {
+    "theme": "電信",
+    "cat": "通訊媒體",
+    "median_5d": 7.38,
+    "up_valid": "3/3",
+    "heat": 0.34,
+    "vs_spy_pt": 4.11,
+    "updown_ratio_20d": 1.45,
+    "leaders": [
+     "T-Mobile",
+     "AT&T",
+     "威訊"
     ]
    }
   ]
