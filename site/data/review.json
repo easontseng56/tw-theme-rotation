@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T09:31:40+08:00",
+ "generated": "2026-12-29T01:57:02+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -408,18 +408,60 @@
   ]
  },
  "us": {
-  "date": "2026-12-24",
-  "spy_5d": 3.27,
+  "date": "2026-12-28",
+  "spy_5d": 1.35,
   "signals_5d": [],
   "top5_median_5d": [
    {
+    "theme": "油氣上游",
+    "cat": "能源",
+    "median_5d": 5.66,
+    "up_valid": "4/4",
+    "heat": 0.22,
+    "vs_spy_pt": 4.3,
+    "updown_ratio_20d": 1.63,
+    "leaders": [
+     "雪佛龍",
+     "康菲",
+     "西方石油"
+    ]
+   },
+   {
+    "theme": "油服",
+    "cat": "能源",
+    "median_5d": 5.6,
+    "up_valid": "3/3",
+    "heat": 0.16,
+    "vs_spy_pt": 4.25,
+    "updown_ratio_20d": 1.44,
+    "leaders": [
+     "哈里伯頓",
+     "SLB",
+     "貝克休斯"
+    ]
+   },
+   {
+    "theme": "服飾品牌",
+    "cat": "消費",
+    "median_5d": 5.56,
+    "up_valid": "2/3",
+    "heat": 0.29,
+    "vs_spy_pt": 4.21,
+    "updown_ratio_20d": 0.9,
+    "leaders": [
+     "Lululemon",
+     "Nike",
+     "Deckers"
+    ]
+   },
+   {
     "theme": "Oracle｜電力供應",
     "cat": "Oracle",
-    "median_5d": 9.94,
+    "median_5d": 5.29,
     "up_valid": "3/3",
-    "heat": 0.3,
-    "vs_spy_pt": 6.67,
-    "updown_ratio_20d": 2.52,
+    "heat": 0.22,
+    "vs_spy_pt": 3.94,
+    "updown_ratio_20d": 2.37,
     "leaders": [
      "Talen",
      "Vistra",
@@ -427,59 +469,17 @@
     ]
    },
    {
-    "theme": "油服",
-    "cat": "能源",
-    "median_5d": 8.2,
-    "up_valid": "3/3",
-    "heat": 0.3,
-    "vs_spy_pt": 4.93,
-    "updown_ratio_20d": 1.48,
-    "leaders": [
-     "SLB",
-     "哈里伯頓",
-     "貝克休斯"
-    ]
-   },
-   {
-    "theme": "資安",
-    "cat": "科技",
-    "median_5d": 8.0,
-    "up_valid": "6/6",
-    "heat": 0.32,
-    "vs_spy_pt": 4.74,
-    "updown_ratio_20d": 2.3,
-    "leaders": [
-     "Fortinet",
-     "Cloudflare",
-     "Okta"
-    ]
-   },
-   {
     "theme": "串流與娛樂",
     "cat": "通訊媒體",
-    "median_5d": 7.83,
+    "median_5d": 5.01,
     "up_valid": "3/3",
-    "heat": 0.38,
-    "vs_spy_pt": 4.57,
-    "updown_ratio_20d": 2.33,
+    "heat": 0.27,
+    "vs_spy_pt": 3.66,
+    "updown_ratio_20d": 2.15,
     "leaders": [
      "Netflix",
      "迪士尼",
      "Spotify"
-    ]
-   },
-   {
-    "theme": "電信",
-    "cat": "通訊媒體",
-    "median_5d": 7.38,
-    "up_valid": "3/3",
-    "heat": 0.34,
-    "vs_spy_pt": 4.11,
-    "updown_ratio_20d": 1.45,
-    "leaders": [
-     "T-Mobile",
-     "AT&T",
-     "威訊"
     ]
    }
   ]
