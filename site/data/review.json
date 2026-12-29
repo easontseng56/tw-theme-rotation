@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T04:24:27+08:00",
+ "generated": "2026-12-29T11:56:19+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -409,17 +409,17 @@
  },
  "us": {
   "date": "2026-12-28",
-  "spy_5d": 1.6,
+  "spy_5d": 1.54,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "服飾品牌",
     "cat": "消費",
-    "median_5d": 6.31,
+    "median_5d": 6.11,
     "up_valid": "2/3",
-    "heat": 0.45,
-    "vs_spy_pt": 4.71,
-    "updown_ratio_20d": 0.91,
+    "heat": 0.69,
+    "vs_spy_pt": 4.57,
+    "updown_ratio_20d": 0.92,
     "leaders": [
      "Lululemon",
      "Nike",
@@ -429,11 +429,11 @@
    {
     "theme": "Oracle｜電力供應",
     "cat": "Oracle",
-    "median_5d": 5.87,
+    "median_5d": 5.98,
     "up_valid": "3/3",
-    "heat": 0.33,
-    "vs_spy_pt": 4.27,
-    "updown_ratio_20d": 2.34,
+    "heat": 0.54,
+    "vs_spy_pt": 4.44,
+    "updown_ratio_20d": 2.29,
     "leaders": [
      "Talen",
      "Vistra",
@@ -443,11 +443,11 @@
    {
     "theme": "油氣上游",
     "cat": "能源",
-    "median_5d": 5.74,
+    "median_5d": 5.92,
     "up_valid": "4/4",
-    "heat": 0.33,
-    "vs_spy_pt": 4.14,
-    "updown_ratio_20d": 1.65,
+    "heat": 0.72,
+    "vs_spy_pt": 4.39,
+    "updown_ratio_20d": 1.7,
     "leaders": [
      "雪佛龍",
      "康菲",
@@ -457,11 +457,11 @@
    {
     "theme": "油服",
     "cat": "能源",
-    "median_5d": 5.41,
+    "median_5d": 5.76,
     "up_valid": "3/3",
-    "heat": 0.29,
-    "vs_spy_pt": 3.81,
-    "updown_ratio_20d": 1.44,
+    "heat": 0.54,
+    "vs_spy_pt": 4.22,
+    "updown_ratio_20d": 1.45,
     "leaders": [
      "哈里伯頓",
      "SLB",
@@ -471,11 +471,11 @@
    {
     "theme": "串流與娛樂",
     "cat": "通訊媒體",
-    "median_5d": 4.7,
+    "median_5d": 4.79,
     "up_valid": "3/3",
-    "heat": 0.4,
-    "vs_spy_pt": 3.1,
-    "updown_ratio_20d": 2.1,
+    "heat": 0.66,
+    "vs_spy_pt": 3.25,
+    "updown_ratio_20d": 2.02,
     "leaders": [
      "Netflix",
      "迪士尼",
