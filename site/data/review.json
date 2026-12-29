@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-29T11:56:19+08:00",
+ "generated": "2026-12-29T23:53:11+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
-  "date": "2026-12-24",
-  "inst_through": "2026-12-24",
+  "date": "2026-12-29",
+  "inst_through": "2026-12-29",
   "sources_today": {
    "twse_q": "ok",
    "twse_i": "ok",
@@ -14,253 +14,227 @@
   "themes": 187,
   "flow_in_top3": [
    {
-    "sector": "印刷電路板",
-    "share_pct": 16.3,
-    "delta_pt": 2.0,
-    "median_5d": -1.75,
-    "net_5d_e8": -196.79
+    "sector": "電腦及週邊設備",
+    "share_pct": 9.5,
+    "delta_pt": 3.06,
+    "median_5d": 1.82,
+    "net_5d_e8": 62.96
    },
    {
     "sector": "通信網路",
-    "share_pct": 6.6,
+    "share_pct": 7.0,
     "delta_pt": 1.35,
-    "median_5d": 3.8,
-    "net_5d_e8": 26.35
+    "median_5d": 2.17,
+    "net_5d_e8": 38.03
    },
    {
-    "sector": "製藥",
-    "share_pct": 2.0,
-    "delta_pt": 0.88,
-    "median_5d": 3.91,
-    "net_5d_e8": 69.7
+    "sector": "電動車輛產業",
+    "share_pct": 3.2,
+    "delta_pt": 0.94,
+    "median_5d": 2.56,
+    "net_5d_e8": 131.0
    }
   ],
   "flow_out_top3": [
    {
+    "sector": "金融",
+    "share_pct": 2.2,
+    "delta_pt": -2.49,
+    "median_5d": -0.05,
+    "net_5d_e8": -170.23
+   },
+   {
     "sector": "半導體",
-    "share_pct": 35.8,
-    "delta_pt": -6.87,
-    "median_5d": 1.66,
-    "net_5d_e8": 298.76
+    "share_pct": 39.2,
+    "delta_pt": -1.69,
+    "median_5d": 0.0,
+    "net_5d_e8": 475.18
    },
    {
-    "sector": "被動元件",
-    "share_pct": 1.4,
-    "delta_pt": -0.73,
-    "median_5d": -0.39,
-    "net_5d_e8": -8.34
-   },
-   {
-    "sector": "智慧電網",
-    "share_pct": 0.7,
-    "delta_pt": -0.34,
-    "median_5d": 0.54,
-    "net_5d_e8": 33.79
+    "sector": "人工智慧",
+    "share_pct": 1.6,
+    "delta_pt": -1.15,
+    "median_5d": 3.88,
+    "net_5d_e8": 111.59
    }
   ],
   "signals_5d": [
    {
-    "theme": "高速交換器",
-    "cat": "AI基礎設施",
-    "median_5d": 21.28,
-    "up_valid": "3/4",
-    "heat": 1.6,
-    "net_5d_e8": 118.26,
-    "share_pct": 7.0,
-    "leaders": [
-     "中磊",
-     "合勤控",
-     "啟碁"
-    ],
-    "sector": "通信網路",
-    "sector_delta_pt": 1.35,
-    "status": "候選"
-   },
-   {
     "theme": "機器人關節與減速機",
     "cat": "太空與自動化",
-    "median_5d": 20.25,
-    "up_valid": "4/4",
-    "heat": 2.77,
-    "net_5d_e8": 6.48,
-    "share_pct": 1.3,
+    "median_5d": 15.29,
+    "up_valid": "3/4",
+    "heat": 2.23,
+    "net_5d_e8": 8.41,
+    "share_pct": 1.5,
     "leaders": [
-     "上銀",
      "全球傳動",
+     "上銀",
      "亞德客-KY"
     ],
     "sector": "自動化",
-    "sector_delta_pt": 0.73,
+    "sector_delta_pt": 0.13,
     "status": "候選"
    },
    {
-    "theme": "生技製藥",
-    "cat": "生技醫療",
-    "median_5d": 18.98,
+    "theme": "矽智財",
+    "cat": "晶片",
+    "median_5d": 10.02,
+    "up_valid": "2/3",
+    "heat": 1.63,
+    "net_5d_e8": 40.17,
+    "share_pct": 8.1,
+    "leaders": [
+     "力旺",
+     "晶心科",
+     "M31"
+    ],
+    "sector": "半導體",
+    "sector_delta_pt": -1.69,
+    "status": "觀察（大產業資金流出，跟大方向）"
+   },
+   {
+    "theme": "變壓器",
+    "cat": "能源與材料",
+    "median_5d": 8.02,
     "up_valid": "4/4",
-    "heat": 2.21,
-    "net_5d_e8": 64.27,
-    "share_pct": 15.9,
+    "heat": 2.69,
+    "net_5d_e8": 18.13,
+    "share_pct": 13.7,
     "leaders": [
-     "保瑞",
-     "美時",
-     "藥華藥"
+     "華城",
+     "士電",
+     "亞力"
     ],
-    "sector": "製藥",
-    "sector_delta_pt": 0.88,
-    "status": "候選"
-   },
-   {
-    "theme": "運動休閒",
-    "cat": "軟體與消費",
-    "median_5d": 10.45,
-    "up_valid": "3/3",
-    "heat": 2.6,
-    "net_5d_e8": 0.56,
-    "share_pct": 12.2,
-    "leaders": [
-     "鈺齊-KY",
-     "喬山",
-     "柏文"
-    ],
-    "sector": "其他",
-    "sector_delta_pt": -0.01,
-    "status": "候選"
-   },
-   {
-    "theme": "新藥研發",
-    "cat": "生技醫療",
-    "median_5d": 9.62,
-    "up_valid": "5/5",
-    "heat": 2.25,
-    "net_5d_e8": 52.89,
-    "share_pct": 14.7,
-    "leaders": [
-     "浩鼎",
-     "藥華藥",
-     "智擎"
-    ],
-    "sector": "製藥",
-    "sector_delta_pt": 0.88,
-    "status": "候選"
-   },
-   {
-    "theme": "雲端與系統整合",
-    "cat": "軟體與消費",
-    "median_5d": 9.29,
-    "up_valid": "3/4",
-    "heat": 2.72,
-    "net_5d_e8": 2.48,
-    "share_pct": 3.1,
-    "leaders": [
-     "精誠",
-     "敦陽科",
-     "伊雲谷"
-    ],
-    "sector": "軟體服務",
-    "sector_delta_pt": -0.01,
-    "status": "候選"
-   },
-   {
-    "theme": "CDMO委託製造",
-    "cat": "生技醫療",
-    "median_5d": 7.73,
-    "up_valid": "3/3",
-    "heat": 3.69,
-    "net_5d_e8": 4.96,
-    "share_pct": 12.4,
-    "leaders": [
-     "保瑞",
-     "台耀",
-     "神隆"
-    ],
-    "sector": "製藥",
-    "sector_delta_pt": 0.88,
+    "sector": "電動車輛產業",
+    "sector_delta_pt": 0.94,
     "status": "候選"
    }
   ],
   "signal_rule": "中位漲幅前 28 名且>0、上漲比例≥60%、成交放大≥1.5×、近5日法人淨買；所屬大產業占比變化<-1pt 時只列觀察",
   "diverge_price_up_inst_sell": [
    {
-    "theme": "資安服務",
-    "cat": "軟體與消費",
-    "median_5d": 9.97,
-    "up_valid": "17/19",
-    "heat": 1.96,
-    "net_5d_e8": -2.33,
-    "share_pct": -0.2,
+    "theme": "伺服器機殼滑軌",
+    "cat": "AI基礎設施",
+    "median_5d": 7.89,
+    "up_valid": "4/4",
+    "heat": 0.52,
+    "net_5d_e8": -1.52,
+    "share_pct": -0.8,
     "leaders": [
-     "偉康科技",
-     "中華資安",
-     "創泓科技"
+     "營邦",
+     "晟銘電",
+     "川湖"
+    ]
+   },
+   {
+    "theme": "矽晶圓",
+    "cat": "晶片",
+    "median_5d": 6.88,
+    "up_valid": "2/3",
+    "heat": 0.55,
+    "net_5d_e8": -8.58,
+    "share_pct": -3.4,
+    "leaders": [
+     "環球晶",
+     "台勝科",
+     "合晶"
+    ]
+   },
+   {
+    "theme": "電控與繼電器",
+    "cat": "太空與自動化",
+    "median_5d": 3.86,
+    "up_valid": "12/15",
+    "heat": 0.62,
+    "net_5d_e8": -7.87,
+    "share_pct": -0.5,
+    "leaders": [
+     "氣立",
+     "直得",
+     "光譜"
     ]
    },
    {
     "theme": "美妝清潔用品",
     "cat": "傳產",
-    "median_5d": 7.55,
+    "median_5d": 3.72,
     "up_valid": "8/8",
-    "heat": 2.25,
-    "net_5d_e8": -0.04,
-    "share_pct": -1.4,
+    "heat": 0.92,
+    "net_5d_e8": -0.09,
+    "share_pct": -3.1,
     "leaders": [
-     "康那香",
+     "寶齡富錦",
      "毛寶",
      "南六"
     ]
    },
    {
-    "theme": "再生醫療",
-    "cat": "生技醫療",
-    "median_5d": 7.51,
-    "up_valid": "11/13",
-    "heat": 1.16,
-    "net_5d_e8": -0.5,
-    "share_pct": -1.8,
+    "theme": "散熱風扇",
+    "cat": "AI基礎設施",
+    "median_5d": 2.86,
+    "up_valid": "2/3",
+    "heat": 0.86,
+    "net_5d_e8": -8.64,
+    "share_pct": -4.0,
     "leaders": [
-     "台新藥",
-     "訊聯",
-     "北極星藥業-KY"
-    ]
-   },
-   {
-    "theme": "壽險",
-    "cat": "金融與景氣",
-    "median_5d": 5.18,
-    "up_valid": "3/3",
-    "heat": 0.64,
-    "net_5d_e8": -1.89,
-    "share_pct": -0.5,
-    "leaders": [
-     "台新新光金",
-     "國泰金",
-     "富邦金"
-    ]
-   },
-   {
-    "theme": "水泥",
-    "cat": "能源與材料",
-    "median_5d": 4.66,
-    "up_valid": "7/9",
-    "heat": 0.83,
-    "net_5d_e8": -0.58,
-    "share_pct": -1.7,
-    "leaders": [
-     "東泥",
-     "台泥",
-     "幸福"
+     "業強",
+     "建準",
+     "高力"
     ]
    }
   ],
   "top5_median_5d": [
    {
+    "theme": "Wi-Fi與網通晶片",
+    "cat": "晶片",
+    "median_5d": 16.2,
+    "up_valid": "4/4",
+    "heat": 0.66,
+    "net_5d_e8": 177.12,
+    "share_pct": 8.5,
+    "leaders": [
+     "瑞昱",
+     "達發",
+     "立積"
+    ]
+   },
+   {
+    "theme": "機器人關節與減速機",
+    "cat": "太空與自動化",
+    "median_5d": 15.29,
+    "up_valid": "3/4",
+    "heat": 2.23,
+    "net_5d_e8": 8.41,
+    "share_pct": 1.5,
+    "leaders": [
+     "全球傳動",
+     "上銀",
+     "亞德客-KY"
+    ]
+   },
+   {
+    "theme": "資料中心機電",
+    "cat": "AI基礎設施",
+    "median_5d": 11.73,
+    "up_valid": "4/4",
+    "heat": 0.71,
+    "net_5d_e8": 39.86,
+    "share_pct": 5.6,
+    "leaders": [
+     "華城",
+     "聖暉*",
+     "士電"
+    ]
+   },
+   {
     "theme": "高速交換器",
     "cat": "AI基礎設施",
-    "median_5d": 21.28,
+    "median_5d": 10.68,
     "up_valid": "3/4",
-    "heat": 1.6,
-    "net_5d_e8": 118.26,
-    "share_pct": 7.0,
+    "heat": 1.01,
+    "net_5d_e8": 106.29,
+    "share_pct": 6.4,
     "leaders": [
      "中磊",
      "合勤控",
@@ -268,59 +242,17 @@
     ]
    },
    {
-    "theme": "機器人關節與減速機",
-    "cat": "太空與自動化",
-    "median_5d": 20.25,
-    "up_valid": "4/4",
-    "heat": 2.77,
-    "net_5d_e8": 6.48,
-    "share_pct": 1.3,
-    "leaders": [
-     "上銀",
-     "全球傳動",
-     "亞德客-KY"
-    ]
-   },
-   {
-    "theme": "生技製藥",
-    "cat": "生技醫療",
-    "median_5d": 18.98,
-    "up_valid": "4/4",
-    "heat": 2.21,
-    "net_5d_e8": 64.27,
-    "share_pct": 15.9,
-    "leaders": [
-     "保瑞",
-     "美時",
-     "藥華藥"
-    ]
-   },
-   {
-    "theme": "Wi-Fi與網通晶片",
+    "theme": "矽智財",
     "cat": "晶片",
-    "median_5d": 15.69,
-    "up_valid": "4/4",
-    "heat": 0.55,
-    "net_5d_e8": 142.88,
-    "share_pct": 6.4,
+    "median_5d": 10.02,
+    "up_valid": "2/3",
+    "heat": 1.63,
+    "net_5d_e8": 40.17,
+    "share_pct": 8.1,
     "leaders": [
-     "瑞昱",
-     "立積",
-     "達發"
-    ]
-   },
-   {
-    "theme": "NAND控制與儲存",
-    "cat": "晶片",
-    "median_5d": 13.86,
-    "up_valid": "4/4",
-    "heat": 0.93,
-    "net_5d_e8": 97.99,
-    "share_pct": 13.3,
-    "leaders": [
-     "創見",
-     "威剛",
-     "宜鼎"
+     "力旺",
+     "晶心科",
+     "M31"
     ]
    }
   ],
@@ -331,7 +263,7 @@
     "sector": "資通訊安全",
     "days_in_5": 5,
     "today": true,
-    "pct_5d": 61.09
+    "pct_5d": 50.99
    },
    {
     "code": "6199",
@@ -339,7 +271,15 @@
     "sector": "其他",
     "days_in_5": 4,
     "today": true,
-    "pct_5d": 4.11
+    "pct_5d": 3.8
+   },
+   {
+    "code": "6907",
+    "name": "雅特力-KY",
+    "sector": "半導體",
+    "days_in_5": 4,
+    "today": true,
+    "pct_5d": 46.48
    },
    {
     "code": "6426",
@@ -347,39 +287,23 @@
     "sector": "通信網路",
     "days_in_5": 4,
     "today": true,
-    "pct_5d": 13.47
-   },
-   {
-    "code": "6691",
-    "name": "洋基工程",
-    "sector": "其他",
-    "days_in_5": 4,
-    "today": true,
-    "pct_5d": 7.68
-   },
-   {
-    "code": "8464",
-    "name": "億豐",
-    "sector": "其他",
-    "days_in_5": 4,
-    "today": true,
-    "pct_5d": 7.55
+    "pct_5d": 7.9
    },
    {
     "code": "6231",
     "name": "系微",
     "sector": "電腦及週邊設備",
     "days_in_5": 4,
-    "today": false,
-    "pct_5d": 29.2
+    "today": true,
+    "pct_5d": 20.08
    },
    {
-    "code": "6588",
-    "name": "東典光電",
-    "sector": "通信網路",
-    "days_in_5": 3,
+    "code": "7777",
+    "name": "能率亞洲",
+    "sector": "其他",
+    "days_in_5": 4,
     "today": true,
-    "pct_5d": 44.9
+    "pct_5d": 13.56
    },
    {
     "code": "7610",
@@ -387,7 +311,15 @@
     "sector": "其他",
     "days_in_5": 3,
     "today": true,
-    "pct_5d": 8.25
+    "pct_5d": 7.0
+   },
+   {
+    "code": "6584",
+    "name": "南俊國際",
+    "sector": "電腦及週邊設備",
+    "days_in_5": 3,
+    "today": true,
+    "pct_5d": 22.2
    },
    {
     "code": "4991",
@@ -395,58 +327,30 @@
     "sector": "半導體",
     "days_in_5": 3,
     "today": true,
-    "pct_5d": -4.77
+    "pct_5d": -6.2
    },
    {
-    "code": "6907",
-    "name": "雅特力-KY",
-    "sector": "半導體",
+    "code": "4915",
+    "name": "致伸",
+    "sector": "電腦及週邊設備",
     "days_in_5": 3,
     "today": true,
-    "pct_5d": 33.37
+    "pct_5d": 8.03
    }
   ]
  },
  "us": {
-  "date": "2026-12-28",
-  "spy_5d": 1.54,
+  "date": "2026-12-29",
+  "spy_5d": 0.72,
   "signals_5d": [],
   "top5_median_5d": [
    {
-    "theme": "服飾品牌",
-    "cat": "消費",
-    "median_5d": 6.11,
-    "up_valid": "2/3",
-    "heat": 0.69,
-    "vs_spy_pt": 4.57,
-    "updown_ratio_20d": 0.92,
-    "leaders": [
-     "Lululemon",
-     "Nike",
-     "Deckers"
-    ]
-   },
-   {
-    "theme": "Oracle｜電力供應",
-    "cat": "Oracle",
-    "median_5d": 5.98,
-    "up_valid": "3/3",
-    "heat": 0.54,
-    "vs_spy_pt": 4.44,
-    "updown_ratio_20d": 2.29,
-    "leaders": [
-     "Talen",
-     "Vistra",
-     "Constellation"
-    ]
-   },
-   {
     "theme": "油氣上游",
     "cat": "能源",
-    "median_5d": 5.92,
+    "median_5d": 4.9,
     "up_valid": "4/4",
-    "heat": 0.72,
-    "vs_spy_pt": 4.39,
+    "heat": 0.15,
+    "vs_spy_pt": 4.18,
     "updown_ratio_20d": 1.7,
     "leaders": [
      "雪佛龍",
@@ -455,31 +359,59 @@
     ]
    },
    {
-    "theme": "油服",
-    "cat": "能源",
-    "median_5d": 5.76,
-    "up_valid": "3/3",
-    "heat": 0.54,
-    "vs_spy_pt": 4.22,
-    "updown_ratio_20d": 1.45,
+    "theme": "服飾品牌",
+    "cat": "消費",
+    "median_5d": 4.31,
+    "up_valid": "2/3",
+    "heat": 0.13,
+    "vs_spy_pt": 3.59,
+    "updown_ratio_20d": 1.13,
     "leaders": [
-     "哈里伯頓",
-     "SLB",
-     "貝克休斯"
+     "Lululemon",
+     "Nike",
+     "Deckers"
     ]
    },
    {
-    "theme": "串流與娛樂",
-    "cat": "通訊媒體",
-    "median_5d": 4.79,
-    "up_valid": "3/3",
-    "heat": 0.66,
-    "vs_spy_pt": 3.25,
-    "updown_ratio_20d": 2.02,
+    "theme": "運輸物流",
+    "cat": "工業",
+    "median_5d": 3.7,
+    "up_valid": "4/4",
+    "heat": 0.08,
+    "vs_spy_pt": 2.99,
+    "updown_ratio_20d": 1.37,
     "leaders": [
-     "Netflix",
-     "迪士尼",
-     "Spotify"
+     "FedEx",
+     "CSX",
+     "聯合太平洋"
+    ]
+   },
+   {
+    "theme": "飲料菸草",
+    "cat": "消費",
+    "median_5d": 3.26,
+    "up_valid": "4/4",
+    "heat": 0.09,
+    "vs_spy_pt": 2.54,
+    "updown_ratio_20d": 0.98,
+    "leaders": [
+     "菲利普莫里斯",
+     "奧馳亞",
+     "百事"
+    ]
+   },
+   {
+    "theme": "資安",
+    "cat": "科技",
+    "median_5d": 3.16,
+    "up_valid": "6/6",
+    "heat": 0.19,
+    "vs_spy_pt": 2.44,
+    "updown_ratio_20d": 1.95,
+    "leaders": [
+     "Okta",
+     "Fortinet",
+     "Palo Alto"
     ]
    }
   ]
