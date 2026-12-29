@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T23:53:11+08:00",
+ "generated": "2026-12-30T01:38:23+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -341,31 +341,45 @@
  },
  "us": {
   "date": "2026-12-29",
-  "spy_5d": 0.72,
+  "spy_5d": 0.59,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "油氣上游",
     "cat": "能源",
-    "median_5d": 4.9,
+    "median_5d": 5.12,
     "up_valid": "4/4",
-    "heat": 0.15,
-    "vs_spy_pt": 4.18,
-    "updown_ratio_20d": 1.7,
+    "heat": 0.25,
+    "vs_spy_pt": 4.53,
+    "updown_ratio_20d": 1.71,
     "leaders": [
-     "雪佛龍",
      "康菲",
+     "雪佛龍",
      "西方石油"
+    ]
+   },
+   {
+    "theme": "油服",
+    "cat": "能源",
+    "median_5d": 3.87,
+    "up_valid": "3/3",
+    "heat": 0.19,
+    "vs_spy_pt": 3.28,
+    "updown_ratio_20d": 1.48,
+    "leaders": [
+     "哈里伯頓",
+     "SLB",
+     "貝克休斯"
     ]
    },
    {
     "theme": "服飾品牌",
     "cat": "消費",
-    "median_5d": 4.31,
+    "median_5d": 3.81,
     "up_valid": "2/3",
-    "heat": 0.13,
-    "vs_spy_pt": 3.59,
-    "updown_ratio_20d": 1.13,
+    "heat": 0.23,
+    "vs_spy_pt": 3.22,
+    "updown_ratio_20d": 1.09,
     "leaders": [
      "Lululemon",
      "Nike",
@@ -375,11 +389,11 @@
    {
     "theme": "運輸物流",
     "cat": "工業",
-    "median_5d": 3.7,
+    "median_5d": 3.69,
     "up_valid": "4/4",
-    "heat": 0.08,
-    "vs_spy_pt": 2.99,
-    "updown_ratio_20d": 1.37,
+    "heat": 0.15,
+    "vs_spy_pt": 3.1,
+    "updown_ratio_20d": 1.36,
     "leaders": [
      "FedEx",
      "CSX",
@@ -389,29 +403,15 @@
    {
     "theme": "飲料菸草",
     "cat": "消費",
-    "median_5d": 3.26,
+    "median_5d": 3.53,
     "up_valid": "4/4",
-    "heat": 0.09,
-    "vs_spy_pt": 2.54,
-    "updown_ratio_20d": 0.98,
+    "heat": 0.17,
+    "vs_spy_pt": 2.93,
+    "updown_ratio_20d": 0.99,
     "leaders": [
      "菲利普莫里斯",
-     "奧馳亞",
-     "百事"
-    ]
-   },
-   {
-    "theme": "資安",
-    "cat": "科技",
-    "median_5d": 3.16,
-    "up_valid": "6/6",
-    "heat": 0.19,
-    "vs_spy_pt": 2.44,
-    "updown_ratio_20d": 1.95,
-    "leaders": [
-     "Okta",
-     "Fortinet",
-     "Palo Alto"
+     "百事",
+     "奧馳亞"
     ]
    }
   ]
