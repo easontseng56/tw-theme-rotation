@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T01:38:23+08:00",
+ "generated": "2026-12-30T10:05:16+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -340,46 +340,18 @@
   ]
  },
  "us": {
-  "date": "2026-12-29",
-  "spy_5d": 0.59,
+  "date": "2026-12-28",
+  "spy_5d": 1.54,
   "signals_5d": [],
   "top5_median_5d": [
    {
-    "theme": "油氣上游",
-    "cat": "能源",
-    "median_5d": 5.12,
-    "up_valid": "4/4",
-    "heat": 0.25,
-    "vs_spy_pt": 4.53,
-    "updown_ratio_20d": 1.71,
-    "leaders": [
-     "康菲",
-     "雪佛龍",
-     "西方石油"
-    ]
-   },
-   {
-    "theme": "油服",
-    "cat": "能源",
-    "median_5d": 3.87,
-    "up_valid": "3/3",
-    "heat": 0.19,
-    "vs_spy_pt": 3.28,
-    "updown_ratio_20d": 1.48,
-    "leaders": [
-     "哈里伯頓",
-     "SLB",
-     "貝克休斯"
-    ]
-   },
-   {
     "theme": "服飾品牌",
     "cat": "消費",
-    "median_5d": 3.81,
+    "median_5d": 6.11,
     "up_valid": "2/3",
-    "heat": 0.23,
-    "vs_spy_pt": 3.22,
-    "updown_ratio_20d": 1.09,
+    "heat": 0.69,
+    "vs_spy_pt": 4.57,
+    "updown_ratio_20d": 0.92,
     "leaders": [
      "Lululemon",
      "Nike",
@@ -387,31 +359,59 @@
     ]
    },
    {
-    "theme": "運輸物流",
-    "cat": "工業",
-    "median_5d": 3.69,
-    "up_valid": "4/4",
-    "heat": 0.15,
-    "vs_spy_pt": 3.1,
-    "updown_ratio_20d": 1.36,
+    "theme": "Oracle｜電力供應",
+    "cat": "Oracle",
+    "median_5d": 5.98,
+    "up_valid": "3/3",
+    "heat": 0.54,
+    "vs_spy_pt": 4.44,
+    "updown_ratio_20d": 2.29,
     "leaders": [
-     "FedEx",
-     "CSX",
-     "聯合太平洋"
+     "Talen",
+     "Vistra",
+     "Constellation"
     ]
    },
    {
-    "theme": "飲料菸草",
-    "cat": "消費",
-    "median_5d": 3.53,
+    "theme": "油氣上游",
+    "cat": "能源",
+    "median_5d": 5.92,
     "up_valid": "4/4",
-    "heat": 0.17,
-    "vs_spy_pt": 2.93,
-    "updown_ratio_20d": 0.99,
+    "heat": 0.72,
+    "vs_spy_pt": 4.39,
+    "updown_ratio_20d": 1.7,
     "leaders": [
-     "菲利普莫里斯",
-     "百事",
-     "奧馳亞"
+     "雪佛龍",
+     "康菲",
+     "西方石油"
+    ]
+   },
+   {
+    "theme": "油服",
+    "cat": "能源",
+    "median_5d": 5.76,
+    "up_valid": "3/3",
+    "heat": 0.54,
+    "vs_spy_pt": 4.22,
+    "updown_ratio_20d": 1.45,
+    "leaders": [
+     "哈里伯頓",
+     "SLB",
+     "貝克休斯"
+    ]
+   },
+   {
+    "theme": "串流與娛樂",
+    "cat": "通訊媒體",
+    "median_5d": 4.79,
+    "up_valid": "3/3",
+    "heat": 0.66,
+    "vs_spy_pt": 3.25,
+    "updown_ratio_20d": 2.02,
+    "leaders": [
+     "Netflix",
+     "迪士尼",
+     "Spotify"
     ]
    }
   ]
