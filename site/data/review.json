@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:20:08+08:00",
+ "generated": "2026-12-31T01:22:25+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -307,17 +307,17 @@
  },
  "us": {
   "date": "2026-12-30",
-  "spy_5d": 1.04,
+  "spy_5d": 0.41,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "資安",
     "cat": "科技",
-    "median_5d": 9.92,
+    "median_5d": 9.6,
     "up_valid": "6/6",
-    "heat": 0.33,
-    "vs_spy_pt": 8.87,
-    "updown_ratio_20d": 2.28,
+    "heat": 0.63,
+    "vs_spy_pt": 9.19,
+    "updown_ratio_20d": 2.34,
     "leaders": [
      "Okta",
      "Fortinet",
@@ -327,11 +327,11 @@
    {
     "theme": "AI 軟體與數據",
     "cat": "科技",
-    "median_5d": 4.81,
+    "median_5d": 3.97,
     "up_valid": "4/4",
-    "heat": 0.27,
-    "vs_spy_pt": 3.77,
-    "updown_ratio_20d": 1.18,
+    "heat": 0.47,
+    "vs_spy_pt": 3.56,
+    "updown_ratio_20d": 1.2,
     "leaders": [
      "Snowflake",
      "Datadog",
@@ -341,11 +341,11 @@
    {
     "theme": "健保與醫療服務",
     "cat": "醫療",
-    "median_5d": 3.12,
+    "median_5d": 2.56,
     "up_valid": "4/4",
-    "heat": 0.05,
-    "vs_spy_pt": 2.07,
-    "updown_ratio_20d": 1.17,
+    "heat": 0.13,
+    "vs_spy_pt": 2.15,
+    "updown_ratio_20d": 1.15,
     "leaders": [
      "Humana",
      "Elevance",
@@ -353,31 +353,31 @@
     ]
    },
    {
-    "theme": "DELL｜系統組裝",
-    "cat": "DELL",
-    "median_5d": 3.09,
-    "up_valid": "4/4",
-    "heat": 0.12,
-    "vs_spy_pt": 2.04,
-    "updown_ratio_20d": 1.18,
-    "leaders": [
-     "戴爾",
-     "慧與",
-     "天弘"
-    ]
-   },
-   {
     "theme": "旅遊航空",
     "cat": "消費",
-    "median_5d": 2.94,
+    "median_5d": 2.41,
     "up_valid": "3/4",
-    "heat": 0.1,
-    "vs_spy_pt": 1.89,
+    "heat": 0.23,
+    "vs_spy_pt": 2.0,
     "updown_ratio_20d": 0.97,
     "leaders": [
      "聯合航空",
      "達美",
      "萬豪"
+    ]
+   },
+   {
+    "theme": "運輸物流",
+    "cat": "工業",
+    "median_5d": 2.36,
+    "up_valid": "4/4",
+    "heat": 0.15,
+    "vs_spy_pt": 1.95,
+    "updown_ratio_20d": 1.24,
+    "leaders": [
+     "CSX",
+     "聯合太平洋",
+     "FedEx"
     ]
    }
   ]
