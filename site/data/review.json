@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T23:24:17+08:00",
+ "generated": "2027-01-01T01:35:14+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -392,45 +392,31 @@
  },
  "us": {
   "date": "2026-12-31",
-  "spy_5d": -1.29,
+  "spy_5d": -1.96,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "資安",
     "cat": "科技",
-    "median_5d": 6.73,
+    "median_5d": 3.93,
     "up_valid": "6/6",
-    "heat": 0.18,
-    "vs_spy_pt": 8.01,
-    "updown_ratio_20d": 2.29,
+    "heat": 0.39,
+    "vs_spy_pt": 5.89,
+    "updown_ratio_20d": 2.18,
     "leaders": [
      "Okta",
      "Fortinet",
-     "CrowdStrike"
-    ]
-   },
-   {
-    "theme": "AI 軟體與數據",
-    "cat": "科技",
-    "median_5d": 3.71,
-    "up_valid": "4/4",
-    "heat": 0.17,
-    "vs_spy_pt": 4.99,
-    "updown_ratio_20d": 1.29,
-    "leaders": [
-     "Snowflake",
-     "Datadog",
-     "Palantir"
+     "Zscaler"
     ]
    },
    {
     "theme": "油氣上游",
     "cat": "能源",
-    "median_5d": 2.93,
+    "median_5d": 2.34,
     "up_valid": "4/4",
-    "heat": 0.1,
-    "vs_spy_pt": 4.22,
-    "updown_ratio_20d": 1.38,
+    "heat": 0.26,
+    "vs_spy_pt": 4.3,
+    "updown_ratio_20d": 1.39,
     "leaders": [
      "雪佛龍",
      "康菲",
@@ -440,11 +426,11 @@
    {
     "theme": "銅與工業金屬",
     "cat": "原物料",
-    "median_5d": 1.59,
-    "up_valid": "3/4",
-    "heat": 0.81,
-    "vs_spy_pt": 2.87,
-    "updown_ratio_20d": 1.42,
+    "median_5d": 1.06,
+    "up_valid": "2/4",
+    "heat": 1.32,
+    "vs_spy_pt": 3.02,
+    "updown_ratio_20d": 1.47,
     "leaders": [
      "自由港",
      "南方銅業",
@@ -452,17 +438,31 @@
     ]
    },
    {
-    "theme": "油服",
-    "cat": "能源",
-    "median_5d": 1.32,
-    "up_valid": "3/3",
-    "heat": 0.07,
-    "vs_spy_pt": 2.6,
-    "updown_ratio_20d": 1.32,
+    "theme": "健保與醫療服務",
+    "cat": "醫療",
+    "median_5d": 0.99,
+    "up_valid": "3/4",
+    "heat": 0.17,
+    "vs_spy_pt": 2.96,
+    "updown_ratio_20d": 0.95,
     "leaders": [
-     "哈里伯頓",
-     "SLB",
-     "貝克休斯"
+     "Elevance",
+     "Humana",
+     "聯合健康"
+    ]
+   },
+   {
+    "theme": "AI 軟體與數據",
+    "cat": "科技",
+    "median_5d": 0.63,
+    "up_valid": "3/4",
+    "heat": 0.38,
+    "vs_spy_pt": 2.59,
+    "updown_ratio_20d": 1.26,
+    "leaders": [
+     "Snowflake",
+     "Datadog",
+     "Palantir"
     ]
    }
   ]
