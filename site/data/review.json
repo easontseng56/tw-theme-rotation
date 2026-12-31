@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T01:22:25+08:00",
+ "generated": "2026-12-31T09:52:53+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -306,78 +306,78 @@
   ]
  },
  "us": {
-  "date": "2026-12-30",
-  "spy_5d": 0.41,
+  "date": "2026-12-29",
+  "spy_5d": 0.65,
   "signals_5d": [],
   "top5_median_5d": [
    {
-    "theme": "資安",
-    "cat": "科技",
-    "median_5d": 9.6,
-    "up_valid": "6/6",
-    "heat": 0.63,
-    "vs_spy_pt": 9.19,
-    "updown_ratio_20d": 2.34,
-    "leaders": [
-     "Okta",
-     "Fortinet",
-     "Zscaler"
-    ]
-   },
-   {
-    "theme": "AI 軟體與數據",
-    "cat": "科技",
-    "median_5d": 3.97,
+    "theme": "油氣上游",
+    "cat": "能源",
+    "median_5d": 4.97,
     "up_valid": "4/4",
-    "heat": 0.47,
-    "vs_spy_pt": 3.56,
-    "updown_ratio_20d": 1.2,
+    "heat": 0.73,
+    "vs_spy_pt": 4.31,
+    "updown_ratio_20d": 1.78,
     "leaders": [
-     "Snowflake",
-     "Datadog",
-     "Palantir"
+     "康菲",
+     "雪佛龍",
+     "西方石油"
     ]
    },
    {
-    "theme": "健保與醫療服務",
-    "cat": "醫療",
-    "median_5d": 2.56,
-    "up_valid": "4/4",
-    "heat": 0.13,
-    "vs_spy_pt": 2.15,
-    "updown_ratio_20d": 1.15,
+    "theme": "油服",
+    "cat": "能源",
+    "median_5d": 4.15,
+    "up_valid": "3/3",
+    "heat": 0.55,
+    "vs_spy_pt": 3.5,
+    "updown_ratio_20d": 1.52,
     "leaders": [
-     "Humana",
-     "Elevance",
-     "聯合健康"
-    ]
-   },
-   {
-    "theme": "旅遊航空",
-    "cat": "消費",
-    "median_5d": 2.41,
-    "up_valid": "3/4",
-    "heat": 0.23,
-    "vs_spy_pt": 2.0,
-    "updown_ratio_20d": 0.97,
-    "leaders": [
-     "聯合航空",
-     "達美",
-     "萬豪"
+     "哈里伯頓",
+     "SLB",
+     "貝克休斯"
     ]
    },
    {
     "theme": "運輸物流",
     "cat": "工業",
-    "median_5d": 2.36,
+    "median_5d": 3.91,
     "up_valid": "4/4",
-    "heat": 0.15,
-    "vs_spy_pt": 1.95,
-    "updown_ratio_20d": 1.24,
+    "heat": 0.58,
+    "vs_spy_pt": 3.26,
+    "updown_ratio_20d": 1.4,
     "leaders": [
      "CSX",
-     "聯合太平洋",
-     "FedEx"
+     "FedEx",
+     "聯合太平洋"
+    ]
+   },
+   {
+    "theme": "飲料菸草",
+    "cat": "消費",
+    "median_5d": 3.67,
+    "up_valid": "4/4",
+    "heat": 0.62,
+    "vs_spy_pt": 3.01,
+    "updown_ratio_20d": 0.98,
+    "leaders": [
+     "奧馳亞",
+     "百事",
+     "菲利普莫里斯"
+    ]
+   },
+   {
+    "theme": "餐飲",
+    "cat": "消費",
+    "median_5d": 3.27,
+    "up_valid": "3/3",
+    "heat": 0.52,
+    "vs_spy_pt": 2.62,
+    "updown_ratio_20d": 1.25,
+    "leaders": [
+     "星巴克",
+     "Chipotle",
+     "麥當勞"
     ]
    }
   ]
