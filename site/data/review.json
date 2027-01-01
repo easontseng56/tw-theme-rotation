@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:35:14+08:00",
+ "generated": "2027-01-01T10:01:55+08:00",
  "site": "https://easontseng56.github.io/tw-theme-rotation/",
  "note": "族群研究整理，不是投資建議；決定欄由 Eason 自己判斷。",
  "tw": {
@@ -391,18 +391,18 @@
   ]
  },
  "us": {
-  "date": "2026-12-31",
-  "spy_5d": -1.96,
+  "date": "2026-12-30",
+  "spy_5d": 0.12,
   "signals_5d": [],
   "top5_median_5d": [
    {
     "theme": "資安",
     "cat": "科技",
-    "median_5d": 3.93,
+    "median_5d": 7.51,
     "up_valid": "6/6",
-    "heat": 0.39,
-    "vs_spy_pt": 5.89,
-    "updown_ratio_20d": 2.18,
+    "heat": 1.14,
+    "vs_spy_pt": 7.38,
+    "updown_ratio_20d": 2.42,
     "leaders": [
      "Okta",
      "Fortinet",
@@ -410,59 +410,59 @@
     ]
    },
    {
-    "theme": "油氣上游",
-    "cat": "能源",
-    "median_5d": 2.34,
+    "theme": "AI 軟體與數據",
+    "cat": "科技",
+    "median_5d": 3.27,
     "up_valid": "4/4",
-    "heat": 0.26,
-    "vs_spy_pt": 4.3,
-    "updown_ratio_20d": 1.39,
+    "heat": 0.94,
+    "vs_spy_pt": 3.14,
+    "updown_ratio_20d": 1.26,
     "leaders": [
-     "雪佛龍",
-     "康菲",
-     "西方石油"
+     "Snowflake",
+     "Palantir",
+     "Datadog"
     ]
    },
    {
-    "theme": "銅與工業金屬",
-    "cat": "原物料",
-    "median_5d": 1.06,
-    "up_valid": "2/4",
-    "heat": 1.32,
-    "vs_spy_pt": 3.02,
-    "updown_ratio_20d": 1.47,
+    "theme": "旅遊航空",
+    "cat": "消費",
+    "median_5d": 2.32,
+    "up_valid": "3/4",
+    "heat": 0.69,
+    "vs_spy_pt": 2.19,
+    "updown_ratio_20d": 0.97,
     "leaders": [
-     "自由港",
-     "南方銅業",
-     "紐柯鋼鐵"
+     "聯合航空",
+     "達美",
+     "萬豪"
     ]
    },
    {
     "theme": "健保與醫療服務",
     "cat": "醫療",
-    "median_5d": 0.99,
-    "up_valid": "3/4",
-    "heat": 0.17,
-    "vs_spy_pt": 2.96,
-    "updown_ratio_20d": 0.95,
+    "median_5d": 2.24,
+    "up_valid": "4/4",
+    "heat": 0.51,
+    "vs_spy_pt": 2.12,
+    "updown_ratio_20d": 1.11,
     "leaders": [
-     "Elevance",
      "Humana",
+     "Elevance",
      "聯合健康"
     ]
    },
    {
-    "theme": "AI 軟體與數據",
-    "cat": "科技",
-    "median_5d": 0.63,
-    "up_valid": "3/4",
-    "heat": 0.38,
-    "vs_spy_pt": 2.59,
-    "updown_ratio_20d": 1.26,
+    "theme": "油氣上游",
+    "cat": "能源",
+    "median_5d": 2.15,
+    "up_valid": "4/4",
+    "heat": 0.71,
+    "vs_spy_pt": 2.02,
+    "updown_ratio_20d": 1.48,
     "leaders": [
-     "Snowflake",
-     "Datadog",
-     "Palantir"
+     "康菲",
+     "雪佛龍",
+     "埃克森美孚"
     ]
    }
   ]
